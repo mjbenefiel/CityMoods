@@ -1,7 +1,8 @@
-// Trends page: a year of 311 counts by neighborhood (Chicago for now), from data/<city>/trends.json.
+// Trends pages: a year of 311 counts by neighborhood, from data/<city>/trends.json. The page says which city
+// with <html data-city="…">; everything city-specific is in CITIES below.
 // State lives in the URL (?type=rats&days=90&per=1&compare=24,8) so any view can be shared.
 (function () {
-  const CITY = "chicago";
+  const CITY = document.documentElement.dataset.city || "chicago";
   const SVGNS = "http://www.w3.org/2000/svg";
   const RANGE_LABELS = { 7: "7 days", 30: "30 days", 90: "90 days", 180: "6 months", 365: "1 year" };
   const RANGE_PHRASE = { 7: "past 7 days", 30: "past 30 days", 90: "past 90 days", 180: "past 6 months", 365: "past year" };
@@ -13,8 +14,14 @@
   const day = (iso, yr) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", yr ? { month: "short", year: "numeric" } : { month: "short", day: "numeric" });
   const fmtRate = (r) => (r >= 10 ? r.toFixed(0) : r >= 1 ? r.toFixed(1) : r.toFixed(2));
 
-  // Names people actually use, mapped to Chicago's 77 official community areas (what the city's data uses).
-  const ALIASES = {
+  // Each city: where it is (for address lookup and "how far away" messages), its rough box (to spot a location in
+  // another city), and names people actually use, mapped to the city's official neighborhoods.
+  const CITIES = {
+    chicago: {
+      name: "Chicago", state: "IL", center: [41.8781, -87.6298], box: [-87.94, 41.64, -87.52, 42.03], trends: true,
+      cityRx: /,|\bchicago\b|\bil\b|\billinois\b/i, example: "1600 W Division St, Chicago",
+      // Chicago's 77 official community areas are what the city's data uses.
+      aliases: {
     "Wicker Park": ["West Town"], "Ukrainian Village": ["West Town"], "East Village": ["West Town"],
     "Noble Square": ["West Town"], "River West": ["West Town"], "Bucktown": ["Logan Square"],
     "Palmer Square": ["Logan Square"], "Wrigleyville": ["Lake View"], "Boystown": ["Lake View"],
@@ -33,7 +40,38 @@
     "Sheridan Park": ["Uptown"], "West Rogers Park": ["West Ridge"], "Old Irving Park": ["Irving Park"],
     "Six Corners": ["Portage Park"], "Marquette Park": ["Chicago Lawn"], "Pill Hill": ["Calumet Heights"],
     "Gresham": ["Auburn Gresham"], "Wrightwood": ["Ashburn"], "Loop": ["The Loop"], "Downtown": ["The Loop"],
+  },
+    },
+    sf: {
+      name: "San Francisco", state: "CA", center: [37.7749, -122.4194], box: [-122.52, 37.70, -122.35, 37.84], trends: true,
+      cityRx: /,|\bsan francisco\b|\bsf\b|\bca\b|\bcalifornia\b/i, example: "1 Dr Carlton B Goodlett Pl, San Francisco",
+      // SF's 41 Analysis Neighborhoods are what the city's data uses.
+      aliases: {
+        "SoMa": ["South of Market"], "Downtown": ["Financial District/South Beach"],
+        "Financial District": ["Financial District/South Beach"], "South Beach": ["Financial District/South Beach"],
+        "Union Square": ["Tenderloin", "Financial District/South Beach"], "Cow Hollow": ["Marina"],
+        "The Castro": ["Castro/Upper Market"], "Castro": ["Castro/Upper Market"], "Upper Market": ["Castro/Upper Market"],
+        "Duboce Triangle": ["Castro/Upper Market"], "Cole Valley": ["Haight Ashbury"], "The Haight": ["Haight Ashbury"],
+        "Lower Haight": ["Hayes Valley"], "NoPa": ["Lone Mountain/USF"], "Alamo Square": ["Western Addition"],
+        "Fillmore": ["Western Addition"], "Dogpatch": ["Potrero Hill"],
+        "Outer Sunset": ["Sunset/Parkside"],
+        "Sunset": ["Sunset/Parkside", "Inner Sunset"], "Parkside": ["Sunset/Parkside"], "Richmond": ["Outer Richmond", "Inner Richmond"],
+        "Ingleside": ["Oceanview/Merced/Ingleside"], "Ocean View": ["Oceanview/Merced/Ingleside"],
+        "Merced Heights": ["Oceanview/Merced/Ingleside"], "Bayview": ["Bayview Hunters Point"],
+        "Hunters Point": ["Bayview Hunters Point"], "Diamond Heights": ["Twin Peaks"],
+        "Forest Hill": ["West of Twin Peaks"], "St. Francis Wood": ["West of Twin Peaks"], "Telegraph Hill": ["North Beach"],
+        "Fisherman's Wharf": ["North Beach", "Russian Hill"], "Polk Gulch": ["Nob Hill", "Russian Hill"],
+        "Tendernob": ["Tenderloin", "Nob Hill"], "Civic Center": ["Tenderloin"], "Sea Cliff": ["Seacliff"],
+        "Crocker-Amazon": ["Excelsior"], "Mission Terrace": ["Outer Mission"], "Sunnyside": ["West of Twin Peaks"],
+        "Bernal": ["Bernal Heights"], "Visitacion": ["Visitacion Valley"], "Portola District": ["Portola"],
+      },
+    },
+    nyc: { name: "New York", box: [-74.27, 40.49, -73.69, 40.92] },
+    la: { name: "Los Angeles", box: [-118.67, 33.70, -118.15, 34.34] },
+    boston: { name: "Boston", box: [-71.20, 42.22, -70.98, 42.40] },
   };
+  const HERE = CITIES[CITY];
+  const ALIASES = HERE.aliases || {};
   let T, MOODS, GEO, CL = null, series = null, seriesLoading = null;   // CL: time to close (close.json)
   const render_ = () => render();
   const S = { sel: null, days: 90, per: false, slow: false, compare: [], showAll: false, hood: null, adv: null };
@@ -54,6 +92,7 @@
     if (sel.kind === "type") return T.citywide[days][sel.i];
     return counts(sel, days).reduce((a, b) => a + (b || 0), 0);
   }
+  const MIN_POP = 1000;
   const rate = (n, a) => (n == null || !a.pop ? null : (n / a.pop) * 1000);
   function values() {
     const c = counts();
@@ -98,7 +137,7 @@
   // ------------------------------------------------------------ map
   function drawMap(geo) {
     const svg = $("t-map");
-    const k = Math.cos((41.84 * Math.PI) / 180);
+    const k = Math.cos((HERE.center[0] * Math.PI) / 180);
     let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
     const polys = (g) => (g.type === "Polygon" ? [g.coordinates] : g.coordinates);
     geo.features.forEach((f) => polys(f.geometry).forEach((p) => p.forEach((ring) => ring.forEach(([lon, lat]) => {
@@ -167,13 +206,13 @@
     const r = rate(n, a);
     const box = $("t-tip"), host = box.parentElement.getBoundingClientRect();
     const slowCell = S.slow && slowOK() ? CL.areas[S.sel.i][k] : null;
-    box.innerHTML = `<b>${esc(a.name)}</b><span class="t-side">${esc(a.side)}</span>` +
+    box.innerHTML = `<b>${esc(a.name)}</b>${a.side ? `<span class="t-side">${esc(a.side)}</span>` : ""}` +
       (S.slow ? (slowCell
         ? `<span>${slowCell[0]}% closed within a week · city ${CL.types[S.sel.i].wk}%</span>` + (slowCell[1] ? `<span>${slowCell[1]}% still open as of ${asOf()}</span>` : "")
         : `<span>Too few requests to say</span>`) :
       n == null ? `<span>Under 3 reports</span>` :
         `<span>${fmt(n)} report${n === 1 ? "" : "s"}${tot ? ` · ${((n / tot) * 100).toFixed(1)}% of the city` : ""}</span>` +
-        (r != null ? `<span>${fmtRate(r)} per 1,000 residents</span>` : "")) +
+        (r != null ? `<span>${fmtRate(r)} per 1,000 residents</span>` : a.fewPop ? `<span>Too few residents for a per-1,000 rate</span>` : "")) +
       (status ? `<span class="t-status">${status === "added" ? "✓ Added to Compare below. Tap again to remove." : "Removed from Compare."}</span>` +
         `<button type="button" class="t-close" aria-label="Close">×</button>` : "");
     box.classList.toggle("touch", !!status);
@@ -206,7 +245,7 @@
       ? (slowOK() ? "% of requests that took over a week or are still open · tap one to compare"
         : "Pick a single request type to see how fast the city closes it.")
       : S.per
-      ? "Tap a neighborhood to compare it (up to 3). Small neighborhoods can jump around per 1,000."
+      ? `Tap a neighborhood to compare it (up to 3). Small neighborhoods can jump around per 1,000.${T.areas.some((a) => a.fewPop) ? " Parks with almost no residents are left out." : ""}`
       : "Tap a neighborhood to compare it (up to 3).";
     $("t-rank").innerHTML = shown.map((r) => {
       const on = S.compare.includes(r.a.id);
@@ -216,7 +255,7 @@
         `<span class="nm">${esc(r.a.name)}</span><span class="val">${val}</span>` +
         `<span class="bar"><i style="width:${w.toFixed(1)}%;background:${selColor()}"></i></span></button></li>`;
     }).join("");
-    $("t-more").textContent = S.showAll ? "Show top 10" : "Show all 77";
+    $("t-more").textContent = S.showAll ? "Show top 10" : `Show all ${T.areas.length}`;
     if (S.slow) {
       const c = slowOK() ? CL.types[S.sel.i] : null;
       $("t-total").innerHTML = `<b>${esc(selLabel())}</b> · ` + (c
@@ -268,7 +307,7 @@
         } else trend = `<div class="t-trend"><span class="lbl">Loading trend…</span></div>`;
       } else trend = `<div class="t-trend"><span class="lbl">Pick a single request type to see its trend line.</span></div>`;
       return `<article class="t-card"><header><h3>${esc(a.name)}</h3><button type="button" class="x" data-id="${id}" aria-label="Remove ${esc(a.name)}">×</button></header>` +
-        `<p class="t-side">${esc(a.side)}${a.pop ? ` · ${fmt(a.pop)} residents` : ""}</p>` +
+        `<p class="t-side">${[a.side && esc(a.side), (a.pop || a.fewPop) && `${fmt(a.pop || a.fewPop)} residents`].filter(Boolean).join(" · ")}</p>` +
         `<button type="button" class="t-profile${S.hood === id ? " on" : ""}" data-hood="${id}" aria-pressed="${S.hood === id}">` +
         `${S.hood === id ? "Profile open above ↑" : "View full profile →"}</button>` +
         `<p class="big"><b>${n == null ? "Under 3" : fmt(n)}</b> report${n === 1 ? "" : "s"}` +
@@ -290,7 +329,20 @@
     trees: { title: "Keeper of the Canopy", blurb: "Fallen limbs, trims, and the trims the city stopped taking." },
     parking: { title: "Chief Justice of Parking Wars", blurb: "Abandoned cars, parking disputes and rogue e-scooters." },
     housing: { title: "Building Code Oracle", blurb: "Building, plumbing and permit violations." },
+    noise: { title: "Commissioner of Decibels", blurb: "Parties, construction, car alarms and leaf blowers." },
   };
+  // Blurbs that fit what each city's own request types cover (titles stay the same everywhere).
+  const BLURBS = {
+    sf: {
+      trash: "Street cleaning, graffiti, overflowing cans and illegal posters.",
+      streets: "Street defects, cracked sidewalks, dark streetlights, signs and Muni.",
+      parking: "Parking enforcement and blocked streets, sidewalks and driveways.",
+      water: "Sewer backups, water quality and water being wasted.",
+      trees: "Fallen limbs, trims and trees that need the city's attention.",
+      housing: "Residential building complaints.",
+    },
+  };
+  const blurb = (m) => (BLURBS[CITY] && BLURBS[CITY][m]) || ADVISORS[m].blurb;
   const advMoods = () => Object.keys(ADVISORS).filter((m) => MOODS[m] && T.moods[365][m]);
 
   function renderCouncil() {
@@ -348,7 +400,7 @@
     box.style.setProperty("--mc", color);
     box.innerHTML =
       `<header class="h-head"><div><p class="h-kick">Advisor · ${esc(MOODS[m].label)}</p>` +
-      `<h2><span class="adv-e">${MOODS[m].emoji}</span> ${esc(A_.title)}</h2><p class="t-side">${esc(A_.blurb)}</p></div>` +
+      `<h2><span class="adv-e">${MOODS[m].emoji}</span> ${esc(A_.title)}</h2><p class="t-side">${esc(blurb(m))}</p></div>` +
       `<button type="button" class="x" data-close aria-label="Close the ${esc(A_.title)}">×</button></header>` +
       (note ? `<p class="adv-note">📋 <span>${note}</span></p>` : "") +
       `<div class="adv-stats">` +
@@ -365,7 +417,7 @@
         `<span class="nm">${esc(x.t.label)}</span><span class="val">${fmt(x.n)}</span>` +
         `<span class="bar"><i style="width:${Math.max(2, (x.n / maxT) * 100).toFixed(1)}%;background:${color}"></i></span></button></li>`).join("")}</ul></div>` +
       `</div>` +
-      `<p class="h-foot">From Chicago's 311 open data for the past year, in 30-day stretches. The advisors are made up; the numbers are the city's. ` +
+      `<p class="h-foot">From ${esc(HERE.name)}'s 311 open data for the past year, in 30-day stretches. The advisors are made up; the numbers are the city's. ` +
       `"Usual pace" is the average 30 days over the past year.</p>`;
     box.hidden = false;
   }
@@ -458,14 +510,14 @@
     }
     box.innerHTML =
       `<header class="h-head"><div><p class="h-kick">Neighborhood view · past year</p><h2>${esc(a.name)}</h2>` +
-      `<p class="t-side">${esc(a.side)}${a.pop ? ` · ${fmt(a.pop)} residents` : ""} · ${fmt(P.total)} requests` +
+      `<p class="t-side">${[a.side && esc(a.side), (a.pop || a.fewPop) && `${fmt(a.pop || a.fewPop)} residents`, `${fmt(P.total)} requests`].filter(Boolean).join(" · ")}` +
       (a.pop ? ` · ${fmtRate((P.total / a.pop) * 1000)} per 1,000 residents` : "") + `</p></div>` +
       `<button type="button" class="x" data-close aria-label="Close the ${esc(a.name)} profile">×</button></header>` +
       `<div class="h-grid">` +
       `<div class="h-col">${sig}<h3>Stands out for</h3>${stand}<h3>Top requests</h3>${top}${speed}</div>` +
       `<div class="h-col"><h3>Mix of requests vs the city</h3>${mix}<h3>All requests, every 30 days</h3><div class="t-trend">${trend}</div></div>` +
       `</div>` +
-      `<p class="h-foot">From Chicago's 311 open data, ${day(yr.start)}, ${yr.start.slice(0, 4)} to ${day(yr.end)}, ${yr.end.slice(0, 4)}. ` +
+      `<p class="h-foot">From ${esc(HERE.name)}'s 311 open data, ${day(yr.start)}, ${yr.start.slice(0, 4)} to ${day(yr.end)}, ${yr.end.slice(0, 4)}. ` +
       `"311 signature" is the mood that's the biggest share of this neighborhood's requests compared with the city's share (at least ${SIG_MIN_X}×). ` +
       `It describes what people here ask the city for, not what the neighborhood is like. Counts under 3 are hidden. ` +
       `<button type="button" class="t-linkbtn" data-copy>Copy a link to this profile</button></p>`;
@@ -485,7 +537,7 @@
     const byName = Object.fromEntries(T.areas.map((a) => [a.name, a]));
     // One entry per community area, plus one per common name (pointing at its community area or areas).
     const entries = [
-      ...T.areas.map((a) => ({ label: a.name, note: a.side, ids: [a.id] })),
+      ...T.areas.map((a) => ({ label: a.name, note: a.side || "Neighborhood", ids: [a.id] })),
       ...Object.entries(ALIASES).map(([alias, names]) => ({ label: alias, alias: true, note: `part of ${names.join(" and ")}`,
         names, ids: names.map((n) => byName[n] && byName[n].id).filter(Boolean) })).filter((e) => e.ids.length),
     ].map((e) => ({ ...e, key: norm(e.label) }));
@@ -559,12 +611,12 @@
   // Everything here happens in the visitor's browser. A location from "Use my location" never leaves the
   // device; a typed address goes only to OpenStreetMap's search (Nominatim) to turn it into a point. CityMoods
   // never receives, counts or stores either one, and neither ever goes in the page's link.
-  const OTHER_CITIES = [   // rough bounding boxes [west, south, east, north], so we only load a city's map when needed
-    { key: "nyc", name: "New York", box: [-74.27, 40.49, -73.69, 40.92] },
-    { key: "la", name: "Los Angeles", box: [-118.67, 33.70, -118.15, 34.34] },
-    { key: "sf", name: "San Francisco", box: [-122.52, 37.70, -122.35, 37.84] },
-    { key: "boston", name: "Boston", box: [-71.20, 42.22, -70.98, 42.40] },
-  ];
+  // Rough boxes [west, south, east, north], so we only load another city's map when a point is near it.
+  const OTHER_CITIES = Object.entries(CITIES).filter(([k]) => k !== CITY).map(([key, c]) => ({ key, ...c }));
+  // Where to send someone in another CityMoods city: its Trends page if it has one, otherwise its daily map.
+  const otherLink = (c) => (c.trends ? `${esc(c.name)} has its own Trends page: <a href="/trends/${c.key}/">see ${esc(c.name)} trends →</a>`
+    : `Trends cover ${trendNames()} so far, but ${esc(c.name)} has its own daily map: <a href="/${c.key}/">see ${esc(c.name)} →</a>`);
+  const trendNames = () => Object.values(CITIES).filter((c) => c.trends).map((c) => esc(c.name)).join(" and ");
   const polysOf = (g) => (g.type === "Polygon" ? [g.coordinates] : g.coordinates);
   function inside(lon, lat, geom) {          // even-odd rule, so holes in a shape are handled too
     let hit = false;
@@ -603,15 +655,13 @@
         if (f) {
           const p = f.properties || {};
           const area = p.borough && p.borough !== p.name && p.borough !== c.name ? `${p.name}, ${p.borough}` : p.name;
-          return say(`${how === "location" ? "You're in" : "That's in"} ${esc(area)}, ${esc(c.name)}. Trends are Chicago-only for now, ` +
-            `but ${esc(c.name)} has its own daily map: <a href="/${c.key}/">see ${esc(c.name)} →</a>${rough}`);
+          return say(`${how === "location" ? "You're in" : "That's in"} ${esc(area)}, ${esc(c.name)}. ${otherLink(c)}${rough}`);
         }
         // Inside the rough box but outside the city itself (a neighboring town, the water, an airport…)
-        return say(`${how === "location" ? "You're" : "That's"} just outside ${esc(c.name)}. Trends are Chicago-only for now, ` +
-          `but ${esc(c.name)} has its own daily map: <a href="/${c.key}/">see ${esc(c.name)} →</a>${rough}`);
+        return say(`${how === "location" ? "You're" : "That's"} just outside ${esc(c.name)}. ${otherLink(c)}${rough}`);
       } catch (e) { /* fall through to the distance message */ }
     }
-    // Near Chicago, or far away?
+    // Near this city, or far away?
     let best = null;
     for (const f of GEO.features) for (const poly of polysOf(f.geometry)) for (const [x, y] of poly[0]) {
       const d = miles(lat, lon, y, x);
@@ -619,26 +669,26 @@
     }
     if (best && best.d <= 15) {
       const nm = esc(nameOf(best.id));
-      say(`That's just outside Chicago. The closest neighborhood is ${nm}, about ${fmtMi(best.d)} miles away. ` +
+      say(`That's just outside ${esc(HERE.name)}. The closest neighborhood is ${nm}, about ${fmtMi(best.d)} miles away. ` +
         `<button type="button" class="t-linkbtn" data-add="${esc(best.id)}">Add ${nm} to Compare</button>${rough}`);
       return;
     }
-    const far = miles(lat, lon, 41.8781, -87.6298);
-    say(`${how === "location" ? "You're" : "That's"} about ${fmtMi(far)} miles from Chicago, and your city isn't on CityMoods yet. ` +
+    const far = miles(lat, lon, HERE.center[0], HERE.center[1]);
+    say(`${how === "location" ? "You're" : "That's"} about ${fmtMi(far)} miles from ${esc(HERE.name)}, and your city isn't on CityMoods yet. ` +
       `Want it? <a href="mailto:admin@citymoods311.com?subject=Add%20my%20city%3A%20">Ask us</a>.${rough}`);
   }
 
   async function lookupAddress(text) {
-    // Assume Chicago unless the address already names a city or state (it has a comma, or mentions IL/Illinois/Chicago).
-    const q = /,|\bchicago\b|\bil\b|\billinois\b/i.test(text) ? text : `${text}, Chicago, IL`;
+    // Assume this city unless the address already names a city or state (it has a comma, or mentions the city or state).
+    const q = HERE.cityRx.test(text) ? text : `${text}, ${HERE.name}, ${HERE.state}`;
     say("Looking up that address…");
     try {
       const url = "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=us" +
-        "&viewbox=-87.94,42.03,-87.52,41.64&q=" + encodeURIComponent(q);
+        `&viewbox=${HERE.box[0]},${HERE.box[3]},${HERE.box[2]},${HERE.box[1]}&q=` + encodeURIComponent(q);
       const r = await fetch(url, { headers: { "Accept-Language": "en" }, cache: "no-store" });
       if (!r.ok) throw new Error(r.status);
       const [res] = await r.json();
-      if (!res) return say(`Couldn't find that address. Try adding the city, like "1600 W Division St, Chicago".`);
+      if (!res) return say(`Couldn't find that address. Try adding the city, like "${esc(HERE.example)}".`);
       place(+res.lon, +res.lat, "address");
     } catch (e) {
       say("The address search isn't answering right now. Try again in a minute, or pick a neighborhood by name.");
@@ -796,13 +846,16 @@
       const [t, geo, idx] = await Promise.all([getJSON(`/data/${CITY}/trends.json`), getJSON(`/data/${CITY}/neighborhoods.geojson`),
         getJSON(`/data/${CITY}/index.json`)]);
       T = t; MOODS = idx.moods || {}; GEO = geo;
+      // Parks and other places with almost no residents (SF's Golden Gate Park has about 50) would get wild
+      // per-1,000 rates, so they're left out of those.
+      T.areas.forEach((a) => { if (a.pop && a.pop < MIN_POP) { a.fewPop = a.pop; a.pop = null; } });
       try {      // time to close is optional: the page works without it
         const cl = await getJSON(`/data/${CITY}/close.json`);
         if (cl.type_names && cl.type_names.length === T.types.length && cl.type_names.every((n, i) => n === T.types[i].type)) CL = cl;
       } catch (e) { /* no close.json yet */ }
       if (!CL) { const b = document.querySelector('#t-per button[data-per="2"]'); if (b) b.hidden = true; }
       const end = new Date(T.updated + "T12:00:00");
-      $("t-kicker").textContent = `Chicago · 311 trends · through ${end.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`;
+      $("t-kicker").textContent = `${HERE.name} · 311 trends · through ${end.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`;
       drawMap(geo);
       setupControls();
       setupFind();

@@ -673,3 +673,9 @@ a.brand img { display: block; }
 }
 .product.featured .ph { display: flex; align-items: center; }
 .product.featured .ph img { height: 100%; aspect-ratio: auto; object-fit: cover; }   /* tall photo fills the column */
+
+/* Trends: switch between cities */
+.t-cities { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 14px; }
+.t-cities a { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); text-decoration: none; font-size: 14px; }
+.t-cities a:hover { color: var(--ink); border-color: var(--muted); }
+.t-cities a[aria-current="page"] { color: var(--ink); border-color: var(--ink); font-weight: 600; }

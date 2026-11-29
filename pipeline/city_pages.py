@@ -57,6 +57,8 @@ def main():
         if latest.exists():
             write_city_page(c["key"], c["name"], json.loads(latest.read_text()))
             print("wrote", f"docs/{c['key']}/index.html")
+    import trends_pages
+    trends_pages.main()
 
 
 if __name__ == "__main__":

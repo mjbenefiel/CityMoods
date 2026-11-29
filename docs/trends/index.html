@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-city="chicago">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
@@ -16,7 +16,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=202611261600">
+<link rel="stylesheet" href="/style.css?v=202611291800">
 <script data-goatcounter="https://citymoods.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -24,6 +24,7 @@
 
 <main class="trends">
   <p class="kicker" id="t-kicker">Chicago · 311 trends</p>
+  <nav class="t-cities" aria-label="Trends by city"><a href="/trends/" aria-current="page">Chicago</a><a href="/trends/sf/">San Francisco</a></nav>
   <h1>What Chicago reports, neighborhood by neighborhood.</h1>
   <p class="t-sub">See which 311 requests come up most in each Chicago neighborhood, and how neighborhoods compare, over the past week up to the past year. Handy if you're curious about your own neighborhood, getting to know a new one, or reporting a story.</p>
   <ol class="t-how" aria-label="How to use this page">
@@ -31,7 +32,7 @@
     <li><b>See where it comes up.</b> Darker neighborhoods on the map had more reports; the list ranks them. Switch to "per 1,000 residents" to even out big and small neighborhoods.</li>
     <li><b>Compare and explore.</b> Tap up to 3 neighborhoods for side-by-side numbers, or search for yours (by name, address or location) to open its full profile: what it asks 311 for most, what stands out, and a year-long trend.</li>
   </ol>
-  <p class="t-first">Chicago is first. More cities are on the way. <a href="mailto:admin@citymoods311.com?subject=Trends%20for%20my%20city%3A%20">Want yours next? Tell us.</a></p>
+  <p class="t-first">Trends cover Chicago and San Francisco so far, with more cities on the way. <a href="mailto:admin@citymoods311.com?subject=Trends%20for%20my%20city%3A%20">Want yours next? Tell us.</a></p>
 
   <div class="t-controls" role="group" aria-label="Filters">
     <label class="t-field"><span>Request type</span>
@@ -98,7 +99,7 @@
   <p>Data: <a href="https://data.cityofchicago.org/Service-Requests/311-Service-Requests/v6vf-nfxy">Chicago 311 Service Requests</a> and <a href="https://data.cityofchicago.org/Health-Human-Services/ACS-5-Year-Data-by-Community-Area-Most-Recent-Year/7umk-8dtw">ACS 5-year data by community area</a>, from the City of Chicago Data Portal. CityMoods is independent and not affiliated with the City of Chicago.</p>
 </footer>
 
-<script src="/trends.js?v=202611262000"></script>
+<script src="/trends.js?v=202611291800"></script>
 <script src="/menu.js?v=202611250100"></script>
 </body>
 </html>

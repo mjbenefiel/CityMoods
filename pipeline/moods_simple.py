@@ -158,6 +158,7 @@ SF = SimpleMoods(
                   "Illegal Postings"],
         "parking": ["Parking Enforcement", "Blocked Street and Sidewalk", "Abandoned Vehicle"],
         "streets": ["Street Defect", "Sidewalk and Curb", "Streetlights", "MTA Parking Traffic Signs Normal Priority",
+                    "MTA Parking Traffic Signs High Priority",
                     "Damage Property", "Muni Service Feedback"],
         "noise": ["Noise"],
         "trees": ["Tree Maintenance"],
@@ -167,7 +168,9 @@ SF = SimpleMoods(
     sensitive=set(),          # SF's sensitive cases are relabeled PRIVATE in cities.py (they depend on subtype/agency)
     names={"Street and Sidewalk Cleaning": "Street cleaning", "MTA Parking Traffic Signs Normal Priority": "Traffic sign",
            "Damage Property": "Damaged city property", "Graffiti Public": "Graffiti (public)",
-           "Graffiti Private": "Graffiti (private property)", "Muni Service Feedback": "Muni service"},
+           "Graffiti Private": "Graffiti (private property)", "Muni Service Feedback": "Muni service",
+           "MTA Parking Traffic Signs High Priority": "Traffic sign (urgent)", "General Request": "General request",
+           "RPD General": "Rec & Park (general)", "Shared Spaces Request": "Shared Spaces (outdoor dining)"},
     keyword_moods=[(r"graffiti", "trash"), (r"tree", "trees"), (r"sewer|water", "water")],
 )
 

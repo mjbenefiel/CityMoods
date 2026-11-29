@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-city="sf">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>San Francisco 311 trends by neighborhood · CityMoods</title>
+<meta name="description" content="A year of San Francisco 311 requests by neighborhood. Pick a request type and time range, see where it's reported most, adjust for population and compare neighborhoods.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CityMoods">
+<meta property="og:title" content="San Francisco 311 trends, neighborhood by neighborhood">
+<meta property="og:description" content="A year of 311 requests across San Francisco's 41 neighborhoods. Pick a request type, see where it's reported most, and compare neighborhoods.">
+<meta property="og:url" content="https://citymoods311.com/trends/sf/">
+<meta property="og:image" content="https://citymoods311.com/share/sf.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14161B">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=202611291800">
+<script data-goatcounter="https://citymoods.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/" aria-label="CityMoods home"><img src="/favicon.svg" alt="" width="22" height="22"> CityMoods</a></header>
+
+<main class="trends">
+  <p class="kicker" id="t-kicker">San Francisco · 311 trends</p>
+  <nav class="t-cities" aria-label="Trends by city"><a href="/trends/">Chicago</a><a href="/trends/sf/" aria-current="page">San Francisco</a></nav>
+  <h1>What San Francisco reports, neighborhood by neighborhood.</h1>
+  <p class="t-sub">See which 311 requests come up most in each San Francisco neighborhood, and how neighborhoods compare, over the past week up to the past year. Handy if you're curious about your own neighborhood, getting to know a new one, or reporting a story.</p>
+  <ol class="t-how" aria-label="How to use this page">
+    <li><b>Pick what to look at.</b> A request type (street cleaning, graffiti, noise) or a whole mood, and a time range.</li>
+    <li><b>See where it comes up.</b> Darker neighborhoods on the map had more reports; the list ranks them. Switch to "per 1,000 residents" to even out big and small neighborhoods.</li>
+    <li><b>Compare and explore.</b> Tap up to 3 neighborhoods for side-by-side numbers, or search for yours (by name, address or location) to open its full profile: what it asks 311 for most, what stands out, and a year-long trend.</li>
+  </ol>
+  <p class="t-first">Trends cover Chicago and San Francisco so far, with more cities on the way. <a href="mailto:admin@citymoods311.com?subject=Trends%20for%20my%20city%3A%20">Want yours next? Tell us.</a></p>
+
+  <div class="t-controls" role="group" aria-label="Filters">
+    <label class="t-field"><span>Request type</span>
+      <select id="t-type"></select>
+    </label>
+    <div class="t-field"><span id="t-range-label">Time range</span>
+      <div class="seg" id="t-range" role="radiogroup" aria-labelledby="t-range-label"></div>
+    </div>
+    <div class="t-field t-find"><label for="t-find">Find a neighborhood</label>
+      <div class="search">
+        <input id="t-find" type="search" placeholder="🔍 Neighborhood or address" autocomplete="off"
+          role="combobox" aria-controls="t-find-results" aria-autocomplete="list" aria-expanded="false">
+        <ul id="t-find-results" class="results" role="listbox" hidden></ul>
+      </div>
+      <button type="button" class="t-locate" id="t-locate" hidden>📍 Use my location</button>
+    </div>
+    <div class="t-field"><span id="t-per-label">Show</span>
+      <div class="seg" id="t-per" role="radiogroup" aria-labelledby="t-per-label">
+        <button type="button" role="radio" data-per="0">Total</button>
+        <button type="button" role="radio" data-per="1"><span class="long">Per 1,000 residents</span><span class="short">Per 1,000</span></button>
+        <button type="button" role="radio" data-per="2">Time to close</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="t-council" aria-labelledby="t-council-title">
+    <h2 id="t-council-title">Ask an advisor <small>One dashboard per mood. The advisors are made up; the numbers are real.</small></h2>
+    <div class="t-council-list" id="t-council-list"></div>
+  </section>
+
+  <p class="t-found" id="t-found" role="status" hidden></p>
+
+  <div class="t-grid">
+    <section class="t-mapbox" aria-label="Map">
+      <p class="t-city-total" id="t-total">Loading…</p>
+      <svg id="t-map" role="img" aria-label="Map of San Francisco neighborhoods shaded by the selected request type"></svg>
+      <div class="t-legend" id="t-legend"></div>
+      <div class="t-tip" id="t-tip" hidden></div>
+    </section>
+    <section class="t-list" aria-labelledby="t-list-title">
+      <h2 id="t-list-title">Most reports</h2>
+      <p class="t-hint" id="t-hint">Tap a neighborhood to compare it (up to 3).</p>
+      <ol id="t-rank"></ol>
+      <button type="button" class="t-more" id="t-more">Show all 41</button>
+    </section>
+  </div>
+
+  <section class="t-adv" id="t-adv" aria-label="Advisor dashboard" hidden></section>
+
+  <section class="t-hood" id="t-hood" aria-label="Neighborhood view" hidden></section>
+
+  <section class="t-compare" id="t-compare" aria-labelledby="t-compare-title" hidden>
+    <h2 id="t-compare-title">Compare</h2>
+    <div class="t-cards" id="t-cards"></div>
+  </section>
+
+  <section class="t-notes">
+    <p><strong>What this shows:</strong> how often people asked the city for something, not how good a neighborhood is. Some neighborhoods call 311 more than others for the same problem, and big neighborhoods get more reports simply because more people live there. "Per 1,000 residents" evens that out.</p>
+    <p class="fine" id="t-fine">Counts come from San Francisco's 311 open data, counted by neighborhood on the city's portal: no individual requests, addresses or names are downloaded. Counts under 3 are hidden. Requests about people aren't included. Population: U.S. Census Bureau American Community Survey 5-year estimates, as published by SF's Department of Public Health. "Time to close" and the advisors' close times use a full year of requests, ending a month before the latest data so each had at least a month to be closed, with each request's open or closed status checked fresh every night; they count requests the city marked closed, and a neighborhood needs 20+ requests of a type to show a share. Want the numbers? See the <a href="/data/">Data page</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Data: <a href="https://data.sfgov.org/City-Infrastructure/311-Cases/vw6y-z8j6">SF 311 Cases</a>, <a href="https://data.sfgov.org/Geographic-Locations-and-Boundaries/Analysis-Neighborhoods/j2bu-swwd">Analysis Neighborhoods</a> and <a href="https://data.sfgov.org/d/35v5-seg9">population estimates by neighborhood</a>, from DataSF. CityMoods is independent and not affiliated with the City and County of San Francisco.</p>
+</footer>
+
+<script src="/trends.js?v=202611291800"></script>
+<script src="/menu.js?v=202611250100"></script>
+</body>
+</html>

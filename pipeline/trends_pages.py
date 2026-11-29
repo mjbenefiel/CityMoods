@@ -16,7 +16,6 @@ PAGES = {
         ("content=\"A year of 311 requests across Chicago's 77 community areas.", "content=\"A year of 311 requests across San Francisco's 41 neighborhoods."),
         ('content="https://citymoods311.com/trends/"', 'content="https://citymoods311.com/trends/sf/"'),
         ('content="https://citymoods311.com/share/chicago.png"', 'content="https://citymoods311.com/share/sf.png"'),
-        ('id="t-kicker">Chicago · 311 trends<', 'id="t-kicker">San Francisco · 311 trends<'),
         ('<a href="/trends/" aria-current="page">Chicago</a><a href="/trends/sf/">San Francisco</a>',
          '<a href="/trends/">Chicago</a><a href="/trends/sf/" aria-current="page">San Francisco</a>'),
         ("<h1>What Chicago reports, neighborhood by neighborhood.</h1>", "<h1>What San Francisco reports, neighborhood by neighborhood.</h1>"),

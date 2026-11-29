@@ -674,8 +674,10 @@ a.brand img { display: block; }
 .product.featured .ph { display: flex; align-items: center; }
 .product.featured .ph img { height: 100%; aspect-ratio: auto; object-fit: cover; }   /* tall photo fills the column */
 
-/* Trends: switch between cities */
-.t-cities { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 14px; }
-.t-cities a { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); text-decoration: none; font-size: 14px; }
-.t-cities a:hover { color: var(--ink); border-color: var(--muted); }
-.t-cities a[aria-current="page"] { color: var(--ink); border-color: var(--ink); font-weight: 600; }
+/* Trends: switch between cities (same look as the filter toggles), with the date beside it */
+.t-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 12px; }
+.t-top .kicker { margin: 0; }
+.t-cities { display: inline-flex; gap: 4px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); }
+.t-cities a { padding: 5px 14px; border-radius: 999px; color: var(--muted); text-decoration: none; font: 600 14px var(--sans); white-space: nowrap; }
+.t-cities a:hover { color: var(--ink); }
+.t-cities a[aria-current="page"] { background: var(--ink); color: var(--bg); }

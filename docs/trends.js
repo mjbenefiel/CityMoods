@@ -855,7 +855,7 @@
       } catch (e) { /* no close.json yet */ }
       if (!CL) { const b = document.querySelector('#t-per button[data-per="2"]'); if (b) b.hidden = true; }
       const end = new Date(T.updated + "T12:00:00");
-      $("t-kicker").textContent = `${HERE.name} · 311 trends · through ${end.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`;
+      $("t-kicker").textContent = `311 trends · through ${end.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`;
       drawMap(geo);
       setupControls();
       setupFind();

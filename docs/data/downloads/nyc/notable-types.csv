@@ -591,3 +591,33 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-11-27,Friday,Peeling paint or plaster,housing,238,238,1.0,top
 2026-11-27,Friday,Broken door or window,housing,178,183,0.97,top
 2026-11-27,Friday,Street noise,noise,162,388,0.42,top
+2026-11-28,Saturday,Branch or limb has fallen down: blocking sidewalk,trees,31,3,9.54,spike
+2026-11-28,Saturday,Water supply: no water,housing,119,27,4.37,spike
+2026-11-28,Saturday,Fire hydrant running full,water,25,10,2.5,spike
+2026-11-28,Saturday,Traffic signal acting up,streets,80,35,2.3,spike
+2026-11-28,Saturday,Damaged tree,trees,170,31,5.44,spike
+2026-11-28,Saturday,Traffic signal problem,streets,137,70,1.96,spike
+2026-11-28,Saturday,Plumbing,housing,286,166,1.72,spike
+2026-11-28,Saturday,No heat (whole building),heat,656,634,1.04,top
+2026-11-28,Saturday,Loud music/party (next door),noise,567,1005,0.56,top
+2026-11-28,Saturday,Banging/pounding (next door),noise,528,524,1.01,top
+2026-11-28,Saturday,Blocked hydrant,parking,490,580,0.85,top
+2026-11-28,Saturday,Driveway fully blocked,parking,379,438,0.86,top
+2026-11-28,Saturday,No heat (one apartment),heat,351,282,1.24,top
+2026-11-28,Saturday,Posted parking sign violation,parking,299,426,0.7,top
+2026-11-28,Saturday,Loud music/party (on the street),noise,257,478,0.54,top
+2026-11-28,Saturday,No heat and no hot water (whole building),heat,255,209,1.22,top
+2026-11-28,Saturday,Blocked sidewalk,parking,233,254,0.92,top
+2026-11-28,Saturday,Loud music/party (at a business),noise,220,308,0.72,top
+2026-11-28,Saturday,Driveway partly blocked,parking,147,140,1.05,top
+2026-11-28,Saturday,Abandoned car (with plates),parking,129,142,0.91,top
+2026-11-28,Saturday,Commercial overnight parking,parking,104,116,0.89,top
+2026-11-28,Saturday,No heat or hot water,heat,1476,1326,1.11,top
+2026-11-28,Saturday,Illegal parking,parking,1471,1802,0.82,top
+2026-11-28,Saturday,Noisy neighbors,noise,1171,1670,0.7,top
+2026-11-28,Saturday,Blocked driveway,parking,526,578,0.91,top
+2026-11-28,Saturday,Street noise,noise,344,612,0.56,top
+2026-11-28,Saturday,Unsanitary apartment,housing,270,303,0.89,top
+2026-11-28,Saturday,Noisy business,noise,246,374,0.66,top
+2026-11-28,Saturday,Peeling paint or plaster,housing,141,132,1.07,top
+2026-11-28,Saturday,Water leak,housing,133,126,1.06,top

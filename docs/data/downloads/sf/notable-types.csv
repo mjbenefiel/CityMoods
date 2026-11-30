@@ -543,3 +543,30 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-11-28,Saturday,Streetlights,streets,27,18,1.54,top
 2026-11-28,Saturday,Noise,noise,26,66,0.4,top
 2026-11-28,Saturday,Traffic sign,streets,23,14,1.67,top
+2026-11-29,Sunday,Loose garbage,trash,239,302,0.79,top
+2026-11-29,Sunday,Illegal parking,parking,150,181,0.83,top
+2026-11-29,Sunday,Bagged or boxed garbage,trash,101,150,0.68,top
+2026-11-29,Sunday,Furniture,trash,84,83,1.01,top
+2026-11-29,Sunday,Blocked driveway,parking,75,126,0.59,top
+2026-11-29,Sunday,Parking on the sidewalk,parking,68,98,0.7,top
+2026-11-29,Sunday,Overflowing city trash can,trash,57,94,0.61,top
+2026-11-29,Sunday,Blocked driveway (tow requested),parking,36,72,0.5,top
+2026-11-29,Sunday,Abandoned car,parking,30,38,0.78,top
+2026-11-29,Sunday,Lime scooter,parking,28,46,0.61,top
+2026-11-29,Sunday,Mattress,trash,25,24,1.02,top
+2026-11-29,Sunday,Scooter with no license plate,parking,24,28,0.86,top
+2026-11-29,Sunday,Graffiti on pole,trash,23,27,0.85,top
+2026-11-29,Sunday,Fridge or appliance,trash,20,15,1.33,top
+2026-11-29,Sunday,Excessive noise,noise,17,20,0.84,top
+2026-11-29,Sunday,Street cleaning,trash,584,738,0.79,top
+2026-11-29,Sunday,Parking enforcement,parking,368,531,0.69,top
+2026-11-29,Sunday,Blocked street and sidewalk,parking,72,126,0.57,top
+2026-11-29,Sunday,Graffiti (public),trash,61,94,0.65,top
+2026-11-29,Sunday,General request,other,60,81,0.74,top
+2026-11-29,Sunday,Sewer,water,57,61,0.93,top
+2026-11-29,Sunday,Noise,noise,39,41,0.96,top
+2026-11-29,Sunday,Damaged city property,streets,24,18,1.35,top
+2026-11-29,Sunday,Streetlights,streets,22,17,1.31,top
+2026-11-29,Sunday,Litter receptacle maintenance,trash,19,30,0.63,top
+2026-11-29,Sunday,Graffiti (private property),trash,18,38,0.47,top
+2026-11-29,Sunday,Sidewalk and curb,streets,15,24,0.61,top

@@ -281,3 +281,32 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-11-27,Friday,Parking,parking,13,29,0.45,top
 2026-11-27,Friday,Traffic signal,streets,12,10,1.23,top
 2026-11-27,Friday,Program research,other,12,38,0.32,top
+2026-11-28,Saturday,Illegal dumping,trash,611,620,0.99,top
+2026-11-28,Saturday,Graffiti,trash,245,491,0.5,top
+2026-11-28,Saturday,Service not completed (follow-up),trash,240,153,1.57,top
+2026-11-28,Saturday,Dead animal,critters,75,75,1.0,top
+2026-11-28,Saturday,Potholes and pavement,streets,71,59,1.2,top
+2026-11-28,Saturday,Streetlight repair,streets,53,72,0.74,top
+2026-11-28,Saturday,Badly parked scooter or bike,parking,30,33,0.9,top
+2026-11-28,Saturday,Property violation,housing,23,22,1.03,top
+2026-11-28,Saturday,Traffic safety,streets,18,20,0.91,top
+2026-11-28,Saturday,Landscape maintenance,trees,17,40,0.43,top
+2026-11-28,Saturday,"Illegal auto repair or construction, and leaf blower violations",other,16,17,0.93,top
+2026-11-28,Saturday,Obstructions,streets,15,24,0.61,top
+2026-11-28,Saturday,Street tree inspection,trees,13,12,1.08,top
+2026-11-28,Saturday,Sidewalk problem,streets,10,18,0.55,top
+2026-11-29,Sunday,Service not completed (follow-up),trash,128,55,2.32,spike
+2026-11-29,Sunday,Illegal dumping,trash,1194,959,1.25,top
+2026-11-29,Sunday,Graffiti,trash,308,386,0.8,top
+2026-11-29,Sunday,Dead animal,critters,75,73,1.03,top
+2026-11-29,Sunday,Streetlight repair,streets,69,75,0.92,top
+2026-11-29,Sunday,Potholes and pavement,streets,54,54,1.0,top
+2026-11-29,Sunday,Property violation,housing,51,48,1.06,top
+2026-11-29,Sunday,Landscape maintenance,trees,39,42,0.93,top
+2026-11-29,Sunday,Badly parked scooter or bike,parking,28,35,0.8,top
+2026-11-29,Sunday,Obstructions,streets,25,29,0.85,top
+2026-11-29,Sunday,Traffic safety,streets,23,18,1.31,top
+2026-11-29,Sunday,Sidewalk problem,streets,19,11,1.69,top
+2026-11-29,Sunday,Parking,parking,19,20,0.94,top
+2026-11-29,Sunday,Flooding,water,19,11,1.73,top
+2026-11-29,Sunday,Other,other,16,12,1.33,top

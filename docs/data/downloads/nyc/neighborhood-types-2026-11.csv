@@ -16219,3 +16219,690 @@ date,neighborhood_id,neighborhood,borough,request_type,mood,requests
 2026-11-27,QN0203,Woodside,Queens,Blocked hydrant,parking,3
 2026-11-27,QN0203,Woodside,Queens,Entire tree has fallen down: blocking street,trees,3
 2026-11-27,QN0203,Woodside,Queens,No heat (whole building),heat,3
+2026-11-28,BX1104,Allerton,Bronx,No heat and no hot water (whole building),heat,10
+2026-11-28,BX1104,Allerton,Bronx,No heat (whole building),heat,9
+2026-11-28,BX1104,Allerton,Bronx,Loud music/party (next door),noise,5
+2026-11-28,BX1104,Allerton,Bronx,Banging/pounding (next door),noise,4
+2026-11-28,SI0303,Arden Heights-Rossville,Staten Island,Posted parking sign violation,parking,3
+2026-11-28,SI0303,Arden Heights-Rossville,Staten Island,Trash left by property owner,trash,3
+2026-11-28,SI0303,Arden Heights-Rossville,Staten Island,Double parked blocking traffic,parking,3
+2026-11-28,SI0303,Arden Heights-Rossville,Staten Island,Blocked hydrant,parking,3
+2026-11-28,QN0103,Astoria (Central),Queens,Water supply: no water,housing,51
+2026-11-28,QN0103,Astoria (Central),Queens,Blocked sidewalk,parking,17
+2026-11-28,QN0103,Astoria (Central),Queens,Cooking gas: shut-off,housing,13
+2026-11-28,QN0103,Astoria (Central),Queens,Fire escape: rusted or peeling,housing,8
+2026-11-28,QN0103,Astoria (Central),Queens,No heat and no hot water (whole building),heat,4
+2026-11-28,QN0103,Astoria (Central),Queens,Driveway fully blocked,parking,3
+2026-11-28,QN0103,Astoria (Central),Queens,Rat sighting,critters,3
+2026-11-28,QN0103,Astoria (Central),Queens,Loud music/party (on the street),noise,3
+2026-11-28,QN0103,Astoria (Central),Queens,No heat (whole building),heat,3
+2026-11-28,QN0103,Astoria (Central),Queens,Loud music/party (next door),noise,3
+2026-11-28,QN0103,Astoria (Central),Queens,Driveway partly blocked,parking,3
+2026-11-28,QN0104,Astoria (East)-Woodside (North),Queens,Blocked hydrant,parking,4
+2026-11-28,QN0104,Astoria (East)-Woodside (North),Queens,Loud music/party (on the street),noise,3
+2026-11-28,QN0101,Astoria (North)-Ditmars-Steinway,Queens,Blocked hydrant,parking,6
+2026-11-28,QN0101,Astoria (North)-Ditmars-Steinway,Queens,Loud music/party (at a business),noise,3
+2026-11-28,QN1101,Auburndale,Queens,Commercial overnight parking,parking,4
+2026-11-28,QN1101,Auburndale,Queens,Posted parking sign violation,parking,4
+2026-11-28,QN1203,Baisley Park,Queens,Driveway fully blocked,parking,5
+2026-11-28,QN1203,Baisley Park,Queens,Driveway partly blocked,parking,3
+2026-11-28,QN1203,Baisley Park,Queens,Commercial overnight parking,parking,3
+2026-11-28,BK1102,Bath Beach,Brooklyn,No heat (one apartment),heat,4
+2026-11-28,BK1102,Bath Beach,Brooklyn,Blocked hydrant,parking,3
+2026-11-28,BK1102,Bath Beach,Brooklyn,Blocked crosswalk,parking,3
+2026-11-28,BK1001,Bay Ridge,Brooklyn,Blocked hydrant,parking,17
+2026-11-28,BK1001,Bay Ridge,Brooklyn,No heat (whole building),heat,11
+2026-11-28,BK1001,Bay Ridge,Brooklyn,Posted parking sign violation,parking,9
+2026-11-28,BK1001,Bay Ridge,Brooklyn,Construction at odd hours,noise,4
+2026-11-28,BK1001,Bay Ridge,Brooklyn,Banging/pounding (next door),noise,4
+2026-11-28,BK1001,Bay Ridge,Brooklyn,Driveway fully blocked,parking,4
+2026-11-28,BK1001,Bay Ridge,Brooklyn,No heat and no hot water (whole building),heat,4
+2026-11-28,BK1001,Bay Ridge,Brooklyn,No heat (one apartment),heat,4
+2026-11-28,BK1001,Bay Ridge,Brooklyn,Blocked crosswalk,parking,3
+2026-11-28,QN1102,Bayside,Queens,Abandoned car (with plates),parking,3
+2026-11-28,BX0702,Bedford Park,Bronx,Loud music/party (on the street),noise,19
+2026-11-28,BX0702,Bedford Park,Bronx,No heat (whole building),heat,12
+2026-11-28,BX0702,Bedford Park,Bronx,No heat and no hot water (whole building),heat,11
+2026-11-28,BX0702,Bedford Park,Bronx,Loud music/party (next door),noise,7
+2026-11-28,BX0702,Bedford Park,Bronx,Driveway fully blocked,parking,6
+2026-11-28,BX0702,Bedford Park,Bronx,No heat (one apartment),heat,6
+2026-11-28,BX0702,Bedford Park,Bronx,Blocked hydrant,parking,4
+2026-11-28,BX0702,Bedford Park,Bronx,Banging/pounding (next door),noise,4
+2026-11-28,BX0702,Bedford Park,Bronx,Mold,housing,4
+2026-11-28,BX0702,Bedford Park,Bronx,Roaches,housing,3
+2026-11-28,BX0702,Bedford Park,Bronx,Mice,housing,3
+2026-11-28,BX0702,Bedford Park,Bronx,No hot water (one apartment),heat,3
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Banging/pounding (next door),noise,8
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,License plate obscured,parking,8
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Loud music/party (next door),noise,6
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,No heat (one apartment),heat,6
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,No heat (whole building),heat,5
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Loud music/party (at a business),noise,4
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Branch or limb has fallen down: blocking street,trees,4
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Loud music/party (on the street),noise,4
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Mice,housing,4
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Heavy flow: at wall or ceiling,housing,3
+2026-11-28,BK0302,Bedford-Stuyvesant (East),Brooklyn,Mold,housing,3
+2026-11-28,BK0301,Bedford-Stuyvesant (West),Brooklyn,Loud music/party (next door),noise,7
+2026-11-28,BK0301,Bedford-Stuyvesant (West),Brooklyn,No heat (whole building),heat,6
+2026-11-28,BK0301,Bedford-Stuyvesant (West),Brooklyn,Loud music/party (at a business),noise,5
+2026-11-28,BK0301,Bedford-Stuyvesant (West),Brooklyn,No heat and no hot water (whole building),heat,4
+2026-11-28,BK0301,Bedford-Stuyvesant (West),Brooklyn,Loud music/party (on the street),noise,4
+2026-11-28,BK0301,Bedford-Stuyvesant (West),Brooklyn,Blocked bike lane,parking,3
+2026-11-28,QN1302,Bellerose,Queens,Loud music/party (next door),noise,4
+2026-11-28,BX0603,Belmont,Bronx,No heat (one apartment),heat,7
+2026-11-28,BX0603,Belmont,Bronx,No heat (whole building),heat,7
+2026-11-28,BX0603,Belmont,Bronx,Banging/pounding (next door),noise,4
+2026-11-28,BX0603,Belmont,Bronx,Loud music/party (on the street),noise,4
+2026-11-28,BX0603,Belmont,Bronx,Mice,housing,3
+2026-11-28,BX0603,Belmont,Bronx,Roaches,housing,3
+2026-11-28,BK1101,Bensonhurst,Brooklyn,Banging/pounding (next door),noise,45
+2026-11-28,BK1101,Bensonhurst,Brooklyn,Blocked hydrant,parking,35
+2026-11-28,BK1101,Bensonhurst,Brooklyn,Loud music/party (next door),noise,8
+2026-11-28,BK1101,Bensonhurst,Brooklyn,Commercial overnight parking,parking,8
+2026-11-28,BK1101,Bensonhurst,Brooklyn,Driveway fully blocked,parking,7
+2026-11-28,BK1101,Bensonhurst,Brooklyn,No heat (whole building),heat,4
+2026-11-28,BK1101,Bensonhurst,Brooklyn,No heat (one apartment),heat,4
+2026-11-28,BK1202,Borough Park,Brooklyn,Loud music/party (at a business),noise,4
+2026-11-28,BK1202,Borough Park,Brooklyn,Commercial overnight parking,parking,3
+2026-11-28,BK1303,Brighton Beach,Brooklyn,Banging/pounding (next door),noise,4
+2026-11-28,BK1303,Brighton Beach,Brooklyn,No heat (whole building),heat,4
+2026-11-28,BK1303,Brighton Beach,Brooklyn,No heat and no hot water (whole building),heat,3
+2026-11-28,BK1602,Brownsville,Brooklyn,Banging/pounding (next door),noise,12
+2026-11-28,BK1602,Brownsville,Brooklyn,Loud music/party (next door),noise,5
+2026-11-28,BK1602,Brownsville,Brooklyn,No heat (whole building),heat,4
+2026-11-28,BK1602,Brownsville,Brooklyn,No heat (one apartment),heat,3
+2026-11-28,BK0402,Bushwick (East),Brooklyn,Loud music/party (next door),noise,7
+2026-11-28,BK0402,Bushwick (East),Brooklyn,Blocked hydrant,parking,5
+2026-11-28,BK0402,Bushwick (East),Brooklyn,No hot water (whole building),heat,3
+2026-11-28,BK0401,Bushwick (West),Brooklyn,Loud music/party (at a business),noise,11
+2026-11-28,BK0401,Bushwick (West),Brooklyn,Loud music/party (on the street),noise,9
+2026-11-28,BK0401,Bushwick (West),Brooklyn,Loud music/party (next door),noise,6
+2026-11-28,BK0401,Bushwick (West),Brooklyn,Blocked sidewalk,parking,4
+2026-11-28,BK0401,Bushwick (West),Brooklyn,Banging/pounding (next door),noise,3
+2026-11-28,BK0401,Bushwick (West),Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,BK0401,Bushwick (West),Brooklyn,No heat (one apartment),heat,3
+2026-11-28,QN1304,Cambria Heights,Queens,Commercial overnight parking,parking,3
+2026-11-28,BK1803,Canarsie,Brooklyn,Driveway fully blocked,parking,6
+2026-11-28,BK1803,Canarsie,Brooklyn,Blocked hydrant,parking,5
+2026-11-28,BK1803,Canarsie,Brooklyn,Driveway partly blocked,parking,4
+2026-11-28,BK1803,Canarsie,Brooklyn,Trash or recycling not secure,trash,3
+2026-11-28,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Blocked sidewalk,parking,16
+2026-11-28,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Posted parking sign violation,parking,7
+2026-11-28,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Cone: street,streets,6
+2026-11-28,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Blocked crosswalk,parking,3
+2026-11-28,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Blocked hydrant,parking,3
+2026-11-28,BX0903,Castle Hill-Unionport,Bronx,Banging/pounding (next door),noise,8
+2026-11-28,BX0903,Castle Hill-Unionport,Bronx,No heat (whole building),heat,6
+2026-11-28,BX0903,Castle Hill-Unionport,Bronx,Blocked hydrant,parking,3
+2026-11-28,MN0401,Chelsea-Hudson Yards,Manhattan,Posted parking sign violation,parking,7
+2026-11-28,MN0401,Chelsea-Hudson Yards,Manhattan,No heat (whole building),heat,5
+2026-11-28,MN0301,Chinatown-Two Bridges,Manhattan,Loud music/party (next door),noise,5
+2026-11-28,BX0302,Claremont Village-Claremont (East),Bronx,Loud music/party (next door),noise,16
+2026-11-28,BX0302,Claremont Village-Claremont (East),Bronx,Banging/pounding (next door),noise,8
+2026-11-28,BX0302,Claremont Village-Claremont (East),Bronx,Driveway fully blocked,parking,5
+2026-11-28,BK0204,Clinton Hill,Brooklyn,Blocked sidewalk,parking,12
+2026-11-28,BK0204,Clinton Hill,Brooklyn,Posted parking sign violation,parking,5
+2026-11-28,QN0701,College Point,Queens,Blocked hydrant,parking,5
+2026-11-28,QN0701,College Point,Queens,Driveway fully blocked,parking,4
+2026-11-28,QN0701,College Point,Queens,Loud music/party (next door),noise,3
+2026-11-28,BX0401,Concourse-Concourse Village,Bronx,No heat (whole building),heat,15
+2026-11-28,BX0401,Concourse-Concourse Village,Bronx,Banging/pounding (next door),noise,9
+2026-11-28,BX0401,Concourse-Concourse Village,Bronx,No heat (one apartment),heat,8
+2026-11-28,BX0401,Concourse-Concourse Village,Bronx,Loud music/party (next door),noise,6
+2026-11-28,BX0401,Concourse-Concourse Village,Bronx,No heat and no hot water (whole building),heat,4
+2026-11-28,BX0401,Concourse-Concourse Village,Bronx,Posted parking sign violation,parking,3
+2026-11-28,BX0401,Concourse-Concourse Village,Bronx,Mold,housing,3
+2026-11-28,BK1302,Coney Island-Sea Gate,Brooklyn,Posted parking sign violation,parking,19
+2026-11-28,BK1302,Coney Island-Sea Gate,Brooklyn,No hot water (whole building),heat,7
+2026-11-28,BK1302,Coney Island-Sea Gate,Brooklyn,Banging/pounding (next door),noise,6
+2026-11-28,BK1302,Coney Island-Sea Gate,Brooklyn,No heat and no hot water (whole building),heat,3
+2026-11-28,QN0402,Corona,Queens,Banging/pounding (next door),noise,5
+2026-11-28,QN0402,Corona,Queens,Driveway fully blocked,parking,5
+2026-11-28,QN0402,Corona,Queens,Blocked sidewalk,parking,4
+2026-11-28,BX0303,Crotona Park East,Bronx,No heat (one apartment),heat,5
+2026-11-28,BX0303,Crotona Park East,Bronx,Banging/pounding (next door),noise,3
+2026-11-28,BK0802,Crown Heights (North),Brooklyn,No heat (whole building),heat,17
+2026-11-28,BK0802,Crown Heights (North),Brooklyn,Loud music/party (next door),noise,10
+2026-11-28,BK0802,Crown Heights (North),Brooklyn,No heat (one apartment),heat,5
+2026-11-28,BK0802,Crown Heights (North),Brooklyn,Loud music/party (at a business),noise,4
+2026-11-28,BK0802,Crown Heights (North),Brooklyn,No heat and no hot water (whole building),heat,4
+2026-11-28,BK0802,Crown Heights (North),Brooklyn,Mold,housing,3
+2026-11-28,BK0802,Crown Heights (North),Brooklyn,Banging/pounding (next door),noise,3
+2026-11-28,BK0802,Crown Heights (North),Brooklyn,Blocked hydrant,parking,3
+2026-11-28,BK0901,Crown Heights (South),Brooklyn,No heat (whole building),heat,7
+2026-11-28,BK0901,Crown Heights (South),Brooklyn,No heat (one apartment),heat,6
+2026-11-28,BK0901,Crown Heights (South),Brooklyn,Loud music/party (on the street),noise,5
+2026-11-28,BK0901,Crown Heights (South),Brooklyn,Banging/pounding (next door),noise,5
+2026-11-28,BK0901,Crown Heights (South),Brooklyn,Roaches,housing,3
+2026-11-28,BK0501,Cypress Hills,Brooklyn,Blocked hydrant,parking,15
+2026-11-28,BK0501,Cypress Hills,Brooklyn,Loud music/party (next door),noise,10
+2026-11-28,BK0501,Cypress Hills,Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,BK0501,Cypress Hills,Brooklyn,Blocked sidewalk,parking,3
+2026-11-28,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Blocked sidewalk,parking,14
+2026-11-28,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Posted parking sign violation,parking,11
+2026-11-28,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Banging/pounding (next door),noise,9
+2026-11-28,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Loud music/party (next door),noise,9
+2026-11-28,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Lead test kit request,housing,4
+2026-11-28,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Blocked hydrant,parking,3
+2026-11-28,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Loud talking (on the street),noise,3
+2026-11-28,BK1002,Dyker Heights,Brooklyn,Blocked hydrant,parking,13
+2026-11-28,QN0302,East Elmhurst,Queens,Driveway fully blocked,parking,3
+2026-11-28,BK1701,East Flatbush-Erasmus,Brooklyn,No heat (whole building),heat,19
+2026-11-28,BK1701,East Flatbush-Erasmus,Brooklyn,Loud music/party (next door),noise,8
+2026-11-28,BK1701,East Flatbush-Erasmus,Brooklyn,Banging/pounding (next door),noise,5
+2026-11-28,BK1701,East Flatbush-Erasmus,Brooklyn,Driveway fully blocked,parking,4
+2026-11-28,BK1701,East Flatbush-Erasmus,Brooklyn,No heat (one apartment),heat,4
+2026-11-28,BK1701,East Flatbush-Erasmus,Brooklyn,Loud talking (on the street),noise,3
+2026-11-28,BK1701,East Flatbush-Erasmus,Brooklyn,Blocked crosswalk,parking,3
+2026-11-28,BK1702,East Flatbush-Farragut,Brooklyn,Banging/pounding (next door),noise,5
+2026-11-28,BK1702,East Flatbush-Farragut,Brooklyn,Abandoned car (with plates),parking,4
+2026-11-28,BK1702,East Flatbush-Farragut,Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,BK1704,East Flatbush-Remsen Village,Brooklyn,No heat (whole building),heat,6
+2026-11-28,BK1704,East Flatbush-Remsen Village,Brooklyn,Loud music/party (next door),noise,4
+2026-11-28,BK1704,East Flatbush-Remsen Village,Brooklyn,Banging/pounding (next door),noise,3
+2026-11-28,BK1704,East Flatbush-Remsen Village,Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,BK1704,East Flatbush-Remsen Village,Brooklyn,No heat (one apartment),heat,3
+2026-11-28,BK1703,East Flatbush-Rugby,Brooklyn,Banging/pounding (next door),noise,4
+2026-11-28,QN0705,East Flushing,Queens,Driveway partly blocked,parking,5
+2026-11-28,MN1102,East Harlem (North),Manhattan,Loud music/party (at a business),noise,6
+2026-11-28,MN1102,East Harlem (North),Manhattan,No heat (one apartment),heat,6
+2026-11-28,MN1102,East Harlem (North),Manhattan,Slow leak: at wall or ceiling,housing,4
+2026-11-28,MN1102,East Harlem (North),Manhattan,Loud music/party (on the street),noise,3
+2026-11-28,MN1102,East Harlem (North),Manhattan,Banging/pounding (next door),noise,3
+2026-11-28,MN1102,East Harlem (North),Manhattan,No heat and no hot water (whole building),heat,3
+2026-11-28,MN1101,East Harlem (South),Manhattan,No heat (one apartment),heat,5
+2026-11-28,MN1101,East Harlem (South),Manhattan,No heat (whole building),heat,4
+2026-11-28,MN1101,East Harlem (South),Manhattan,Loud music/party (on the street),noise,3
+2026-11-28,MN0604,East Midtown-Turtle Bay,Manhattan,Posted parking sign violation,parking,3
+2026-11-28,MN0604,East Midtown-Turtle Bay,Manhattan,Lawn care equipment,noise,3
+2026-11-28,BK0502,East New York (North),Brooklyn,Loud music/party (next door),noise,7
+2026-11-28,BK0502,East New York (North),Brooklyn,Driveway fully blocked,parking,4
+2026-11-28,BK0502,East New York (North),Brooklyn,No heat (one apartment),heat,3
+2026-11-28,BK0502,East New York (North),Brooklyn,Blocked sidewalk,parking,3
+2026-11-28,BK0502,East New York (North),Brooklyn,No heat (whole building),heat,3
+2026-11-28,BK0502,East New York (North),Brooklyn,Banging/pounding (next door),noise,3
+2026-11-28,BK0505,East New York-City Line,Brooklyn,Loud music/party (next door),noise,5
+2026-11-28,BK0505,East New York-City Line,Brooklyn,No heat (whole building),heat,5
+2026-11-28,BK0505,East New York-City Line,Brooklyn,No heat and no hot water (whole building),heat,4
+2026-11-28,BK0503,East New York-New Lots,Brooklyn,Banging/pounding (next door),noise,8
+2026-11-28,BK0503,East New York-New Lots,Brooklyn,Loud music/party (next door),noise,3
+2026-11-28,BK0503,East New York-New Lots,Brooklyn,Ceiling: collapsing or falling,housing,3
+2026-11-28,BK0503,East New York-New Lots,Brooklyn,No heat (one apartment),heat,3
+2026-11-28,MN0303,East Village,Manhattan,No heat (whole building),heat,9
+2026-11-28,MN0303,East Village,Manhattan,Loud music/party (next door),noise,7
+2026-11-28,MN0303,East Village,Manhattan,Trash left by property owner,trash,6
+2026-11-28,MN0303,East Village,Manhattan,Loud music/party (on the street),noise,5
+2026-11-28,MN0303,East Village,Manhattan,Loud music/party (at a business),noise,3
+2026-11-28,MN0303,East Village,Manhattan,No heat (one apartment),heat,3
+2026-11-28,MN0303,East Village,Manhattan,Graffiti,trash,3
+2026-11-28,BK0104,East Williamsburg,Brooklyn,Loud music/party (next door),noise,9
+2026-11-28,BK0104,East Williamsburg,Brooklyn,No heat (one apartment),heat,7
+2026-11-28,BK0104,East Williamsburg,Brooklyn,Inadequate or no heat,heat,4
+2026-11-28,BK0104,East Williamsburg,Brooklyn,Loud music/party (at a business),noise,3
+2026-11-28,BK0104,East Williamsburg,Brooklyn,Posted parking sign violation,parking,3
+2026-11-28,BX1202,Eastchester-Edenwald-Baychester,Bronx,Banging/pounding (next door),noise,9
+2026-11-28,BX1202,Eastchester-Edenwald-Baychester,Bronx,Loud music/party (next door),noise,6
+2026-11-28,BX1202,Eastchester-Edenwald-Baychester,Bronx,Branch cracked and will fall: hanging from wires,trees,3
+2026-11-28,BX1202,Eastchester-Edenwald-Baychester,Bronx,Commercial overnight parking,parking,3
+2026-11-28,QN0401,Elmhurst,Queens,No heat (whole building),heat,12
+2026-11-28,QN0401,Elmhurst,Queens,Loud music/party (next door),noise,9
+2026-11-28,QN0401,Elmhurst,Queens,Driveway fully blocked,parking,9
+2026-11-28,QN0401,Elmhurst,Queens,Banging/pounding (next door),noise,7
+2026-11-28,QN0401,Elmhurst,Queens,Driveway partly blocked,parking,6
+2026-11-28,QN0401,Elmhurst,Queens,No heat (one apartment),heat,5
+2026-11-28,QN0401,Elmhurst,Queens,Blocked hydrant,parking,4
+2026-11-28,QN0401,Elmhurst,Queens,Loud music/party (at a business),noise,4
+2026-11-28,QN0401,Elmhurst,Queens,No heat and no hot water (one apartment),heat,4
+2026-11-28,QN0401,Elmhurst,Queens,Blocked sidewalk,parking,4
+2026-11-28,QN0401,Elmhurst,Queens,No heat and no hot water (whole building),heat,3
+2026-11-28,QN1401,Far Rockaway-Bayswater,Queens,Loud music/party (next door),noise,6
+2026-11-28,QN1401,Far Rockaway-Bayswater,Queens,No heat (one apartment),heat,5
+2026-11-28,QN1401,Far Rockaway-Bayswater,Queens,No heat (whole building),heat,5
+2026-11-28,QN1401,Far Rockaway-Bayswater,Queens,Blocked hydrant,parking,4
+2026-11-28,QN1401,Far Rockaway-Bayswater,Queens,Banging/pounding (next door),noise,3
+2026-11-28,MN0101,Financial District-Battery Park City,Manhattan,Loud music/party (on the street),noise,3
+2026-11-28,BK1401,Flatbush,Brooklyn,Banging/pounding (next door),noise,25
+2026-11-28,BK1401,Flatbush,Brooklyn,No heat (whole building),heat,17
+2026-11-28,BK1401,Flatbush,Brooklyn,Loud music/party (next door),noise,13
+2026-11-28,BK1401,Flatbush,Brooklyn,No heat and no hot water (whole building),heat,11
+2026-11-28,BK1401,Flatbush,Brooklyn,No heat (one apartment),heat,10
+2026-11-28,BK1401,Flatbush,Brooklyn,Loud music/party (at a business),noise,3
+2026-11-28,BK1401,Flatbush,Brooklyn,Toilet: flush handle broken or missing,housing,3
+2026-11-28,BK1401,Flatbush,Brooklyn,No heat and no hot water (one apartment),heat,3
+2026-11-28,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,Driveway fully blocked,parking,5
+2026-11-28,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,No heat (whole building),heat,4
+2026-11-28,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,Clogged storm drain,water,3
+2026-11-28,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,Posted parking sign violation,parking,3
+2026-11-28,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,Posted notice or order removed/tampered with,housing,3
+2026-11-28,BK1801,Flatlands,Brooklyn,Driveway fully blocked,parking,6
+2026-11-28,BK1801,Flatlands,Brooklyn,Blocked hydrant,parking,5
+2026-11-28,BK1801,Flatlands,Brooklyn,Loud music/party (next door),noise,5
+2026-11-28,BK1801,Flatlands,Brooklyn,Parking permit improper use: blocking driveway,parking,3
+2026-11-28,QN8191,Flushing Meadows-Corona Park,Queens,Loud music/party (on the street),noise,5
+2026-11-28,QN0707,Flushing-Willets Point,Queens,No heat (whole building),heat,8
+2026-11-28,QN0707,Flushing-Willets Point,Queens,No heat and no hot water (whole building),heat,4
+2026-11-28,QN0707,Flushing-Willets Point,Queens,Driveway fully blocked,parking,3
+2026-11-28,BX0503,Fordham Heights,Bronx,Loud music/party (next door),noise,7
+2026-11-28,BX0503,Fordham Heights,Bronx,No heat (whole building),heat,5
+2026-11-28,BX0503,Fordham Heights,Bronx,Loud music/party (on the street),noise,4
+2026-11-28,BX0503,Fordham Heights,Bronx,No heat and no hot water (whole building),heat,4
+2026-11-28,BX0503,Fordham Heights,Bronx,No heat (one apartment),heat,4
+2026-11-28,QN0602,Forest Hills,Queens,Banging/pounding (next door),noise,10
+2026-11-28,QN0602,Forest Hills,Queens,No heat (whole building),heat,9
+2026-11-28,QN0602,Forest Hills,Queens,No heat and no hot water (whole building),heat,5
+2026-11-28,QN0602,Forest Hills,Queens,Branch or limb has fallen down: blocking sidewalk,trees,3
+2026-11-28,QN0602,Forest Hills,Queens,Loud music/party (next door),noise,3
+2026-11-28,BK0203,Fort Greene,Brooklyn,Posted parking sign violation,parking,8
+2026-11-28,BK0203,Fort Greene,Brooklyn,Blocked hydrant,parking,6
+2026-11-28,BK0203,Fort Greene,Brooklyn,Blocked bike lane,parking,3
+2026-11-28,BK0203,Fort Greene,Brooklyn,Branch or limb has fallen down: blocking sidewalk,trees,3
+2026-11-28,QN0803,Fresh Meadows-Utopia,Queens,Loud music/party (next door),noise,4
+2026-11-28,QN0503,Glendale,Queens,Blocked hydrant,parking,8
+2026-11-28,QN0503,Glendale,Queens,Abandoned car (with plates),parking,3
+2026-11-28,MN0602,Gramercy,Manhattan,Banging/pounding (next door),noise,3
+2026-11-28,BK1501,Gravesend (East)-Homecrest,Brooklyn,Loud music/party (next door),noise,8
+2026-11-28,BK1501,Gravesend (East)-Homecrest,Brooklyn,Blocked sidewalk,parking,8
+2026-11-28,BK1501,Gravesend (East)-Homecrest,Brooklyn,Banging/pounding (next door),noise,4
+2026-11-28,BK1501,Gravesend (East)-Homecrest,Brooklyn,Commercial overnight parking,parking,3
+2026-11-28,BK1501,Gravesend (East)-Homecrest,Brooklyn,Blocked hydrant,parking,3
+2026-11-28,BK1501,Gravesend (East)-Homecrest,Brooklyn,No heat (one apartment),heat,3
+2026-11-28,BK1301,Gravesend (South),Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Blocked hydrant,parking,14
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Driveway partly blocked,parking,4
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Traffic signal acting up,streets,4
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Driveway fully blocked,parking,4
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Loud music/party (at a business),noise,3
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Banging/pounding (next door),noise,3
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Tree leaning/uprooted: leaning,trees,3
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Posted parking sign violation,parking,3
+2026-11-28,BK1103,Gravesend (West),Brooklyn,Commercial overnight parking,parking,3
+2026-11-28,SI0302,Great Kills-Eltingville,Staten Island,Loud music/party (next door),noise,9
+2026-11-28,SI0302,Great Kills-Eltingville,Staten Island,"Rough, pitted or cracked roads",streets,3
+2026-11-28,SI0302,Great Kills-Eltingville,Staten Island,Street light out,streets,3
+2026-11-28,BK0101,Greenpoint,Brooklyn,Blocked sidewalk,parking,13
+2026-11-28,BK0101,Greenpoint,Brooklyn,Loud music/party (next door),noise,3
+2026-11-28,BK0101,Greenpoint,Brooklyn,Dog off leash,critters,3
+2026-11-28,BK0101,Greenpoint,Brooklyn,Blocked crosswalk,parking,3
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,No heat (whole building),heat,32
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Loud music/party (at a business),noise,16
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Loud music/party (next door),noise,14
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,No hot water (whole building),heat,12
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,No heat and no hot water (whole building),heat,9
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Loud music/party (on the street),noise,8
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Blocked bike lane,parking,3
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,No heat and no hot water (one apartment),heat,3
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Loud talking (next door),noise,3
+2026-11-28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,No heat (one apartment),heat,3
+2026-11-28,MN1002,Harlem (North),Manhattan,Loud music/party (next door),noise,17
+2026-11-28,MN1002,Harlem (North),Manhattan,No heat (whole building),heat,17
+2026-11-28,MN1002,Harlem (North),Manhattan,No heat and no hot water (whole building),heat,10
+2026-11-28,MN1002,Harlem (North),Manhattan,Banging/pounding (next door),noise,9
+2026-11-28,MN1002,Harlem (North),Manhattan,Loud music/party (at a business),noise,6
+2026-11-28,MN1002,Harlem (North),Manhattan,No heat (one apartment),heat,6
+2026-11-28,MN1002,Harlem (North),Manhattan,Mice,housing,5
+2026-11-28,MN1002,Harlem (North),Manhattan,No heat and no hot water (one apartment),heat,5
+2026-11-28,MN1002,Harlem (North),Manhattan,Loud talking (on the street),noise,4
+2026-11-28,MN1002,Harlem (North),Manhattan,No hot water (whole building),heat,4
+2026-11-28,MN1002,Harlem (North),Manhattan,Loud music/party (on the street),noise,4
+2026-11-28,MN1001,Harlem (South),Manhattan,Loud music/party (at a business),noise,10
+2026-11-28,MN1001,Harlem (South),Manhattan,No heat (whole building),heat,10
+2026-11-28,MN1001,Harlem (South),Manhattan,Blocked sidewalk,parking,8
+2026-11-28,MN1001,Harlem (South),Manhattan,Loud talking (on the street),noise,4
+2026-11-28,MN1001,Harlem (South),Manhattan,Banging/pounding (next door),noise,4
+2026-11-28,MN1001,Harlem (South),Manhattan,Water supply: no water,housing,3
+2026-11-28,MN1001,Harlem (South),Manhattan,No heat and no hot water (whole building),heat,3
+2026-11-28,MN1001,Harlem (South),Manhattan,Elevator out,housing,3
+2026-11-28,MN1001,Harlem (South),Manhattan,No hot water (whole building),heat,3
+2026-11-28,MN0402,Hell's Kitchen,Manhattan,Loud music/party (next door),noise,5
+2026-11-28,MN0402,Hell's Kitchen,Manhattan,Blocked hydrant,parking,4
+2026-11-28,BX0402,Highbridge,Bronx,Loud music/party (next door),noise,6
+2026-11-28,BX0402,Highbridge,Bronx,Loud music/party (on the street),noise,6
+2026-11-28,BX0402,Highbridge,Bronx,No heat and no hot water (whole building),heat,5
+2026-11-28,BX0402,Highbridge,Bronx,No heat (one apartment),heat,5
+2026-11-28,BX0402,Highbridge,Bronx,No heat (whole building),heat,4
+2026-11-28,BX0402,Highbridge,Bronx,Banging/pounding (next door),noise,3
+2026-11-28,QN1206,Hollis,Queens,Driveway fully blocked,parking,4
+2026-11-28,QN1003,Howard Beach-Lindenwood,Queens,Abandoned car (with plates),parking,4
+2026-11-28,QN1003,Howard Beach-Lindenwood,Queens,Blocked hydrant,parking,3
+2026-11-28,BX0201,Hunts Point,Bronx,No heat and no hot water (whole building),heat,4
+2026-11-28,BX0201,Hunts Point,Bronx,Dumped stuff to haul away,trash,3
+2026-11-28,MN1203,Inwood,Manhattan,No heat and no hot water (whole building),heat,9
+2026-11-28,MN1203,Inwood,Manhattan,No heat (whole building),heat,5
+2026-11-28,MN1203,Inwood,Manhattan,Banging/pounding (next door),noise,4
+2026-11-28,MN1203,Inwood,Manhattan,Loud music/party (on the street),noise,4
+2026-11-28,MN1203,Inwood,Manhattan,Loud music/party (next door),noise,4
+2026-11-28,MN1203,Inwood,Manhattan,No hot water (whole building),heat,3
+2026-11-28,QN0301,Jackson Heights,Queens,Blocked hydrant,parking,18
+2026-11-28,QN0301,Jackson Heights,Queens,Driveway fully blocked,parking,15
+2026-11-28,QN0301,Jackson Heights,Queens,No heat (whole building),heat,13
+2026-11-28,QN0301,Jackson Heights,Queens,Blocked crosswalk,parking,9
+2026-11-28,QN0301,Jackson Heights,Queens,Banging/pounding (next door),noise,7
+2026-11-28,QN0301,Jackson Heights,Queens,Car/truck horn,noise,6
+2026-11-28,QN0301,Jackson Heights,Queens,Traffic signal acting up,streets,4
+2026-11-28,QN0301,Jackson Heights,Queens,Loud music/party (next door),noise,4
+2026-11-28,QN0301,Jackson Heights,Queens,Abandoned car (with plates),parking,4
+2026-11-28,QN0301,Jackson Heights,Queens,Loud music/party (at a business),noise,3
+2026-11-28,QN0301,Jackson Heights,Queens,Loud music/party (on the street),noise,3
+2026-11-28,QN0301,Jackson Heights,Queens,Blocked sidewalk,parking,3
+2026-11-28,QN0301,Jackson Heights,Queens,Driveway partly blocked,parking,3
+2026-11-28,QN0301,Jackson Heights,Queens,No heat (one apartment),heat,3
+2026-11-28,QN1201,Jamaica,Queens,Banging/pounding (next door),noise,11
+2026-11-28,QN1201,Jamaica,Queens,No heat (one apartment),heat,9
+2026-11-28,QN1201,Jamaica,Queens,No heat (whole building),heat,7
+2026-11-28,QN1201,Jamaica,Queens,Driveway fully blocked,parking,5
+2026-11-28,QN1201,Jamaica,Queens,Posted parking sign violation,parking,4
+2026-11-28,QN1201,Jamaica,Queens,Driveway partly blocked,parking,3
+2026-11-28,QN0805,Jamaica Hills-Briarwood,Queens,Banging/pounding (next door),noise,6
+2026-11-28,QN0805,Jamaica Hills-Briarwood,Queens,Signage missing: housing information notice,housing,3
+2026-11-28,BK1203,Kensington,Brooklyn,No heat (whole building),heat,7
+2026-11-28,BK1203,Kensington,Brooklyn,Banging/pounding (next door),noise,6
+2026-11-28,BK1203,Kensington,Brooklyn,Loud music/party (next door),noise,3
+2026-11-28,QN0901,Kew Gardens,Queens,No heat (whole building),heat,8
+2026-11-28,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,No heat and no hot water (whole building),heat,6
+2026-11-28,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Banging/pounding (next door),noise,5
+2026-11-28,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,No heat (whole building),heat,5
+2026-11-28,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Posted parking sign violation,parking,5
+2026-11-28,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Blocked hydrant,parking,5
+2026-11-28,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Loud talking (next door),noise,4
+2026-11-28,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Loud music/party (next door),noise,3
+2026-11-28,BX0802,Kingsbridge-Marble Hill,Bronx,Blocked hydrant,parking,6
+2026-11-28,BX0802,Kingsbridge-Marble Hill,Bronx,No heat and no hot water (whole building),heat,6
+2026-11-28,BX0802,Kingsbridge-Marble Hill,Bronx,No heat (whole building),heat,6
+2026-11-28,BX0802,Kingsbridge-Marble Hill,Bronx,Loud music/party (next door),noise,5
+2026-11-28,BX0802,Kingsbridge-Marble Hill,Bronx,Car/truck music,noise,3
+2026-11-28,BX0802,Kingsbridge-Marble Hill,Bronx,Loud music/party (on the street),noise,3
+2026-11-28,BX0802,Kingsbridge-Marble Hill,Bronx,Banging/pounding (next door),noise,3
+2026-11-28,QN0201,Long Island City-Hunters Point,Queens,Blocked sidewalk,parking,24
+2026-11-28,QN0201,Long Island City-Hunters Point,Queens,Blocked hydrant,parking,9
+2026-11-28,QN0201,Long Island City-Hunters Point,Queens,Posted parking sign violation,parking,6
+2026-11-28,BX0202,Longwood,Bronx,No heat (whole building),heat,13
+2026-11-28,BX0202,Longwood,Bronx,No heat (one apartment),heat,11
+2026-11-28,BX0202,Longwood,Bronx,No heat and no hot water (whole building),heat,7
+2026-11-28,MN0302,Lower East Side,Manhattan,Truck route violation,streets,39
+2026-11-28,MN0302,Lower East Side,Manhattan,Blocked bike lane,parking,9
+2026-11-28,MN0302,Lower East Side,Manhattan,Graffiti,trash,8
+2026-11-28,MN0302,Lower East Side,Manhattan,Car/truck music,noise,4
+2026-11-28,BK1502,Madison,Brooklyn,Banging/pounding (next door),noise,5
+2026-11-28,BK1502,Madison,Brooklyn,No heat (whole building),heat,4
+2026-11-28,BK1502,Madison,Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,MN0902,Manhattanville-West Harlem,Manhattan,No hot water (whole building),heat,5
+2026-11-28,MN0902,Manhattanville-West Harlem,Manhattan,Loud music/party (next door),noise,3
+2026-11-28,MN0902,Manhattanville-West Harlem,Manhattan,No heat and no hot water (whole building),heat,3
+2026-11-28,BK1204,Mapleton-Midwood (West),Brooklyn,Defacement,streets,3
+2026-11-28,BK1204,Mapleton-Midwood (West),Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,Double parked blocking traffic,parking,10
+2026-11-28,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,Driveway partly blocked,parking,4
+2026-11-28,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,No heat (one apartment),heat,4
+2026-11-28,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,Blocked hydrant,parking,3
+2026-11-28,BK1891,Marine Park-Plumb Island,Brooklyn,Wildlife sighting,critters,3
+2026-11-28,QN0501,Maspeth,Queens,Blocked hydrant,parking,9
+2026-11-28,QN0501,Maspeth,Queens,Driveway fully blocked,parking,7
+2026-11-28,QN0501,Maspeth,Queens,Posted parking sign violation,parking,5
+2026-11-28,QN0501,Maspeth,Queens,Abandoned car (with plates),parking,3
+2026-11-28,BX0102,Melrose,Bronx,Banging/pounding (next door),noise,3
+2026-11-28,BX0102,Melrose,Bronx,Mice,housing,3
+2026-11-28,BX0102,Melrose,Bronx,Loud music/party (next door),noise,3
+2026-11-28,BX0102,Melrose,Bronx,Blocked hydrant,parking,3
+2026-11-28,QN0504,Middle Village,Queens,Loud music/party (next door),noise,7
+2026-11-28,QN0504,Middle Village,Queens,Posted parking sign violation,parking,3
+2026-11-28,MN0501,Midtown South-Flatiron-Union Square,Manhattan,Traffic signal acting up,streets,3
+2026-11-28,MN0501,Midtown South-Flatiron-Union Square,Manhattan,Loud music/party (next door),noise,3
+2026-11-28,MN0502,Midtown-Times Square,Manhattan,Posted parking sign violation,parking,13
+2026-11-28,MN0502,Midtown-Times Square,Manhattan,Traffic signal acting up,streets,11
+2026-11-28,MN0502,Midtown-Times Square,Manhattan,Car/truck music,noise,7
+2026-11-28,MN0502,Midtown-Times Square,Manhattan,No heat (whole building),heat,3
+2026-11-28,MN0502,Midtown-Times Square,Manhattan,Blocked crosswalk,parking,3
+2026-11-28,BK1403,Midwood,Brooklyn,No heat (whole building),heat,6
+2026-11-28,BK1403,Midwood,Brooklyn,Banging/pounding (next door),noise,5
+2026-11-28,BK1403,Midwood,Brooklyn,Blocked hydrant,parking,4
+2026-11-28,BK1403,Midwood,Brooklyn,No heat (one apartment),heat,3
+2026-11-28,BX1102,Morris Park,Bronx,Posted parking sign violation,parking,5
+2026-11-28,BX1102,Morris Park,Bronx,No heat (whole building),heat,5
+2026-11-28,BX1102,Morris Park,Bronx,Loud music/party (next door),noise,5
+2026-11-28,BX1102,Morris Park,Bronx,Driveway fully blocked,parking,3
+2026-11-28,BX0301,Morrisania,Bronx,Banging/pounding (next door),noise,6
+2026-11-28,BX0301,Morrisania,Bronx,No heat (whole building),heat,6
+2026-11-28,BX0301,Morrisania,Bronx,No heat and no hot water (whole building),heat,3
+2026-11-28,BX0301,Morrisania,Bronx,No heat (one apartment),heat,3
+2026-11-28,BX0101,Mott Haven-Port Morris,Bronx,Banging/pounding (next door),noise,9
+2026-11-28,BX0101,Mott Haven-Port Morris,Bronx,No heat (whole building),heat,5
+2026-11-28,BX0101,Mott Haven-Port Morris,Bronx,Posted parking sign violation,parking,4
+2026-11-28,BX0101,Mott Haven-Port Morris,Bronx,Driveway fully blocked,parking,4
+2026-11-28,BX0101,Mott Haven-Port Morris,Bronx,Blocked hydrant,parking,4
+2026-11-28,BX0101,Mott Haven-Port Morris,Bronx,Loud music/party (next door),noise,3
+2026-11-28,BX0101,Mott Haven-Port Morris,Bronx,Loud talking (next door),noise,3
+2026-11-28,BX0403,Mount Eden-Claremont (West),Bronx,No heat (whole building),heat,7
+2026-11-28,BX0403,Mount Eden-Claremont (West),Bronx,Double parked blocking traffic,parking,6
+2026-11-28,BX0403,Mount Eden-Claremont (West),Bronx,Blocked hydrant,parking,5
+2026-11-28,BX0403,Mount Eden-Claremont (West),Bronx,Loud music/party (next door),noise,5
+2026-11-28,BX0403,Mount Eden-Claremont (West),Bronx,No heat (one apartment),heat,3
+2026-11-28,BX0502,Mount Hope,Bronx,Banging/pounding (next door),noise,17
+2026-11-28,BX0502,Mount Hope,Bronx,Loud music/party (next door),noise,13
+2026-11-28,BX0502,Mount Hope,Bronx,No heat (whole building),heat,11
+2026-11-28,BX0502,Mount Hope,Bronx,Double parked blocking traffic,parking,6
+2026-11-28,BX0502,Mount Hope,Bronx,Loud talking (next door),noise,6
+2026-11-28,BX0502,Mount Hope,Bronx,No heat and no hot water (whole building),heat,4
+2026-11-28,BX0502,Mount Hope,Bronx,No heat (one apartment),heat,4
+2026-11-28,BX0502,Mount Hope,Bronx,Driveway fully blocked,parking,3
+2026-11-28,QN0704,Murray Hill-Broadway Flushing,Queens,Posted parking sign violation,parking,6
+2026-11-28,QN0704,Murray Hill-Broadway Flushing,Queens,Blocked hydrant,parking,5
+2026-11-28,QN0704,Murray Hill-Broadway Flushing,Queens,Loud music/party (next door),noise,4
+2026-11-28,QN0704,Murray Hill-Broadway Flushing,Queens,Branch or limb has fallen down: blocking sidewalk,trees,4
+2026-11-28,QN0704,Murray Hill-Broadway Flushing,Queens,Driveway fully blocked,parking,4
+2026-11-28,QN0704,Murray Hill-Broadway Flushing,Queens,Illegal conversion of residential building/space,housing,4
+2026-11-28,QN0704,Murray Hill-Broadway Flushing,Queens,No heat (whole building),heat,3
+2026-11-28,QN0704,Murray Hill-Broadway Flushing,Queens,Street light out,streets,3
+2026-11-28,MN0603,Murray Hill-Kips Bay,Manhattan,Loud music/party (at a business),noise,11
+2026-11-28,MN0603,Murray Hill-Kips Bay,Manhattan,Banging/pounding (next door),noise,6
+2026-11-28,MN0603,Murray Hill-Kips Bay,Manhattan,Flying too low,noise,6
+2026-11-28,QN0303,North Corona,Queens,Driveway fully blocked,parking,7
+2026-11-28,QN0303,North Corona,Queens,Loud music/party (next door),noise,4
+2026-11-28,QN0303,North Corona,Queens,Blocked sidewalk,parking,3
+2026-11-28,BX0703,Norwood,Bronx,No heat (whole building),heat,12
+2026-11-28,BX0703,Norwood,Bronx,Loud music/party (next door),noise,6
+2026-11-28,BX0703,Norwood,Bronx,No heat and no hot water (whole building),heat,5
+2026-11-28,BX0703,Norwood,Bronx,Driveway fully blocked,parking,3
+2026-11-28,BX0703,Norwood,Bronx,Banging/pounding (next door),noise,3
+2026-11-28,BX0703,Norwood,Bronx,No heat (one apartment),heat,3
+2026-11-28,QN1104,Oakland Gardens-Hollis Hills,Queens,Blocked hydrant,parking,10
+2026-11-28,SI0301,Oakwood-Richmondtown,Staten Island,Loud music/party (next door),noise,6
+2026-11-28,QN0102,Old Astoria-Hallets Point,Queens,Loud music/party (next door),noise,5
+2026-11-28,QN0102,Old Astoria-Hallets Point,Queens,Blocked hydrant,parking,3
+2026-11-28,QN0102,Old Astoria-Hallets Point,Queens,Banging/pounding (next door),noise,3
+2026-11-28,QN0904,Ozone Park (North),Queens,Driveway fully blocked,parking,4
+2026-11-28,QN0904,Ozone Park (North),Queens,Abandoned car (with plates),parking,3
+2026-11-28,BK0602,Park Slope,Brooklyn,No heat and no hot water (whole building),heat,4
+2026-11-28,BK0602,Park Slope,Brooklyn,No heat (whole building),heat,3
+2026-11-28,BX0904,Parkchester,Bronx,No heat (one apartment),heat,10
+2026-11-28,BX0904,Parkchester,Bronx,No heat (whole building),heat,7
+2026-11-28,BX1003,Pelham Bay-Country Club-City Island,Bronx,Driveway fully blocked,parking,4
+2026-11-28,BX1003,Pelham Bay-Country Club-City Island,Bronx,Blocked sidewalk,parking,3
+2026-11-28,BX1003,Pelham Bay-Country Club-City Island,Bronx,Abandoned car (with plates),parking,3
+2026-11-28,BX1003,Pelham Bay-Country Club-City Island,Bronx,Banging/pounding (next door),noise,3
+2026-11-28,BX1003,Pelham Bay-Country Club-City Island,Bronx,Street light out,streets,3
+2026-11-28,BX1003,Pelham Bay-Country Club-City Island,Bronx,Blocked crosswalk,parking,3
+2026-11-28,BX1101,Pelham Parkway-Van Nest,Bronx,No heat (whole building),heat,18
+2026-11-28,BX1101,Pelham Parkway-Van Nest,Bronx,Banging/pounding (next door),noise,4
+2026-11-28,BX1101,Pelham Parkway-Van Nest,Bronx,Driveway fully blocked,parking,4
+2026-11-28,BX1101,Pelham Parkway-Van Nest,Bronx,Loud music/party (next door),noise,3
+2026-11-28,QN0802,Pomonok-Electchester-Hillcrest,Queens,Car/truck horn,noise,22
+2026-11-28,SI0106,Port Richmond,Staten Island,Driveway fully blocked,parking,4
+2026-11-28,BK0801,Prospect Heights,Brooklyn,Posted parking sign violation,parking,5
+2026-11-28,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,No heat (whole building),heat,14
+2026-11-28,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Loud music/party (next door),noise,7
+2026-11-28,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Banging/pounding (next door),noise,4
+2026-11-28,QN1303,Queens Village,Queens,No heat (one apartment),heat,4
+2026-11-28,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,Loud music/party (next door),noise,4
+2026-11-28,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,Traffic signal acting up,streets,3
+2026-11-28,QN0601,Rego Park,Queens,Blocked hydrant,parking,9
+2026-11-28,QN0601,Rego Park,Queens,Posted parking sign violation,parking,8
+2026-11-28,QN0902,Richmond Hill,Queens,Blocked hydrant,parking,4
+2026-11-28,QN0902,Richmond Hill,Queens,Posted parking sign violation,parking,3
+2026-11-28,QN0902,Richmond Hill,Queens,Abandoned car (with plates),parking,3
+2026-11-28,QN0502,Ridgewood,Queens,Loud music/party (at a business),noise,42
+2026-11-28,QN0502,Ridgewood,Queens,Blocked hydrant,parking,8
+2026-11-28,QN0502,Ridgewood,Queens,Loud music/party (on the street),noise,4
+2026-11-28,QN0502,Ridgewood,Queens,Driveway fully blocked,parking,4
+2026-11-28,QN0502,Ridgewood,Queens,Commercial overnight parking,parking,3
+2026-11-28,QN0502,Ridgewood,Queens,No hot water (whole building),heat,3
+2026-11-28,QN0502,Ridgewood,Queens,Posted parking sign violation,parking,3
+2026-11-28,QN0502,Ridgewood,Queens,Littering,trash,3
+2026-11-28,QN0502,Ridgewood,Queens,Banging/pounding (next door),noise,3
+2026-11-28,BX0803,Riverdale-Spuyten Duyvil,Bronx,Posted parking sign violation,parking,6
+2026-11-28,BX0803,Riverdale-Spuyten Duyvil,Bronx,No heat (whole building),heat,5
+2026-11-28,BX0803,Riverdale-Spuyten Duyvil,Bronx,Blocked hydrant,parking,4
+2026-11-28,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,Banging/pounding (next door),noise,5
+2026-11-28,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,Loud talking (on the street),noise,3
+2026-11-28,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,Loud music/party (next door),noise,3
+2026-11-28,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,Blocked hydrant,parking,3
+2026-11-28,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Blocked hydrant,parking,7
+2026-11-28,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,No heat (whole building),heat,4
+2026-11-28,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Electrical wiring defective/exposed,housing,4
+2026-11-28,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Blocked sidewalk,parking,4
+2026-11-28,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Driveway fully blocked,parking,3
+2026-11-28,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Water main break,water,3
+2026-11-28,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,Posted parking sign violation,parking,8
+2026-11-28,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,No lighting: one room or area,housing,6
+2026-11-28,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,Loud music/party (next door),noise,5
+2026-11-28,BX0901,Soundview-Bruckner-Bronx River,Bronx,Blocked hydrant,parking,12
+2026-11-28,BX0901,Soundview-Bruckner-Bronx River,Bronx,No heat (whole building),heat,11
+2026-11-28,BX0901,Soundview-Bruckner-Bronx River,Bronx,No heat (one apartment),heat,7
+2026-11-28,BX0901,Soundview-Bruckner-Bronx River,Bronx,Loud music/party (next door),noise,6
+2026-11-28,BX0901,Soundview-Bruckner-Bronx River,Bronx,Driveway fully blocked,parking,3
+2026-11-28,BX0901,Soundview-Bruckner-Bronx River,Bronx,Driveway partly blocked,parking,3
+2026-11-28,BX0901,Soundview-Bruckner-Bronx River,Bronx,Double parked blocking traffic,parking,3
+2026-11-28,QN1202,South Jamaica,Queens,Drag racing,streets,4
+2026-11-28,QN1202,South Jamaica,Queens,Water supply: no water,housing,3
+2026-11-28,QN1001,South Ozone Park,Queens,Driveway fully blocked,parking,23
+2026-11-28,QN1001,South Ozone Park,Queens,Blocked hydrant,parking,9
+2026-11-28,QN1001,South Ozone Park,Queens,Loud talking (on the street),noise,8
+2026-11-28,QN1001,South Ozone Park,Queens,Loud music/party (next door),noise,8
+2026-11-28,QN1001,South Ozone Park,Queens,Loud music/party (at a business),noise,7
+2026-11-28,QN1001,South Ozone Park,Queens,Blocked sidewalk,parking,6
+2026-11-28,QN1001,South Ozone Park,Queens,Driveway partly blocked,parking,4
+2026-11-28,QN1001,South Ozone Park,Queens,Commercial overnight parking,parking,3
+2026-11-28,QN1001,South Ozone Park,Queens,Street light out,streets,3
+2026-11-28,QN1001,South Ozone Park,Queens,Abandoned car (with plates),parking,3
+2026-11-28,QN0903,South Richmond Hill,Queens,Driveway fully blocked,parking,5
+2026-11-28,QN0903,South Richmond Hill,Queens,Blocked sidewalk,parking,3
+2026-11-28,BK0504,Spring Creek-Starrett City,Brooklyn,Abandoned car (with plates),parking,30
+2026-11-28,BK0504,Spring Creek-Starrett City,Brooklyn,Blocked hydrant,parking,8
+2026-11-28,BK0504,Spring Creek-Starrett City,Brooklyn,Blocked crosswalk,parking,6
+2026-11-28,BK0504,Spring Creek-Starrett City,Brooklyn,Posted parking sign violation,parking,6
+2026-11-28,BK0504,Spring Creek-Starrett City,Brooklyn,Driveway partly blocked,parking,6
+2026-11-28,BK0504,Spring Creek-Starrett City,Brooklyn,No heat (whole building),heat,3
+2026-11-28,BK0504,Spring Creek-Starrett City,Brooklyn,Blocked sidewalk,parking,3
+2026-11-28,BK0504,Spring Creek-Starrett City,Brooklyn,No hot water (whole building),heat,3
+2026-11-28,QN1306,Springfield Gardens (South)-Brookville,Queens,Loud music/party (next door),noise,3
+2026-11-28,QN1205,St. Albans,Queens,Commercial overnight parking,parking,5
+2026-11-28,QN1205,St. Albans,Queens,No heat (one apartment),heat,3
+2026-11-28,SI0101,St. George-New Brighton,Staten Island,Loud music/party (next door),noise,3
+2026-11-28,QN0202,Sunnyside,Queens,No heat (whole building),heat,8
+2026-11-28,QN0202,Sunnyside,Queens,Banging/pounding (next door),noise,5
+2026-11-28,QN0202,Sunnyside,Queens,Loud music/party (next door),noise,4
+2026-11-28,QN0202,Sunnyside,Queens,Posted parking sign violation,parking,3
+2026-11-28,BK0703,Sunset Park (Central),Brooklyn,Blocked hydrant,parking,8
+2026-11-28,BK0703,Sunset Park (Central),Brooklyn,Posted parking sign violation,parking,4
+2026-11-28,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,Blocked hydrant,parking,6
+2026-11-28,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,Loud music/party (next door),noise,6
+2026-11-28,BK0702,Sunset Park (West),Brooklyn,Loud music/party (on the street),noise,13
+2026-11-28,BK0702,Sunset Park (West),Brooklyn,Loud music/party (at a business),noise,11
+2026-11-28,BK0702,Sunset Park (West),Brooklyn,Loud music/party (next door),noise,5
+2026-11-28,BK0702,Sunset Park (West),Brooklyn,Driveway fully blocked,parking,5
+2026-11-28,BK0702,Sunset Park (West),Brooklyn,No heat (whole building),heat,3
+2026-11-28,BX1002,Throgs Neck-Schuylerville,Bronx,Loud music/party (next door),noise,6
+2026-11-28,BX1002,Throgs Neck-Schuylerville,Bronx,Banging/pounding (next door),noise,4
+2026-11-28,BX1002,Throgs Neck-Schuylerville,Bronx,Blocked hydrant,parking,3
+2026-11-28,BX1002,Throgs Neck-Schuylerville,Bronx,Blocked sidewalk,parking,3
+2026-11-28,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,Loud music/party (on the street),noise,4
+2026-11-28,BX0602,Tremont,Bronx,Loud music/party (next door),noise,7
+2026-11-28,BX0602,Tremont,Bronx,No heat (whole building),heat,4
+2026-11-28,BX0602,Tremont,Bronx,Driveway fully blocked,parking,3
+2026-11-28,BX0602,Tremont,Bronx,No heat (one apartment),heat,3
+2026-11-28,BX0701,University Heights (North)-Fordham,Bronx,No heat (whole building),heat,6
+2026-11-28,BX0701,University Heights (North)-Fordham,Bronx,Banging/pounding (next door),noise,5
+2026-11-28,BX0701,University Heights (North)-Fordham,Bronx,No heat (one apartment),heat,4
+2026-11-28,BX0701,University Heights (North)-Fordham,Bronx,No heat and no hot water (whole building),heat,3
+2026-11-28,BX0501,University Heights (South)-Morris Heights,Bronx,No heat (whole building),heat,8
+2026-11-28,BX0501,University Heights (South)-Morris Heights,Bronx,No heat and no hot water (whole building),heat,6
+2026-11-28,BX0501,University Heights (South)-Morris Heights,Bronx,Driveway fully blocked,parking,5
+2026-11-28,BX0501,University Heights (South)-Morris Heights,Bronx,Loud music/party (on the street),noise,4
+2026-11-28,BX0501,University Heights (South)-Morris Heights,Bronx,Double parked blocking traffic,parking,4
+2026-11-28,BX0501,University Heights (South)-Morris Heights,Bronx,Banging/pounding (next door),noise,4
+2026-11-28,BX0501,University Heights (South)-Morris Heights,Bronx,Loud music/party (next door),noise,3
+2026-11-28,BX0501,University Heights (South)-Morris Heights,Bronx,Blocked sidewalk,parking,3
+2026-11-28,MN0803,Upper East Side-Yorkville,Manhattan,Lawn care equipment,noise,3
+2026-11-28,MN0803,Upper East Side-Yorkville,Manhattan,Posted parking sign violation,parking,3
+2026-11-28,MN0702,Upper West Side (Central),Manhattan,Blocked hydrant,parking,6
+2026-11-28,MN0702,Upper West Side (Central),Manhattan,No heat (whole building),heat,4
+2026-11-28,MN0701,Upper West Side-Lincoln Square,Manhattan,Loud music/party (next door),noise,3
+2026-11-28,MN0701,Upper West Side-Lincoln Square,Manhattan,Sidewalk shed/pipe scafford - inadequate defective/none,housing,3
+2026-11-28,MN0703,Upper West Side-Manhattan Valley,Manhattan,No heat (whole building),heat,8
+2026-11-28,MN0703,Upper West Side-Manhattan Valley,Manhattan,Loud music/party (on the street),noise,6
+2026-11-28,MN0703,Upper West Side-Manhattan Valley,Manhattan,Loud music/party (next door),noise,3
+2026-11-28,MN0703,Upper West Side-Manhattan Valley,Manhattan,No heat and no hot water (whole building),heat,3
+2026-11-28,MN0703,Upper West Side-Manhattan Valley,Manhattan,Loud talking (on the street),noise,3
+2026-11-28,BX1203,Wakefield-Woodlawn,Bronx,No heat (whole building),heat,22
+2026-11-28,BX1203,Wakefield-Woodlawn,Bronx,Driveway fully blocked,parking,7
+2026-11-28,BX1203,Wakefield-Woodlawn,Bronx,Loud music/party (next door),noise,6
+2026-11-28,BX1203,Wakefield-Woodlawn,Bronx,Loud music/party (on the street),noise,4
+2026-11-28,BX1203,Wakefield-Woodlawn,Bronx,No heat and no hot water (whole building),heat,4
+2026-11-28,BX1203,Wakefield-Woodlawn,Bronx,Blocked sidewalk,parking,3
+2026-11-28,BX1203,Wakefield-Woodlawn,Bronx,Driveway partly blocked,parking,3
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Water supply: no water,housing,38
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Banging/pounding (next door),noise,15
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Fire hydrant running full,water,15
+2026-11-28,MN1202,Washington Heights (North),Manhattan,No heat (whole building),heat,15
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Loud music/party (next door),noise,9
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Blocked hydrant,parking,8
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Loud music/party (on the street),noise,7
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Loud talking (next door),noise,4
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Fire hydrant running,water,4
+2026-11-28,MN1202,Washington Heights (North),Manhattan,No heat (one apartment),heat,4
+2026-11-28,MN1202,Washington Heights (North),Manhattan,Ceiling: hole or cracked,housing,3
+2026-11-28,MN1201,Washington Heights (South),Manhattan,Loud music/party (on the street),noise,30
+2026-11-28,MN1201,Washington Heights (South),Manhattan,Loud talking (on the street),noise,10
+2026-11-28,MN1201,Washington Heights (South),Manhattan,Loud music/party (next door),noise,9
+2026-11-28,MN1201,Washington Heights (South),Manhattan,No heat (whole building),heat,7
+2026-11-28,MN1201,Washington Heights (South),Manhattan,Car/truck music,noise,7
+2026-11-28,MN1201,Washington Heights (South),Manhattan,Banging/pounding (next door),noise,4
+2026-11-28,MN1201,Washington Heights (South),Manhattan,No heat (one apartment),heat,4
+2026-11-28,MN1201,Washington Heights (South),Manhattan,Heavy flow: at wall or ceiling,housing,4
+2026-11-28,BX0601,West Farms,Bronx,Banging/pounding (next door),noise,8
+2026-11-28,BX0601,West Farms,Bronx,No heat (whole building),heat,4
+2026-11-28,BX0601,West Farms,Bronx,Loud music/party (next door),noise,3
+2026-11-28,BX0601,West Farms,Bronx,Slow leak: at wall or ceiling,housing,3
+2026-11-28,BX0601,West Farms,Bronx,Heavy flow: at wall or ceiling,housing,3
+2026-11-28,BX0601,West Farms,Bronx,Mold,housing,3
+2026-11-28,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,No heat and no hot water (whole building),heat,4
+2026-11-28,MN0203,West Village,Manhattan,Posted parking sign violation,parking,3
+2026-11-28,BX1001,Westchester Square,Bronx,Commercial overnight parking,parking,3
+2026-11-28,BX1001,Westchester Square,Bronx,Blocked hydrant,parking,3
+2026-11-28,BX1201,Williamsbridge-Olinville,Bronx,Driveway fully blocked,parking,10
+2026-11-28,BX1201,Williamsbridge-Olinville,Bronx,Banging/pounding (next door),noise,6
+2026-11-28,BX1201,Williamsbridge-Olinville,Bronx,No heat (whole building),heat,6
+2026-11-28,BX1201,Williamsbridge-Olinville,Bronx,Loud music/party (next door),noise,4
+2026-11-28,BX1201,Williamsbridge-Olinville,Bronx,Blocked hydrant,parking,4
+2026-11-28,BX1201,Williamsbridge-Olinville,Bronx,No heat and no hot water (one apartment),heat,4
+2026-11-28,BX1201,Williamsbridge-Olinville,Bronx,Driveway partly blocked,parking,3
+2026-11-28,BX1201,Williamsbridge-Olinville,Bronx,No heat (one apartment),heat,3
+2026-11-28,BK0102,Williamsburg,Brooklyn,No heat and no hot water (whole building),heat,8
+2026-11-28,BK0102,Williamsburg,Brooklyn,Driveway fully blocked,parking,5
+2026-11-28,BK0102,Williamsburg,Brooklyn,Banging/pounding (next door),noise,5
+2026-11-28,BK0102,Williamsburg,Brooklyn,Loud music/party (at a business),noise,4
+2026-11-28,BK0102,Williamsburg,Brooklyn,Loud music/party (on the street),noise,4
+2026-11-28,BK0102,Williamsburg,Brooklyn,Posted parking sign violation,parking,3
+2026-11-28,QN0905,Woodhaven,Queens,Blocked hydrant,parking,10
+2026-11-28,QN0905,Woodhaven,Queens,Driveway fully blocked,parking,8
+2026-11-28,QN0905,Woodhaven,Queens,Loud music/party (next door),noise,7
+2026-11-28,QN0905,Woodhaven,Queens,Commercial overnight parking,parking,4
+2026-11-28,QN0905,Woodhaven,Queens,Posted parking sign violation,parking,4
+2026-11-28,QN0905,Woodhaven,Queens,Double parked blocking traffic,parking,3
+2026-11-28,QN0203,Woodside,Queens,Abandoned car (with plates),parking,5
+2026-11-28,QN0203,Woodside,Queens,Driveway fully blocked,parking,5
+2026-11-28,QN0203,Woodside,Queens,Traffic signal acting up,streets,4
+2026-11-28,QN0203,Woodside,Queens,Blocked hydrant,parking,3
+2026-11-28,QN0203,Woodside,Queens,Banging/pounding (next door),noise,3
+2026-11-28,QN0203,Woodside,Queens,No heat (whole building),heat,3

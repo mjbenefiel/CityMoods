@@ -310,3 +310,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-11-29,Sunday,Parking,parking,19,20,0.94,top
 2026-11-29,Sunday,Flooding,water,19,11,1.73,top
 2026-11-29,Sunday,Other,other,16,12,1.33,top
+2026-11-30,Monday,Flooding,water,167,21,7.95,spike
+2026-11-30,Monday,Property violation,housing,130,53,2.45,spike
+2026-11-30,Monday,Illegal dumping,trash,1705,1695,1.01,top
+2026-11-30,Monday,Graffiti,trash,712,835,0.85,top
+2026-11-30,Monday,Service not completed (follow-up),trash,331,253,1.31,top
+2026-11-30,Monday,Streetlight repair,streets,163,133,1.23,top
+2026-11-30,Monday,Potholes and pavement,streets,162,136,1.2,top
+2026-11-30,Monday,Badly parked scooter or bike,parking,94,93,1.01,top
+2026-11-30,Monday,Landscape maintenance,trees,72,84,0.86,top
+2026-11-30,Monday,Dead animal,critters,67,105,0.64,top
+2026-11-30,Monday,Tree emergency,trees,56,52,1.07,top
+2026-11-30,Monday,Obstructions,streets,53,53,1.0,top
+2026-11-30,Monday,Program research,other,48,39,1.23,top
+2026-11-30,Monday,Street tree inspection,trees,37,36,1.03,top
+2026-11-30,Monday,Sidewalk problem,streets,29,34,0.85,top

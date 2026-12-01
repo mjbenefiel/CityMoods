@@ -621,3 +621,35 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-11-28,Saturday,Noisy business,noise,246,374,0.66,top
 2026-11-28,Saturday,Peeling paint or plaster,housing,141,132,1.07,top
 2026-11-28,Saturday,Water leak,housing,133,126,1.06,top
+2026-11-29,Sunday,Window frame: loose or defective,housing,26,10,2.6,spike
+2026-11-29,Sunday,Lead test kit request,housing,74,37,1.99,spike
+2026-11-29,Sunday,Ceiling: collapsing or falling,housing,36,20,1.8,spike
+2026-11-29,Sunday,Damaged tree,trees,94,25,3.76,spike
+2026-11-29,Sunday,Lead,housing,74,37,1.99,spike
+2026-11-29,Sunday,Loud music/party (next door),noise,621,890,0.7,top
+2026-11-29,Sunday,Blocked hydrant,parking,611,652,0.94,top
+2026-11-29,Sunday,Banging/pounding (next door),noise,575,563,1.02,top
+2026-11-29,Sunday,No heat (whole building),heat,450,664,0.68,top
+2026-11-29,Sunday,Driveway fully blocked,parking,365,426,0.86,top
+2026-11-29,Sunday,Posted parking sign violation,parking,361,568,0.64,top
+2026-11-29,Sunday,Loud music/party (on the street),noise,338,507,0.67,top
+2026-11-29,Sunday,No heat and no hot water (whole building),heat,277,241,1.15,top
+2026-11-29,Sunday,Blocked sidewalk,parking,260,262,0.99,top
+2026-11-29,Sunday,No heat (one apartment),heat,236,270,0.87,top
+2026-11-29,Sunday,Loud music/party (at a business),noise,209,236,0.89,top
+2026-11-29,Sunday,Abandoned car (with plates),parking,197,152,1.3,top
+2026-11-29,Sunday,Commercial overnight parking,parking,160,140,1.14,top
+2026-11-29,Sunday,Blocked crosswalk,parking,116,131,0.89,top
+2026-11-29,Sunday,Loud talking (on the street),noise,106,111,0.96,top
+2026-11-29,Sunday,Illegal parking,parking,1815,2074,0.88,top
+2026-11-29,Sunday,Noisy neighbors,noise,1293,1576,0.82,top
+2026-11-29,Sunday,No heat or hot water,heat,1189,1382,0.86,top
+2026-11-29,Sunday,Blocked driveway,parking,470,578,0.81,top
+2026-11-29,Sunday,Street noise,noise,444,618,0.72,top
+2026-11-29,Sunday,Unsanitary apartment,housing,289,266,1.09,top
+2026-11-29,Sunday,Noisy business,noise,245,292,0.84,top
+2026-11-29,Sunday,Abandoned car,parking,197,152,1.3,top
+2026-11-29,Sunday,Plumbing,housing,182,161,1.13,top
+2026-11-29,Sunday,Construction or other noise,noise,152,156,0.98,top
+2026-11-29,Sunday,Noisy vehicle,noise,149,170,0.88,top
+2026-11-29,Sunday,Dirty street or sidewalk,trash,147,147,1.0,top

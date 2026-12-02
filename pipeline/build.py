@@ -497,6 +497,38 @@ def run_city(args, have_key: bool):
         refresh_indexes()
 
 
+# When a city's open data portal is down (it times out, errors, or sends a status page instead of data), that city
+# is skipped with a warning instead of failing the whole run; the next run catches up on the missed days. If the
+# city's map falls more than STALE_DAYS behind, the run fails after all, so a long outage still sends an email.
+STALE_DAYS = 4
+
+
+def _portal_down(e: BaseException) -> bool:
+    import requests
+    if isinstance(e, (requests.ConnectionError, requests.Timeout, json.JSONDecodeError, requests.exceptions.JSONDecodeError)):
+        return True
+    if isinstance(e, requests.HTTPError) and e.response is not None:
+        return e.response.status_code >= 500 or e.response.status_code == 429
+    return False
+
+
+def _days_behind(key: str) -> int | None:
+    try:
+        newest = json.loads((DATA / key / "index.json").read_text())["days"][0]
+        return (dt.date.today() - dt.date.fromisoformat(newest)).days
+    except Exception:
+        return None
+
+
+def _warn(msg: str):
+    log(msg)
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::warning title=Portal unavailable::{msg}", flush=True)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as fh:
+            fh.write(f"⚠️ {msg}\n\n")
+
+
 def main():
     global C
     ap = argparse.ArgumentParser()
@@ -518,8 +550,13 @@ def main():
             log(f"[{C.name}] stopped: {e}")
             failed.append(key)
         except Exception as e:
-            log(f"[{C.name}] failed: {type(e).__name__}: {e}")
-            failed.append(key)
+            behind = _days_behind(key)
+            if _portal_down(e) and behind is not None and behind <= STALE_DAYS:
+                _warn(f"{C.name}'s open data portal isn't answering ({type(e).__name__}); skipped tonight. "
+                      f"Its map is {behind} days behind and will catch up when the portal is back.")
+            else:
+                log(f"[{C.name}] failed: {type(e).__name__}: {e}")
+                failed.append(key)
     write_cities_list()
     try:   # the Data page's CSV downloads, re-shaped from the day files above
         from export_data import export_all
@@ -535,8 +572,17 @@ def main():
             try:   # the Trends page's year of counts (skips itself if the city has no new day)
                 export_trends(key)
             except (SystemExit, Exception) as e:
-                log(f"Trends not updated for {key}: {e}")
-                failed.append(f"trends-{key}")
+                try:
+                    t_behind = (dt.date.today() - dt.date.fromisoformat(
+                        json.loads((DATA / key / "trends.json").read_text())["updated"])).days
+                except Exception:
+                    t_behind = None
+                if _portal_down(e) and t_behind is not None and t_behind <= STALE_DAYS:
+                    _warn(f"Trends for {key} not updated: the portal isn't answering ({type(e).__name__}). "
+                          "Last night's Trends stay up; the next run tries again.")
+                else:
+                    log(f"Trends not updated for {key}: {e}")
+                    failed.append(f"trends-{key}")
     if failed:
         raise SystemExit(f"Some cities failed: {', '.join(failed)}")
 

@@ -653,3 +653,38 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-11-29,Sunday,Construction or other noise,noise,152,156,0.98,top
 2026-11-29,Sunday,Noisy vehicle,noise,149,170,0.88,top
 2026-11-29,Sunday,Dirty street or sidewalk,trash,147,147,1.0,top
+2026-11-30,Monday,Flooded street,water,32,8,3.88,spike
+2026-11-30,Monday,Clogged storm drain,water,48,20,2.46,spike
+2026-11-30,Monday,Dirty tap water,water,80,39,2.06,spike
+2026-11-30,Monday,Planted more than 2 years ago,trees,40,21,1.88,spike
+2026-11-30,Monday,Traffic signal acting up,streets,63,34,1.85,spike
+2026-11-30,Monday,Damaged tree,trees,155,52,2.95,spike
+2026-11-30,Monday,Traffic signal problem,streets,224,120,1.86,spike
+2026-11-30,Monday,Sewer problem,water,142,76,1.86,spike
+2026-11-30,Monday,Dead/Dying Tree,trees,40,22,1.8,spike
+2026-11-30,Monday,Water leak,housing,294,181,1.62,spike
+2026-11-30,Monday,No heat (whole building),heat,627,720,0.87,top
+2026-11-30,Monday,Posted parking sign violation,parking,567,679,0.83,top
+2026-11-30,Monday,Blocked hydrant,parking,512,524,0.98,top
+2026-11-30,Monday,Banging/pounding (next door),noise,419,438,0.96,top
+2026-11-30,Monday,Driveway fully blocked,parking,400,418,0.96,top
+2026-11-30,Monday,No heat (one apartment),heat,348,368,0.95,top
+2026-11-30,Monday,Blocked sidewalk,parking,301,296,1.02,top
+2026-11-30,Monday,No heat and no hot water (whole building),heat,289,236,1.22,top
+2026-11-30,Monday,Abandoned car (with plates),parking,281,250,1.13,top
+2026-11-30,Monday,Loud music/party (next door),noise,233,278,0.84,top
+2026-11-30,Monday,Driveway partly blocked,parking,176,168,1.05,top
+2026-11-30,Monday,Mold,housing,173,164,1.05,top
+2026-11-30,Monday,Street light out,streets,154,182,0.85,top
+2026-11-30,Monday,Roaches,housing,152,128,1.19,top
+2026-11-30,Monday,Commercial overnight parking,parking,150,126,1.19,top
+2026-11-30,Monday,Illegal parking,parking,2047,2123,0.96,top
+2026-11-30,Monday,No heat or hot water,heat,1559,1570,0.99,top
+2026-11-30,Monday,Noisy neighbors,noise,747,808,0.92,top
+2026-11-30,Monday,Unsanitary apartment,housing,616,562,1.1,top
+2026-11-30,Monday,Blocked driveway,parking,576,586,0.98,top
+2026-11-30,Monday,Peeling paint or plaster,housing,335,294,1.14,top
+2026-11-30,Monday,Plumbing,housing,317,324,0.98,top
+2026-11-30,Monday,Abandoned car,parking,281,250,1.13,top
+2026-11-30,Monday,Broken door or window,housing,259,252,1.03,top
+2026-11-30,Monday,Construction or other noise,noise,221,229,0.96,top

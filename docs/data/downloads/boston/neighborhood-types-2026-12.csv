@@ -1,0 +1,60 @@
+date,neighborhood_id,neighborhood,area,request_type,mood,requests
+2026-12-01,allston,Allston,Boston,Illegal parking,parking,7
+2026-12-01,back-bay,Back Bay,Boston,Trash put out too early,trash,4
+2026-12-01,back-bay,Back Bay,Boston,Litter and debris,trash,4
+2026-12-01,back-bay,Back Bay,Boston,Missing or knocked-down sign,streets,3
+2026-12-01,back-bay,Back Bay,Boston,Illegal parking,parking,3
+2026-12-01,brighton,Brighton,Boston,Illegal parking,parking,10
+2026-12-01,brighton,Brighton,Boston,Improper trash storage,trash,5
+2026-12-01,brighton,Brighton,Boston,Missed trash pickup,trash,4
+2026-12-01,brighton,Brighton,Boston,Unsatisfactory living conditions,housing,3
+2026-12-01,brighton,Brighton,Boston,Illegal dumping or disposal,trash,3
+2026-12-01,brighton,Brighton,Boston,Litter and debris,trash,3
+2026-12-01,dorchester,Dorchester,Boston,Illegal parking,parking,22
+2026-12-01,dorchester,Dorchester,Boston,Missed trash pickup,trash,20
+2026-12-01,dorchester,Dorchester,Boston,Litter and debris,trash,14
+2026-12-01,dorchester,Dorchester,Boston,Improper trash storage,trash,6
+2026-12-01,dorchester,Dorchester,Boston,Missing or knocked-down sign,streets,5
+2026-12-01,dorchester,Dorchester,Boston,Unsatisfactory living conditions,housing,5
+2026-12-01,dorchester,Dorchester,Boston,Street light outage,streets,4
+2026-12-01,dorchester,Dorchester,Boston,Unauthorized signage,trash,3
+2026-12-01,dorchester,Dorchester,Boston,Abandoned vehicles,parking,3
+2026-12-01,downtown,Downtown,Boston,Illegal parking,parking,9
+2026-12-01,east-boston,East Boston,Boston,Illegal parking,parking,20
+2026-12-01,east-boston,East Boston,Boston,Litter and debris,trash,6
+2026-12-01,east-boston,East Boston,Boston,Illegal dumping or disposal,trash,3
+2026-12-01,east-boston,East Boston,Boston,Street light outage,streets,3
+2026-12-01,fenway,Fenway,Boston,Litter and debris,trash,3
+2026-12-01,hyde-park,Hyde Park,Boston,Missed trash pickup,trash,7
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,Illegal parking,parking,18
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,Missed trash pickup,trash,6
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,Street light other,streets,4
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,Sticker,parking,3
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,Improper trash storage,trash,3
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,Traffic signal,streets,3
+2026-12-01,longwood,Longwood,Boston,Illegal parking,parking,11
+2026-12-01,mattapan,Mattapan,Boston,Litter and debris,trash,4
+2026-12-01,mission-hill,Mission Hill,Boston,Illegal parking,parking,5
+2026-12-01,north-end,North End,Boston,Street light outage,streets,6
+2026-12-01,north-end,North End,Boston,Litter and debris,trash,4
+2026-12-01,north-end,North End,Boston,Illegal parking,parking,4
+2026-12-01,roslindale,Roslindale,Boston,Missed trash pickup,trash,6
+2026-12-01,roslindale,Roslindale,Boston,Street light outage,streets,4
+2026-12-01,roslindale,Roslindale,Boston,Litter and debris,trash,4
+2026-12-01,roslindale,Roslindale,Boston,Rats,critters,3
+2026-12-01,roslindale,Roslindale,Boston,Request new crosswalk,streets,3
+2026-12-01,roxbury,Roxbury,Boston,Litter and debris,trash,8
+2026-12-01,roxbury,Roxbury,Boston,Illegal parking,parking,8
+2026-12-01,roxbury,Roxbury,Boston,Illegal dumping or disposal,trash,8
+2026-12-01,roxbury,Roxbury,Boston,Missed trash pickup,trash,8
+2026-12-01,roxbury,Roxbury,Boston,Overflowing trash,trash,3
+2026-12-01,south-boston,South Boston,Boston,Illegal parking,parking,21
+2026-12-01,south-boston,South Boston,Boston,Missed trash pickup,trash,6
+2026-12-01,south-boston,South Boston,Boston,Unsatisfactory living conditions,housing,4
+2026-12-01,south-boston,South Boston,Boston,Abandoned vehicles,parking,3
+2026-12-01,south-end,South End,Boston,Illegal parking,parking,15
+2026-12-01,south-end,South End,Boston,Litter and debris,trash,10
+2026-12-01,south-end,South End,Boston,Trash put out too early,trash,4
+2026-12-01,south-end,South End,Boston,Street light outage,streets,4
+2026-12-01,south-end,South End,Boston,Sidewalk repair,streets,3
+2026-12-01,west-roxbury,West Roxbury,Boston,Missed trash pickup,trash,5

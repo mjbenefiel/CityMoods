@@ -1,0 +1,64 @@
+date,neighborhood_id,neighborhood,area,neighborhood_total,mood,requests
+2026-12-01,allston,Allston,Boston,14,parking,7
+2026-12-01,allston,Allston,Boston,14,trash,3
+2026-12-01,back-bay,Back Bay,Boston,27,trash,11
+2026-12-01,back-bay,Back Bay,Boston,27,streets,9
+2026-12-01,back-bay,Back Bay,Boston,27,parking,3
+2026-12-01,back-bay,Back Bay,Boston,27,other,3
+2026-12-01,beacon-hill,Beacon Hill,Boston,7,streets,4
+2026-12-01,brighton,Brighton,Boston,38,trash,17
+2026-12-01,brighton,Brighton,Boston,38,parking,10
+2026-12-01,brighton,Brighton,Boston,38,streets,5
+2026-12-01,brighton,Brighton,Boston,38,critters,3
+2026-12-01,brighton,Brighton,Boston,38,housing,3
+2026-12-01,charlestown,Charlestown,Boston,12,streets,4
+2026-12-01,charlestown,Charlestown,Boston,12,parking,3
+2026-12-01,dorchester,Dorchester,Boston,115,trash,50
+2026-12-01,dorchester,Dorchester,Boston,115,parking,26
+2026-12-01,dorchester,Dorchester,Boston,115,streets,16
+2026-12-01,dorchester,Dorchester,Boston,115,other,8
+2026-12-01,dorchester,Dorchester,Boston,115,housing,7
+2026-12-01,dorchester,Dorchester,Boston,115,critters,5
+2026-12-01,downtown,Downtown,Boston,17,parking,9
+2026-12-01,downtown,Downtown,Boston,17,streets,4
+2026-12-01,east-boston,East Boston,Boston,41,parking,21
+2026-12-01,east-boston,East Boston,Boston,41,trash,10
+2026-12-01,east-boston,East Boston,Boston,41,streets,7
+2026-12-01,fenway,Fenway,Boston,11,trash,5
+2026-12-01,hyde-park,Hyde Park,Boston,24,trash,11
+2026-12-01,hyde-park,Hyde Park,Boston,24,critters,5
+2026-12-01,hyde-park,Hyde Park,Boston,24,streets,3
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,48,parking,22
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,48,trash,11
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,48,streets,10
+2026-12-01,jamaica-plain,Jamaica Plain,Boston,48,critters,4
+2026-12-01,longwood,Longwood,Boston,11,parking,11
+2026-12-01,mattapan,Mattapan,Boston,16,trash,6
+2026-12-01,mission-hill,Mission Hill,Boston,9,parking,5
+2026-12-01,north-end,North End,Boston,19,trash,8
+2026-12-01,north-end,North End,Boston,19,streets,7
+2026-12-01,north-end,North End,Boston,19,parking,4
+2026-12-01,roslindale,Roslindale,Boston,35,streets,17
+2026-12-01,roslindale,Roslindale,Boston,35,trash,11
+2026-12-01,roslindale,Roslindale,Boston,35,critters,4
+2026-12-01,roslindale,Roslindale,Boston,35,parking,3
+2026-12-01,roxbury,Roxbury,Boston,60,trash,30
+2026-12-01,roxbury,Roxbury,Boston,60,parking,8
+2026-12-01,roxbury,Roxbury,Boston,60,streets,7
+2026-12-01,roxbury,Roxbury,Boston,60,other,6
+2026-12-01,roxbury,Roxbury,Boston,60,trees,4
+2026-12-01,roxbury,Roxbury,Boston,60,critters,3
+2026-12-01,south-boston,South Boston,Boston,58,parking,24
+2026-12-01,south-boston,South Boston,Boston,58,trash,14
+2026-12-01,south-boston,South Boston,Boston,58,streets,9
+2026-12-01,south-boston,South Boston,Boston,58,housing,5
+2026-12-01,south-boston,South Boston,Boston,58,other,3
+2026-12-01,south-boston,South Boston,Boston,58,critters,3
+2026-12-01,south-end,South End,Boston,49,trash,17
+2026-12-01,south-end,South End,Boston,49,parking,15
+2026-12-01,south-end,South End,Boston,49,streets,12
+2026-12-01,south-end,South End,Boston,49,other,3
+2026-12-01,west-roxbury,West Roxbury,Boston,28,trash,11
+2026-12-01,west-roxbury,West Roxbury,Boston,28,streets,6
+2026-12-01,west-roxbury,West Roxbury,Boston,28,trees,3
+2026-12-01,west-roxbury,West Roxbury,Boston,28,parking,3

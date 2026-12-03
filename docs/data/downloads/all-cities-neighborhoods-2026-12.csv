@@ -1,0 +1,761 @@
+city,city_name,date,neighborhood_id,neighborhood,area,neighborhood_total,mood,requests
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,trees,15
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,trash,13
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,streets,7
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,parking,6
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,water,3
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,critters,3
+chicago,Chicago,2026-12-01,57,Archer Heights,Southwest Side,21,trash,14
+chicago,Chicago,2026-12-01,57,Archer Heights,Southwest Side,21,critters,3
+chicago,Chicago,2026-12-01,34,Armour Square,South Side,26,critters,18
+chicago,Chicago,2026-12-01,70,Ashburn,Southwest Side,33,streets,15
+chicago,Chicago,2026-12-01,70,Ashburn,Southwest Side,33,trash,7
+chicago,Chicago,2026-12-01,70,Ashburn,Southwest Side,33,parking,5
+chicago,Chicago,2026-12-01,70,Ashburn,Southwest Side,33,water,4
+chicago,Chicago,2026-12-01,71,Auburn Gresham,Southwest Side,48,critters,14
+chicago,Chicago,2026-12-01,71,Auburn Gresham,Southwest Side,48,trash,13
+chicago,Chicago,2026-12-01,71,Auburn Gresham,Southwest Side,48,trees,9
+chicago,Chicago,2026-12-01,71,Auburn Gresham,Southwest Side,48,parking,6
+chicago,Chicago,2026-12-01,25,Austin,West Side,74,trash,25
+chicago,Chicago,2026-12-01,25,Austin,West Side,74,streets,14
+chicago,Chicago,2026-12-01,25,Austin,West Side,74,critters,10
+chicago,Chicago,2026-12-01,25,Austin,West Side,74,parking,9
+chicago,Chicago,2026-12-01,25,Austin,West Side,74,housing,9
+chicago,Chicago,2026-12-01,25,Austin,West Side,74,water,3
+chicago,Chicago,2026-12-01,25,Austin,West Side,74,trees,3
+chicago,Chicago,2026-12-01,45,Avalon Park,South Side,9,streets,3
+chicago,Chicago,2026-12-01,21,Avondale,North Side,20,trash,11
+chicago,Chicago,2026-12-01,21,Avondale,North Side,20,housing,4
+chicago,Chicago,2026-12-01,21,Avondale,North Side,20,streets,3
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,71,parking,18
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,71,trash,17
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,71,streets,16
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,71,critters,9
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,71,housing,5
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,71,trees,3
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,71,water,3
+chicago,Chicago,2026-12-01,72,Beverly,Southwest Side,27,trash,9
+chicago,Chicago,2026-12-01,72,Beverly,Southwest Side,27,streets,6
+chicago,Chicago,2026-12-01,72,Beverly,Southwest Side,27,critters,5
+chicago,Chicago,2026-12-01,72,Beverly,Southwest Side,27,parking,3
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,40,critters,12
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,40,trash,11
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,40,trees,8
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,40,streets,4
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,40,parking,3
+chicago,Chicago,2026-12-01,58,Brighton Park,Southwest Side,35,trash,17
+chicago,Chicago,2026-12-01,58,Brighton Park,Southwest Side,35,streets,9
+chicago,Chicago,2026-12-01,58,Brighton Park,Southwest Side,35,parking,6
+chicago,Chicago,2026-12-01,48,Calumet Heights,South Side,15,water,4
+chicago,Chicago,2026-12-01,48,Calumet Heights,South Side,15,trees,4
+chicago,Chicago,2026-12-01,48,Calumet Heights,South Side,15,trash,3
+chicago,Chicago,2026-12-01,44,Chatham,South Side,56,trees,28
+chicago,Chicago,2026-12-01,44,Chatham,South Side,56,streets,9
+chicago,Chicago,2026-12-01,44,Chatham,South Side,56,trash,7
+chicago,Chicago,2026-12-01,44,Chatham,South Side,56,water,5
+chicago,Chicago,2026-12-01,44,Chatham,South Side,56,parking,3
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,54,trash,19
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,54,critters,10
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,54,streets,9
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,54,water,8
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,54,parking,4
+chicago,Chicago,2026-12-01,64,Clearing,Southwest Side,15,trash,5
+chicago,Chicago,2026-12-01,64,Clearing,Southwest Side,15,streets,3
+chicago,Chicago,2026-12-01,64,Clearing,Southwest Side,15,parking,3
+chicago,Chicago,2026-12-01,35,Douglas,South Side,7,streets,3
+chicago,Chicago,2026-12-01,35,Douglas,South Side,7,housing,3
+chicago,Chicago,2026-12-01,17,Dunning,North Side,68,streets,27
+chicago,Chicago,2026-12-01,17,Dunning,North Side,68,trash,17
+chicago,Chicago,2026-12-01,17,Dunning,North Side,68,parking,11
+chicago,Chicago,2026-12-01,17,Dunning,North Side,68,critters,5
+chicago,Chicago,2026-12-01,17,Dunning,North Side,68,water,4
+chicago,Chicago,2026-12-01,17,Dunning,North Side,68,trees,3
+chicago,Chicago,2026-12-01,27,East Garfield Park,West Side,22,trash,9
+chicago,Chicago,2026-12-01,27,East Garfield Park,West Side,22,parking,4
+chicago,Chicago,2026-12-01,27,East Garfield Park,West Side,22,streets,3
+chicago,Chicago,2026-12-01,27,East Garfield Park,West Side,22,critters,3
+chicago,Chicago,2026-12-01,52,East Side,South Side,19,trash,13
+chicago,Chicago,2026-12-01,52,East Side,South Side,19,trees,3
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,45,trash,27
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,45,streets,9
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,45,parking,4
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,45,critters,3
+chicago,Chicago,2026-12-01,9,Edison Park,North Side,10,parking,3
+chicago,Chicago,2026-12-01,68,Englewood,Southwest Side,27,housing,13
+chicago,Chicago,2026-12-01,68,Englewood,Southwest Side,27,critters,5
+chicago,Chicago,2026-12-01,68,Englewood,Southwest Side,27,trash,5
+chicago,Chicago,2026-12-01,12,Forest Glen,North Side,22,trash,12
+chicago,Chicago,2026-12-01,12,Forest Glen,North Side,22,streets,4
+chicago,Chicago,2026-12-01,12,Forest Glen,North Side,22,water,3
+chicago,Chicago,2026-12-01,37,Fuller Park,South Side,15,trees,10
+chicago,Chicago,2026-12-01,37,Fuller Park,South Side,15,trash,4
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,68,trees,35
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,68,streets,9
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,68,trash,9
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,68,parking,9
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,68,critters,6
+chicago,Chicago,2026-12-01,56,Garfield Ridge,Southwest Side,20,water,6
+chicago,Chicago,2026-12-01,56,Garfield Ridge,Southwest Side,20,streets,4
+chicago,Chicago,2026-12-01,56,Garfield Ridge,Southwest Side,20,critters,4
+chicago,Chicago,2026-12-01,56,Garfield Ridge,Southwest Side,20,parking,3
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,52,trees,27
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,52,streets,7
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,52,trash,7
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,52,parking,6
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,52,critters,3
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,28,trash,8
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,28,streets,6
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,28,housing,4
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,28,trees,4
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,28,parking,3
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,28,critters,3
+chicago,Chicago,2026-12-01,20,Hermosa,North Side,17,streets,8
+chicago,Chicago,2026-12-01,20,Hermosa,North Side,17,trash,4
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,37,parking,12
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,37,trash,7
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,37,streets,6
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,37,housing,5
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,37,water,4
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,37,critters,3
+chicago,Chicago,2026-12-01,41,Hyde Park,South Side,29,trees,13
+chicago,Chicago,2026-12-01,41,Hyde Park,South Side,29,trash,8
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,74,trees,38
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,74,trash,19
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,74,streets,7
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,74,critters,4
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,74,water,3
+chicago,Chicago,2026-12-01,11,Jefferson Park,North Side,23,trash,7
+chicago,Chicago,2026-12-01,11,Jefferson Park,North Side,23,parking,5
+chicago,Chicago,2026-12-01,11,Jefferson Park,North Side,23,critters,4
+chicago,Chicago,2026-12-01,11,Jefferson Park,North Side,23,streets,3
+chicago,Chicago,2026-12-01,11,Jefferson Park,North Side,23,water,3
+chicago,Chicago,2026-12-01,39,Kenwood,South Side,10,trees,3
+chicago,Chicago,2026-12-01,39,Kenwood,South Side,10,housing,3
+chicago,Chicago,2026-12-01,6,Lake View,North Side,86,trash,27
+chicago,Chicago,2026-12-01,6,Lake View,North Side,86,streets,23
+chicago,Chicago,2026-12-01,6,Lake View,North Side,86,critters,16
+chicago,Chicago,2026-12-01,6,Lake View,North Side,86,housing,9
+chicago,Chicago,2026-12-01,6,Lake View,North Side,86,water,5
+chicago,Chicago,2026-12-01,6,Lake View,North Side,86,parking,5
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,81,streets,22
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,81,trash,17
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,81,trees,16
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,81,parking,12
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,81,critters,7
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,81,water,5
+chicago,Chicago,2026-12-01,4,Lincoln Square,North Side,53,trees,28
+chicago,Chicago,2026-12-01,4,Lincoln Square,North Side,53,trash,7
+chicago,Chicago,2026-12-01,4,Lincoln Square,North Side,53,streets,6
+chicago,Chicago,2026-12-01,4,Lincoln Square,North Side,53,critters,5
+chicago,Chicago,2026-12-01,4,Lincoln Square,North Side,53,water,3
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,73,streets,22
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,73,trash,18
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,73,trees,13
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,73,parking,7
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,73,water,6
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,73,critters,4
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,35,trash,8
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,35,parking,7
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,35,streets,6
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,35,critters,4
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,35,housing,3
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,35,water,3
+chicago,Chicago,2026-12-01,18,Montclare,North Side,26,streets,10
+chicago,Chicago,2026-12-01,18,Montclare,North Side,26,trash,7
+chicago,Chicago,2026-12-01,18,Montclare,North Side,26,critters,4
+chicago,Chicago,2026-12-01,75,Morgan Park,Southwest Side,27,trash,12
+chicago,Chicago,2026-12-01,75,Morgan Park,Southwest Side,27,streets,6
+chicago,Chicago,2026-12-01,75,Morgan Park,Southwest Side,27,water,5
+chicago,Chicago,2026-12-01,74,Mount Greenwood,Southwest Side,14,trash,7
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,67,streets,30
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,67,parking,20
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,67,trash,8
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,67,critters,5
+chicago,Chicago,2026-12-01,33,Near South Side,Downtown,12,streets,4
+chicago,Chicago,2026-12-01,33,Near South Side,Downtown,12,other,4
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,53,streets,26
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,53,trash,12
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,53,parking,5
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,53,water,4
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,53,other,3
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,55,trees,25
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,55,trash,10
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,55,streets,9
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,55,housing,5
+chicago,Chicago,2026-12-01,5,North Center,North Side,47,trash,20
+chicago,Chicago,2026-12-01,5,North Center,North Side,47,parking,13
+chicago,Chicago,2026-12-01,5,North Center,North Side,47,critters,10
+chicago,Chicago,2026-12-01,29,North Lawndale,West Side,34,streets,17
+chicago,Chicago,2026-12-01,29,North Lawndale,West Side,34,trash,7
+chicago,Chicago,2026-12-01,29,North Lawndale,West Side,34,trees,3
+chicago,Chicago,2026-12-01,29,North Lawndale,West Side,34,critters,3
+chicago,Chicago,2026-12-01,13,North Park,North Side,19,streets,5
+chicago,Chicago,2026-12-01,13,North Park,North Side,19,trees,5
+chicago,Chicago,2026-12-01,13,North Park,North Side,19,trash,4
+chicago,Chicago,2026-12-01,10,Norwood Park,North Side,28,trash,13
+chicago,Chicago,2026-12-01,10,Norwood Park,North Side,28,streets,6
+chicago,Chicago,2026-12-01,10,Norwood Park,North Side,28,water,4
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,66,trash,25
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,66,parking,11
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,66,streets,10
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,66,critters,8
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,66,water,5
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,66,housing,3
+chicago,Chicago,2026-12-01,50,Pullman,South Side,29,trees,19
+chicago,Chicago,2026-12-01,50,Pullman,South Side,29,streets,4
+chicago,Chicago,2026-12-01,50,Pullman,South Side,29,trash,4
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,39,trash,10
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,39,parking,7
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,39,trees,7
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,39,critters,6
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,39,other,4
+chicago,Chicago,2026-12-01,49,Roseland,South Side,36,trash,16
+chicago,Chicago,2026-12-01,49,Roseland,South Side,36,streets,6
+chicago,Chicago,2026-12-01,49,Roseland,South Side,36,critters,5
+chicago,Chicago,2026-12-01,49,Roseland,South Side,36,parking,4
+chicago,Chicago,2026-12-01,46,South Chicago,South Side,25,trash,5
+chicago,Chicago,2026-12-01,46,South Chicago,South Side,25,streets,5
+chicago,Chicago,2026-12-01,46,South Chicago,South Side,25,critters,5
+chicago,Chicago,2026-12-01,46,South Chicago,South Side,25,trees,4
+chicago,Chicago,2026-12-01,46,South Chicago,South Side,25,parking,4
+chicago,Chicago,2026-12-01,51,South Deering,South Side,17,streets,8
+chicago,Chicago,2026-12-01,51,South Deering,South Side,17,trees,4
+chicago,Chicago,2026-12-01,51,South Deering,South Side,17,critters,3
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,55,trash,20
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,55,streets,9
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,55,critters,7
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,55,parking,7
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,55,trees,5
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,55,water,4
+chicago,Chicago,2026-12-01,43,South Shore,South Side,34,streets,11
+chicago,Chicago,2026-12-01,43,South Shore,South Side,34,housing,6
+chicago,Chicago,2026-12-01,43,South Shore,South Side,34,trash,6
+chicago,Chicago,2026-12-01,43,South Shore,South Side,34,critters,5
+chicago,Chicago,2026-12-01,43,South Shore,South Side,34,trees,3
+chicago,Chicago,2026-12-01,32,The Loop,Downtown,31,streets,15
+chicago,Chicago,2026-12-01,32,The Loop,Downtown,31,other,8
+chicago,Chicago,2026-12-01,32,The Loop,Downtown,31,trash,4
+chicago,Chicago,2026-12-01,3,Uptown,North Side,14,trash,4
+chicago,Chicago,2026-12-01,3,Uptown,North Side,14,streets,3
+chicago,Chicago,2026-12-01,3,Uptown,North Side,14,housing,3
+chicago,Chicago,2026-12-01,73,Washington Heights,Southwest Side,27,trash,10
+chicago,Chicago,2026-12-01,73,Washington Heights,Southwest Side,27,parking,5
+chicago,Chicago,2026-12-01,73,Washington Heights,Southwest Side,27,streets,4
+chicago,Chicago,2026-12-01,73,Washington Heights,Southwest Side,27,critters,4
+chicago,Chicago,2026-12-01,73,Washington Heights,Southwest Side,27,trees,3
+chicago,Chicago,2026-12-01,40,Washington Park,South Side,9,parking,3
+chicago,Chicago,2026-12-01,40,Washington Park,South Side,9,trash,3
+chicago,Chicago,2026-12-01,62,West Elsdon,Southwest Side,8,parking,3
+chicago,Chicago,2026-12-01,67,West Englewood,Southwest Side,24,trash,12
+chicago,Chicago,2026-12-01,67,West Englewood,Southwest Side,24,streets,5
+chicago,Chicago,2026-12-01,67,West Englewood,Southwest Side,24,water,4
+chicago,Chicago,2026-12-01,26,West Garfield Park,West Side,9,streets,3
+chicago,Chicago,2026-12-01,26,West Garfield Park,West Side,9,trash,3
+chicago,Chicago,2026-12-01,65,West Lawn,Southwest Side,19,streets,10
+chicago,Chicago,2026-12-01,65,West Lawn,Southwest Side,19,parking,3
+chicago,Chicago,2026-12-01,53,West Pullman,South Side,22,trash,11
+chicago,Chicago,2026-12-01,53,West Pullman,South Side,22,water,4
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,40,trash,18
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,40,streets,5
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,40,critters,4
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,40,parking,4
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,40,water,4
+chicago,Chicago,2026-12-01,24,West Town,West Side,111,trees,41
+chicago,Chicago,2026-12-01,24,West Town,West Side,111,trash,24
+chicago,Chicago,2026-12-01,24,West Town,West Side,111,streets,18
+chicago,Chicago,2026-12-01,24,West Town,West Side,111,critters,11
+chicago,Chicago,2026-12-01,24,West Town,West Side,111,other,7
+chicago,Chicago,2026-12-01,24,West Town,West Side,111,parking,6
+chicago,Chicago,2026-12-01,24,West Town,West Side,111,water,3
+chicago,Chicago,2026-12-01,42,Woodlawn,South Side,24,streets,10
+chicago,Chicago,2026-12-01,42,Woodlawn,South Side,24,trash,4
+chicago,Chicago,2026-12-01,42,Woodlawn,South Side,24,trees,3
+chicago,Chicago,2026-12-01,42,Woodlawn,South Side,24,critters,3
+la,Los Angeles,2026-12-01,6,Arleta,East Valley,13,trees,4
+la,Los Angeles,2026-12-01,6,Arleta,East Valley,13,trash,4
+la,Los Angeles,2026-12-01,42,Arroyo Seco,Eastside,6,trash,5
+la,Los Angeles,2026-12-01,46,Arts District Little Tokyo,Central LA,8,streets,3
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,26,streets,13
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,26,trash,7
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,26,trees,6
+la,Los Angeles,2026-12-01,50,Boyle Heights,Eastside,35,trash,20
+la,Los Angeles,2026-12-01,50,Boyle Heights,Eastside,35,critters,5
+la,Los Angeles,2026-12-01,50,Boyle Heights,Eastside,35,trees,5
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,32,trash,11
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,32,streets,7
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,32,trees,5
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,32,other,5
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,32,water,3
+la,Los Angeles,2026-12-01,110,Central Alameda,South LA,32,trash,14
+la,Los Angeles,2026-12-01,110,Central Alameda,South LA,32,water,9
+la,Los Angeles,2026-12-01,110,Central Alameda,South LA,32,streets,4
+la,Los Angeles,2026-12-01,110,Central Alameda,South LA,32,other,4
+la,Los Angeles,2026-12-01,32,Central Hollywood,Central LA,15,trees,4
+la,Los Angeles,2026-12-01,32,Central Hollywood,Central LA,15,trash,4
+la,Los Angeles,2026-12-01,32,Central Hollywood,Central LA,15,water,3
+la,Los Angeles,2026-12-01,95,Central San Pedro,Harbor,33,trash,17
+la,Los Angeles,2026-12-01,95,Central San Pedro,Harbor,33,trees,5
+la,Los Angeles,2026-12-01,95,Central San Pedro,Harbor,33,parking,3
+la,Los Angeles,2026-12-01,95,Central San Pedro,Harbor,33,streets,3
+la,Los Angeles,2026-12-01,99,Chatsworth,West Valley,28,trash,13
+la,Los Angeles,2026-12-01,99,Chatsworth,West Valley,28,streets,5
+la,Los Angeles,2026-12-01,99,Chatsworth,West Valley,28,water,4
+la,Los Angeles,2026-12-01,99,Chatsworth,West Valley,28,other,3
+la,Los Angeles,2026-12-01,96,Coastal San Pedro,Harbor,18,trash,11
+la,Los Angeles,2026-12-01,96,Coastal San Pedro,Harbor,18,trees,5
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,139,trash,100
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,139,water,20
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,139,other,7
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,139,streets,6
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,139,critters,3
+la,Los Angeles,2026-12-01,70,Del Rey,Westside,25,trash,10
+la,Los Angeles,2026-12-01,70,Del Rey,Westside,25,other,6
+la,Los Angeles,2026-12-01,70,Del Rey,Westside,25,trees,4
+la,Los Angeles,2026-12-01,70,Del Rey,Westside,25,water,3
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,161,streets,56
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,161,water,38
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,161,other,36
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,161,trash,16
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,161,trees,6
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,161,parking,5
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,161,critters,4
+la,Los Angeles,2026-12-01,40,Eagle Rock,Eastside,14,trash,9
+la,Los Angeles,2026-12-01,40,Eagle Rock,Eastside,14,streets,3
+la,Los Angeles,2026-12-01,34,East Hollywood,Central LA,48,trash,36
+la,Los Angeles,2026-12-01,34,East Hollywood,Central LA,48,trees,5
+la,Los Angeles,2026-12-01,34,East Hollywood,Central LA,48,streets,3
+la,Los Angeles,2026-12-01,44,Echo Park,Eastside,63,trash,52
+la,Los Angeles,2026-12-01,44,Echo Park,Eastside,63,streets,4
+la,Los Angeles,2026-12-01,44,Echo Park,Eastside,63,water,3
+la,Los Angeles,2026-12-01,44,Echo Park,Eastside,63,trees,3
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,58,trash,31
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,58,water,10
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,58,trees,9
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,58,parking,3
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,58,streets,3
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,50,water,14
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,50,trash,13
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,50,trees,11
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,50,streets,8
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,56,trash,26
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,56,streets,11
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,56,water,11
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,56,other,4
+la,Los Angeles,2026-12-01,84,Empowerment Congress Southwest Area,South LA,28,trash,12
+la,Los Angeles,2026-12-01,84,Empowerment Congress Southwest Area,South LA,28,streets,7
+la,Los Angeles,2026-12-01,84,Empowerment Congress Southwest Area,South LA,28,trees,7
+la,Los Angeles,2026-12-01,79,Empowerment Congress West Area,South LA,28,trash,15
+la,Los Angeles,2026-12-01,79,Empowerment Congress West Area,South LA,28,trees,8
+la,Los Angeles,2026-12-01,18,Encino,West Valley,43,trees,28
+la,Los Angeles,2026-12-01,18,Encino,West Valley,43,streets,6
+la,Los Angeles,2026-12-01,18,Encino,West Valley,43,trash,6
+la,Los Angeles,2026-12-01,9,Foothill Trails District,East Valley,13,streets,6
+la,Los Angeles,2026-12-01,9,Foothill Trails District,East Valley,13,trash,3
+la,Los Angeles,2026-12-01,39,Glassell Park,Eastside,16,trash,11
+la,Los Angeles,2026-12-01,39,Glassell Park,Eastside,16,water,3
+la,Los Angeles,2026-12-01,4,Granada Hills North,West Valley,24,trash,15
+la,Los Angeles,2026-12-01,4,Granada Hills North,West Valley,24,streets,4
+la,Los Angeles,2026-12-01,4,Granada Hills North,West Valley,24,water,3
+la,Los Angeles,2026-12-01,118,Granada Hills South,West Valley,24,trash,16
+la,Los Angeles,2026-12-01,118,Granada Hills South,West Valley,24,water,4
+la,Los Angeles,2026-12-01,28,Greater Toluca Lake,East Valley,12,trash,6
+la,Los Angeles,2026-12-01,21,Greater Valley Glen,East Valley,31,trash,18
+la,Los Angeles,2026-12-01,21,Greater Valley Glen,East Valley,31,trees,6
+la,Los Angeles,2026-12-01,21,Greater Valley Glen,East Valley,31,water,4
+la,Los Angeles,2026-12-01,21,Greater Valley Glen,East Valley,31,other,3
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,69,trash,24
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,69,water,18
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,69,streets,12
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,69,trees,10
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,69,other,4
+la,Los Angeles,2026-12-01,92,Harbor City,Harbor,15,trash,5
+la,Los Angeles,2026-12-01,92,Harbor City,Harbor,15,streets,3
+la,Los Angeles,2026-12-01,92,Harbor City,Harbor,15,water,3
+la,Los Angeles,2026-12-01,90,Harbor Gateway North,Harbor,22,trash,7
+la,Los Angeles,2026-12-01,90,Harbor Gateway North,Harbor,22,water,6
+la,Los Angeles,2026-12-01,90,Harbor Gateway North,Harbor,22,critters,3
+la,Los Angeles,2026-12-01,90,Harbor Gateway North,Harbor,22,trees,3
+la,Los Angeles,2026-12-01,91,Harbor Gateway South,Harbor,12,trash,10
+la,Los Angeles,2026-12-01,128,Historic Cultural North,Central LA,27,trash,25
+la,Los Angeles,2026-12-01,41,Historic Highland Park,Eastside,26,trash,17
+la,Los Angeles,2026-12-01,41,Historic Highland Park,Eastside,26,other,5
+la,Los Angeles,2026-12-01,29,Hollywood Hills West,Central LA,33,streets,13
+la,Los Angeles,2026-12-01,29,Hollywood Hills West,Central LA,33,trash,12
+la,Los Angeles,2026-12-01,29,Hollywood Hills West,Central LA,33,water,5
+la,Los Angeles,2026-12-01,33,Hollywood Studio District,Central LA,17,trash,14
+la,Los Angeles,2026-12-01,30,Hollywood United,Central LA,14,trash,4
+la,Los Angeles,2026-12-01,30,Hollywood United,Central LA,14,trees,4
+la,Los Angeles,2026-12-01,30,Hollywood United,Central LA,14,critters,3
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,36,trash,15
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,36,streets,10
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,36,critters,4
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,36,water,3
+la,Los Angeles,2026-12-01,19,Lake Balboa,West Valley,115,trash,82
+la,Los Angeles,2026-12-01,19,Lake Balboa,West Valley,115,trees,20
+la,Los Angeles,2026-12-01,19,Lake Balboa,West Valley,115,streets,6
+la,Los Angeles,2026-12-01,19,Lake Balboa,West Valley,115,other,4
+la,Los Angeles,2026-12-01,47,Lincoln Heights,Eastside,17,trash,13
+la,Los Angeles,2026-12-01,36,Los Feliz,Eastside,13,trash,5
+la,Los Angeles,2026-12-01,36,Los Feliz,Eastside,13,streets,3
+la,Los Angeles,2026-12-01,54,Macarthur Park,Central LA,204,trash,197
+la,Los Angeles,2026-12-01,54,Macarthur Park,Central LA,204,streets,5
+la,Los Angeles,2026-12-01,67,Mar Vista,Westside,34,trash,16
+la,Los Angeles,2026-12-01,67,Mar Vista,Westside,34,trees,14
+la,Los Angeles,2026-12-01,73,Mid City,South LA,18,trash,10
+la,Los Angeles,2026-12-01,73,Mid City,South LA,18,water,4
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,36,trash,13
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,36,water,10
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,36,trees,9
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,36,streets,4
+la,Los Angeles,2026-12-01,101,Mission Hills,East Valley,15,trash,6
+la,Los Angeles,2026-12-01,101,Mission Hills,East Valley,15,streets,5
+la,Los Angeles,2026-12-01,24,NoHo,East Valley,38,trash,22
+la,Los Angeles,2026-12-01,24,NoHo,East Valley,38,trees,6
+la,Los Angeles,2026-12-01,24,NoHo,East Valley,38,streets,4
+la,Los Angeles,2026-12-01,24,NoHo,East Valley,38,other,3
+la,Los Angeles,2026-12-01,24,NoHo,East Valley,38,water,3
+la,Los Angeles,2026-12-01,22,NoHo West,East Valley,10,trash,9
+la,Los Angeles,2026-12-01,112,North Hills East,West Valley,32,trash,26
+la,Los Angeles,2026-12-01,112,North Hills East,West Valley,32,water,5
+la,Los Angeles,2026-12-01,111,North Hills West,East Valley,13,trash,6
+la,Los Angeles,2026-12-01,111,North Hills West,East Valley,13,trees,4
+la,Los Angeles,2026-12-01,23,North Hollywood Northeast,East Valley,50,trash,26
+la,Los Angeles,2026-12-01,23,North Hollywood Northeast,East Valley,50,water,14
+la,Los Angeles,2026-12-01,23,North Hollywood Northeast,East Valley,50,other,8
+la,Los Angeles,2026-12-01,120,Northridge East,West Valley,38,housing,26
+la,Los Angeles,2026-12-01,120,Northridge East,West Valley,38,water,4
+la,Los Angeles,2026-12-01,120,Northridge East,West Valley,38,trees,3
+la,Los Angeles,2026-12-01,120,Northridge East,West Valley,38,trash,3
+la,Los Angeles,2026-12-01,124,Northridge South,West Valley,21,trash,17
+la,Los Angeles,2026-12-01,113,Northridge West,West Valley,7,trash,5
+la,Los Angeles,2026-12-01,94,Northwest San Pedro,Harbor,12,trash,6
+la,Los Angeles,2026-12-01,94,Northwest San Pedro,Harbor,12,streets,3
+la,Los Angeles,2026-12-01,104,Olympic Park,Central LA,20,trash,9
+la,Los Angeles,2026-12-01,104,Olympic Park,Central LA,20,water,6
+la,Los Angeles,2026-12-01,104,Olympic Park,Central LA,20,trees,3
+la,Los Angeles,2026-12-01,60,P.i.c.o.,Central LA,16,trash,9
+la,Los Angeles,2026-12-01,60,P.i.c.o.,Central LA,16,trees,3
+la,Los Angeles,2026-12-01,7,Pacoima,East Valley,26,trash,9
+la,Los Angeles,2026-12-01,7,Pacoima,East Valley,26,trees,5
+la,Los Angeles,2026-12-01,7,Pacoima,East Valley,26,critters,3
+la,Los Angeles,2026-12-01,7,Pacoima,East Valley,26,other,3
+la,Los Angeles,2026-12-01,7,Pacoima,East Valley,26,parking,3
+la,Los Angeles,2026-12-01,115,Palms,Westside,10,trash,7
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,33,trash,14
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,33,water,6
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,33,other,5
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,33,streets,4
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,33,trees,3
+la,Los Angeles,2026-12-01,80,Park Mesa Heights,South LA,28,trash,17
+la,Los Angeles,2026-12-01,80,Park Mesa Heights,South LA,28,streets,5
+la,Los Angeles,2026-12-01,80,Park Mesa Heights,South LA,28,water,3
+la,Los Angeles,2026-12-01,76,Pico Union,Central LA,34,trash,25
+la,Los Angeles,2026-12-01,76,Pico Union,Central LA,34,water,6
+la,Los Angeles,2026-12-01,114,Porter Ranch,West Valley,9,trash,6
+la,Los Angeles,2026-12-01,53,Rampart Village,Eastside,20,trash,14
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,43,trees,17
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,43,trash,12
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,43,streets,9
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,43,water,3
+la,Los Angeles,2026-12-01,26,Sherman Oaks,East Valley,57,trash,26
+la,Los Angeles,2026-12-01,26,Sherman Oaks,East Valley,57,water,12
+la,Los Angeles,2026-12-01,26,Sherman Oaks,East Valley,57,trees,12
+la,Los Angeles,2026-12-01,26,Sherman Oaks,East Valley,57,streets,5
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,24,trash,10
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,24,trees,6
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,24,streets,3
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,24,water,3
+la,Los Angeles,2026-12-01,78,South Central,South LA,46,trash,28
+la,Los Angeles,2026-12-01,78,South Central,South LA,46,water,7
+la,Los Angeles,2026-12-01,78,South Central,South LA,46,other,5
+la,Los Angeles,2026-12-01,78,South Central,South LA,46,trees,3
+la,Los Angeles,2026-12-01,61,South Robertson,Westside,35,trash,21
+la,Los Angeles,2026-12-01,61,South Robertson,Westside,35,streets,5
+la,Los Angeles,2026-12-01,61,South Robertson,Westside,35,trees,3
+la,Los Angeles,2026-12-01,61,South Robertson,Westside,35,critters,3
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,32,trash,12
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,32,water,9
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,32,streets,7
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,32,trees,4
+la,Los Angeles,2026-12-01,8,Sun Valley Area,East Valley,37,trash,23
+la,Los Angeles,2026-12-01,8,Sun Valley Area,East Valley,37,water,9
+la,Los Angeles,2026-12-01,10,Sunland-tujunga,East Valley,23,water,9
+la,Los Angeles,2026-12-01,10,Sunland-tujunga,East Valley,23,trash,8
+la,Los Angeles,2026-12-01,10,Sunland-tujunga,East Valley,23,trees,3
+la,Los Angeles,2026-12-01,5,Sylmar,East Valley,28,trash,15
+la,Los Angeles,2026-12-01,5,Sylmar,East Valley,28,other,4
+la,Los Angeles,2026-12-01,5,Sylmar,East Valley,28,water,3
+la,Los Angeles,2026-12-01,5,Sylmar,East Valley,28,streets,3
+la,Los Angeles,2026-12-01,17,Tarzana,West Valley,31,trees,19
+la,Los Angeles,2026-12-01,17,Tarzana,West Valley,31,trash,6
+la,Los Angeles,2026-12-01,17,Tarzana,West Valley,31,other,3
+la,Los Angeles,2026-12-01,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,40,trash,26
+la,Los Angeles,2026-12-01,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,40,trees,5
+la,Los Angeles,2026-12-01,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,40,streets,3
+la,Los Angeles,2026-12-01,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,40,water,3
+la,Los Angeles,2026-12-01,25,Valley Village,East Valley,14,trash,9
+la,Los Angeles,2026-12-01,25,Valley Village,East Valley,14,water,4
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,164,trash,135
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,164,trees,15
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,164,streets,7
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,164,water,6
+la,Los Angeles,2026-12-01,68,Venice,Westside,50,trash,22
+la,Los Angeles,2026-12-01,68,Venice,Westside,50,water,13
+la,Los Angeles,2026-12-01,68,Venice,Westside,50,streets,6
+la,Los Angeles,2026-12-01,68,Venice,Westside,50,trees,4
+la,Los Angeles,2026-12-01,68,Venice,Westside,50,other,3
+la,Los Angeles,2026-12-01,109,Voices Of 90037,South LA,42,trash,29
+la,Los Angeles,2026-12-01,109,Voices Of 90037,South LA,42,water,5
+la,Los Angeles,2026-12-01,109,Voices Of 90037,South LA,42,trees,3
+la,Los Angeles,2026-12-01,88,Watts,South LA,52,water,25
+la,Los Angeles,2026-12-01,88,Watts,South LA,52,trash,18
+la,Los Angeles,2026-12-01,88,Watts,South LA,52,trees,5
+la,Los Angeles,2026-12-01,88,Watts,South LA,52,streets,3
+la,Los Angeles,2026-12-01,75,West Adams,South LA,30,trash,16
+la,Los Angeles,2026-12-01,75,West Adams,South LA,30,trees,7
+la,Los Angeles,2026-12-01,75,West Adams,South LA,30,water,4
+la,Los Angeles,2026-12-01,11,West Hills,West Valley,24,trees,8
+la,Los Angeles,2026-12-01,11,West Hills,West Valley,24,streets,7
+la,Los Angeles,2026-12-01,11,West Hills,West Valley,24,trash,5
+la,Los Angeles,2026-12-01,11,West Hills,West Valley,24,water,3
+la,Los Angeles,2026-12-01,66,West Los Angeles,Westside,26,trash,14
+la,Los Angeles,2026-12-01,66,West Los Angeles,Westside,26,trees,4
+la,Los Angeles,2026-12-01,66,West Los Angeles,Westside,26,water,3
+la,Los Angeles,2026-12-01,71,Westchester/playa,Westside,50,streets,29
+la,Los Angeles,2026-12-01,71,Westchester/playa,Westside,50,trash,9
+la,Los Angeles,2026-12-01,71,Westchester/playa,Westside,50,trees,5
+la,Los Angeles,2026-12-01,71,Westchester/playa,Westside,50,water,3
+la,Los Angeles,2026-12-01,97,Westlake North,Central LA,29,trash,28
+la,Los Angeles,2026-12-01,121,Westlake South,Central LA,25,trash,20
+la,Los Angeles,2026-12-01,121,Westlake South,Central LA,25,streets,3
+la,Los Angeles,2026-12-01,62,Westside,Westside,22,trees,10
+la,Los Angeles,2026-12-01,62,Westside,Westside,22,streets,5
+la,Los Angeles,2026-12-01,62,Westside,Westside,22,trash,3
+la,Los Angeles,2026-12-01,63,Westwood,Westside,8,trash,3
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,67,water,26
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,67,trash,25
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,67,streets,7
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,67,trees,4
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,56,trash,33
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,56,streets,8
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,56,water,6
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,56,trees,6
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,45,trash,18
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,45,trees,11
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,45,water,11
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,45,other,3
+la,Los Angeles,2026-12-01,16,Woodland Hills-warner Center,West Valley,67,trees,48
+la,Los Angeles,2026-12-01,16,Woodland Hills-warner Center,West Valley,67,trash,8
+la,Los Angeles,2026-12-01,16,Woodland Hills-warner Center,West Valley,67,streets,5
+la,Los Angeles,2026-12-01,16,Woodland Hills-warner Center,West Valley,67,other,3
+la,Los Angeles,2026-12-01,125,Zapata King,South LA,59,trash,34
+la,Los Angeles,2026-12-01,125,Zapata King,South LA,59,water,16
+la,Los Angeles,2026-12-01,125,Zapata King,South LA,59,trees,6
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,138,trash,76
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,138,parking,36
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,138,other,14
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,138,streets,7
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,138,water,4
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,95,trash,38
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,95,parking,33
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,95,other,11
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,95,streets,7
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,95,trees,3
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,95,water,3
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,71,trash,43
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,71,parking,10
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,71,streets,7
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,71,other,7
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,71,water,3
+sf,San Francisco,2026-12-01,chinatown,Chinatown,San Francisco,36,trash,17
+sf,San Francisco,2026-12-01,chinatown,Chinatown,San Francisco,36,other,9
+sf,San Francisco,2026-12-01,chinatown,Chinatown,San Francisco,36,parking,4
+sf,San Francisco,2026-12-01,chinatown,Chinatown,San Francisco,36,streets,4
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,35,trash,15
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,35,parking,14
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,35,streets,3
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,113,other,37
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,113,trash,30
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,113,parking,25
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,113,streets,17
+sf,San Francisco,2026-12-01,glen-park,Glen Park,San Francisco,15,parking,6
+sf,San Francisco,2026-12-01,glen-park,Glen Park,San Francisco,15,streets,4
+sf,San Francisco,2026-12-01,golden-gate-park,Golden Gate Park,San Francisco,25,other,15
+sf,San Francisco,2026-12-01,golden-gate-park,Golden Gate Park,San Francisco,25,trash,5
+sf,San Francisco,2026-12-01,golden-gate-park,Golden Gate Park,San Francisco,25,streets,4
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,103,trash,57
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,103,other,22
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,103,parking,17
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,103,streets,4
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,198,trash,115
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,198,other,42
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,198,parking,22
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,198,streets,14
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,198,trees,3
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,50,trash,18
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,50,parking,13
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,50,other,9
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,50,streets,7
+sf,San Francisco,2026-12-01,inner-sunset,Inner Sunset,San Francisco,42,parking,18
+sf,San Francisco,2026-12-01,inner-sunset,Inner Sunset,San Francisco,42,trash,11
+sf,San Francisco,2026-12-01,inner-sunset,Inner Sunset,San Francisco,42,streets,7
+sf,San Francisco,2026-12-01,inner-sunset,Inner Sunset,San Francisco,42,other,5
+sf,San Francisco,2026-12-01,japantown,Japantown,San Francisco,18,trash,9
+sf,San Francisco,2026-12-01,japantown,Japantown,San Francisco,18,parking,5
+sf,San Francisco,2026-12-01,japantown,Japantown,San Francisco,18,other,4
+sf,San Francisco,2026-12-01,lakeshore,Lakeshore,San Francisco,16,parking,8
+sf,San Francisco,2026-12-01,lakeshore,Lakeshore,San Francisco,16,streets,4
+sf,San Francisco,2026-12-01,lakeshore,Lakeshore,San Francisco,16,other,3
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,60,trash,35
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,60,parking,15
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,60,other,5
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,60,streets,5
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,72,trash,30
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,72,parking,21
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,72,other,13
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,72,streets,4
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,495,trash,264
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,495,other,114
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,495,parking,66
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,495,streets,36
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,495,trees,6
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,495,water,5
+sf,San Francisco,2026-12-01,mission-bay,Mission Bay,San Francisco,42,trash,15
+sf,San Francisco,2026-12-01,mission-bay,Mission Bay,San Francisco,42,parking,11
+sf,San Francisco,2026-12-01,mission-bay,Mission Bay,San Francisco,42,other,8
+sf,San Francisco,2026-12-01,mission-bay,Mission Bay,San Francisco,42,streets,5
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,110,trash,56
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,110,other,28
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,110,parking,20
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,110,streets,3
+sf,San Francisco,2026-12-01,noe-valley,Noe Valley,San Francisco,39,parking,18
+sf,San Francisco,2026-12-01,noe-valley,Noe Valley,San Francisco,39,trash,10
+sf,San Francisco,2026-12-01,noe-valley,Noe Valley,San Francisco,39,other,4
+sf,San Francisco,2026-12-01,noe-valley,Noe Valley,San Francisco,39,water,3
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,54,trash,31
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,54,parking,15
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,54,streets,3
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,54,other,3
+sf,San Francisco,2026-12-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,43,parking,21
+sf,San Francisco,2026-12-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,43,trash,12
+sf,San Francisco,2026-12-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,43,other,5
+sf,San Francisco,2026-12-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,43,streets,3
+sf,San Francisco,2026-12-01,outer-mission,Outer Mission,San Francisco,50,trash,24
+sf,San Francisco,2026-12-01,outer-mission,Outer Mission,San Francisco,50,parking,19
+sf,San Francisco,2026-12-01,outer-mission,Outer Mission,San Francisco,50,other,4
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,65,parking,26
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,65,trash,16
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,65,other,10
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,65,streets,6
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,65,water,3
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,65,trees,3
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,69,parking,30
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,69,trash,25
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,69,other,10
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,69,streets,3
+sf,San Francisco,2026-12-01,portola,Portola,San Francisco,34,trash,21
+sf,San Francisco,2026-12-01,portola,Portola,San Francisco,34,parking,9
+sf,San Francisco,2026-12-01,portola,Portola,San Francisco,34,other,3
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,52,trash,24
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,52,parking,13
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,52,other,9
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,52,streets,3
+sf,San Francisco,2026-12-01,presidio-heights,Presidio Heights,San Francisco,19,parking,10
+sf,San Francisco,2026-12-01,presidio-heights,Presidio Heights,San Francisco,19,trash,5
+sf,San Francisco,2026-12-01,presidio-heights,Presidio Heights,San Francisco,19,other,3
+sf,San Francisco,2026-12-01,russian-hill,Russian Hill,San Francisco,37,trash,12
+sf,San Francisco,2026-12-01,russian-hill,Russian Hill,San Francisco,37,streets,10
+sf,San Francisco,2026-12-01,russian-hill,Russian Hill,San Francisco,37,parking,7
+sf,San Francisco,2026-12-01,russian-hill,Russian Hill,San Francisco,37,other,3
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,176,trash,69
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,176,other,62
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,176,parking,29
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,176,streets,7
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,176,noise,5
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,176,trees,3
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,109,parking,43
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,109,trash,25
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,109,other,19
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,109,streets,14
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,109,water,5
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,129,trash,57
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,129,other,53
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,129,streets,6
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,129,parking,6
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,129,housing,5
+sf,San Francisco,2026-12-01,twin-peaks,Twin Peaks,San Francisco,9,parking,3
+sf,San Francisco,2026-12-01,visitacion-valley,Visitacion Valley,San Francisco,30,trash,22
+sf,San Francisco,2026-12-01,visitacion-valley,Visitacion Valley,San Francisco,30,parking,7
+sf,San Francisco,2026-12-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,56,trash,18
+sf,San Francisco,2026-12-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,56,parking,12
+sf,San Francisco,2026-12-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,56,streets,8
+sf,San Francisco,2026-12-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,56,other,7
+sf,San Francisco,2026-12-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,56,trees,7
+sf,San Francisco,2026-12-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,56,water,3
+sf,San Francisco,2026-12-01,western-addition,Western Addition,San Francisco,46,trash,21
+sf,San Francisco,2026-12-01,western-addition,Western Addition,San Francisco,46,other,12
+sf,San Francisco,2026-12-01,western-addition,Western Addition,San Francisco,46,parking,7
+sf,San Francisco,2026-12-01,western-addition,Western Addition,San Francisco,46,streets,4
+boston,Boston,2026-12-01,allston,Allston,Boston,14,parking,7
+boston,Boston,2026-12-01,allston,Allston,Boston,14,trash,3
+boston,Boston,2026-12-01,back-bay,Back Bay,Boston,27,trash,11
+boston,Boston,2026-12-01,back-bay,Back Bay,Boston,27,streets,9
+boston,Boston,2026-12-01,back-bay,Back Bay,Boston,27,parking,3
+boston,Boston,2026-12-01,back-bay,Back Bay,Boston,27,other,3
+boston,Boston,2026-12-01,beacon-hill,Beacon Hill,Boston,7,streets,4
+boston,Boston,2026-12-01,brighton,Brighton,Boston,38,trash,17
+boston,Boston,2026-12-01,brighton,Brighton,Boston,38,parking,10
+boston,Boston,2026-12-01,brighton,Brighton,Boston,38,streets,5
+boston,Boston,2026-12-01,brighton,Brighton,Boston,38,critters,3
+boston,Boston,2026-12-01,brighton,Brighton,Boston,38,housing,3
+boston,Boston,2026-12-01,charlestown,Charlestown,Boston,12,streets,4
+boston,Boston,2026-12-01,charlestown,Charlestown,Boston,12,parking,3
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,115,trash,50
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,115,parking,26
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,115,streets,16
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,115,other,8
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,115,housing,7
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,115,critters,5
+boston,Boston,2026-12-01,downtown,Downtown,Boston,17,parking,9
+boston,Boston,2026-12-01,downtown,Downtown,Boston,17,streets,4
+boston,Boston,2026-12-01,east-boston,East Boston,Boston,41,parking,21
+boston,Boston,2026-12-01,east-boston,East Boston,Boston,41,trash,10
+boston,Boston,2026-12-01,east-boston,East Boston,Boston,41,streets,7
+boston,Boston,2026-12-01,fenway,Fenway,Boston,11,trash,5
+boston,Boston,2026-12-01,hyde-park,Hyde Park,Boston,24,trash,11
+boston,Boston,2026-12-01,hyde-park,Hyde Park,Boston,24,critters,5
+boston,Boston,2026-12-01,hyde-park,Hyde Park,Boston,24,streets,3
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,48,parking,22
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,48,trash,11
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,48,streets,10
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,48,critters,4
+boston,Boston,2026-12-01,longwood,Longwood,Boston,11,parking,11
+boston,Boston,2026-12-01,mattapan,Mattapan,Boston,16,trash,6
+boston,Boston,2026-12-01,mission-hill,Mission Hill,Boston,9,parking,5
+boston,Boston,2026-12-01,north-end,North End,Boston,19,trash,8
+boston,Boston,2026-12-01,north-end,North End,Boston,19,streets,7
+boston,Boston,2026-12-01,north-end,North End,Boston,19,parking,4
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,35,streets,17
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,35,trash,11
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,35,critters,4
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,35,parking,3
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,60,trash,30
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,60,parking,8
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,60,streets,7
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,60,other,6
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,60,trees,4
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,60,critters,3
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,58,parking,24
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,58,trash,14
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,58,streets,9
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,58,housing,5
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,58,other,3
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,58,critters,3
+boston,Boston,2026-12-01,south-end,South End,Boston,49,trash,17
+boston,Boston,2026-12-01,south-end,South End,Boston,49,parking,15
+boston,Boston,2026-12-01,south-end,South End,Boston,49,streets,12
+boston,Boston,2026-12-01,south-end,South End,Boston,49,other,3
+boston,Boston,2026-12-01,west-roxbury,West Roxbury,Boston,28,trash,11
+boston,Boston,2026-12-01,west-roxbury,West Roxbury,Boston,28,streets,6
+boston,Boston,2026-12-01,west-roxbury,West Roxbury,Boston,28,trees,3
+boston,Boston,2026-12-01,west-roxbury,West Roxbury,Boston,28,parking,3

@@ -293,3 +293,46 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-11-28,Saturday,No building permit or violation of permit,housing,11,6,1.69,top
 2026-11-28,Saturday,Domestic animal,critters,10,11,0.89,top
 2026-11-28,Saturday,Wild animal,critters,10,8,1.25,top
+2026-11-29,Sunday,Street light outage,streets,29,12,2.42,spike
+2026-11-29,Sunday,Illegal parking,parking,141,161,0.88,top
+2026-11-29,Sunday,Litter and debris,trash,46,56,0.83,top
+2026-11-29,Sunday,Trash put out too early,trash,31,22,1.39,top
+2026-11-29,Sunday,Rats,critters,24,14,1.66,top
+2026-11-29,Sunday,Domestic animal,critters,16,8,2.06,top
+2026-11-29,Sunday,Illegal dumping or disposal,trash,16,13,1.25,top
+2026-11-29,Sunday,Dead animal,critters,15,18,0.83,top
+2026-11-29,Sunday,Pothole,streets,14,7,2.07,top
+2026-11-29,Sunday,Illegally blocked sidewalk,streets,13,8,1.53,top
+2026-11-29,Sunday,Improper trash storage,trash,12,11,1.07,top
+2026-11-29,Sunday,Graffiti,trash,12,14,0.87,top
+2026-11-29,Sunday,Sidewalk repair,streets,10,10,1.0,top
+2026-11-30,Monday,Illegal parking,parking,137,207,0.66,top
+2026-11-30,Monday,Litter and debris,trash,72,81,0.89,top
+2026-11-30,Monday,Missed trash pickup,trash,50,57,0.88,top
+2026-11-30,Monday,Street light outage,streets,35,36,0.99,top
+2026-11-30,Monday,Improper trash storage,trash,21,26,0.82,top
+2026-11-30,Monday,Rats,critters,21,20,1.08,top
+2026-11-30,Monday,Dead animal,critters,15,21,0.71,top
+2026-11-30,Monday,Unsatisfactory living conditions,housing,15,12,1.3,top
+2026-11-30,Monday,Overflowing trash,trash,14,21,0.66,top
+2026-11-30,Monday,Missing or knocked-down sign,streets,13,13,0.98,top
+2026-11-30,Monday,Trash put out too early,trash,13,15,0.87,top
+2026-11-30,Monday,Abandoned vehicles,parking,12,14,0.83,top
+2026-11-30,Monday,Sidewalk repair,streets,12,23,0.52,top
+2026-11-30,Monday,Illegal dumping or disposal,trash,12,22,0.55,top
+2026-11-30,Monday,Utility contractor complaints,streets,10,12,0.87,top
+2026-12-01,Tuesday,Illegal parking,parking,178,234,0.76,top
+2026-12-01,Tuesday,Litter and debris,trash,70,85,0.82,top
+2026-12-01,Tuesday,Missed trash pickup,trash,67,64,1.06,top
+2026-12-01,Tuesday,Street light outage,streets,31,27,1.14,top
+2026-12-01,Tuesday,Illegal dumping or disposal,trash,23,26,0.9,top
+2026-12-01,Tuesday,Improper trash storage,trash,23,20,1.14,top
+2026-12-01,Tuesday,Missing or knocked-down sign,streets,21,10,2.15,top
+2026-12-01,Tuesday,Rats,critters,20,17,1.18,top
+2026-12-01,Tuesday,Unsatisfactory living conditions,housing,18,7,2.48,top
+2026-12-01,Tuesday,Trash put out too early,trash,17,16,1.08,top
+2026-12-01,Tuesday,Sidewalk repair,streets,16,18,0.89,top
+2026-12-01,Tuesday,Pothole,streets,15,12,1.2,top
+2026-12-01,Tuesday,Traffic signal,streets,12,14,0.89,top
+2026-12-01,Tuesday,Abandoned vehicles,parking,11,15,0.75,top
+2026-12-01,Tuesday,Overflowing trash,trash,10,17,0.6,top

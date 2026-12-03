@@ -1,0 +1,273 @@
+date,neighborhood_id,neighborhood,area,neighborhood_total,mood,requests
+2026-12-01,14,Albany Park,North Side,47,trees,15
+2026-12-01,14,Albany Park,North Side,47,trash,13
+2026-12-01,14,Albany Park,North Side,47,streets,7
+2026-12-01,14,Albany Park,North Side,47,parking,6
+2026-12-01,14,Albany Park,North Side,47,water,3
+2026-12-01,14,Albany Park,North Side,47,critters,3
+2026-12-01,57,Archer Heights,Southwest Side,21,trash,14
+2026-12-01,57,Archer Heights,Southwest Side,21,critters,3
+2026-12-01,34,Armour Square,South Side,26,critters,18
+2026-12-01,70,Ashburn,Southwest Side,33,streets,15
+2026-12-01,70,Ashburn,Southwest Side,33,trash,7
+2026-12-01,70,Ashburn,Southwest Side,33,parking,5
+2026-12-01,70,Ashburn,Southwest Side,33,water,4
+2026-12-01,71,Auburn Gresham,Southwest Side,48,critters,14
+2026-12-01,71,Auburn Gresham,Southwest Side,48,trash,13
+2026-12-01,71,Auburn Gresham,Southwest Side,48,trees,9
+2026-12-01,71,Auburn Gresham,Southwest Side,48,parking,6
+2026-12-01,25,Austin,West Side,74,trash,25
+2026-12-01,25,Austin,West Side,74,streets,14
+2026-12-01,25,Austin,West Side,74,critters,10
+2026-12-01,25,Austin,West Side,74,parking,9
+2026-12-01,25,Austin,West Side,74,housing,9
+2026-12-01,25,Austin,West Side,74,water,3
+2026-12-01,25,Austin,West Side,74,trees,3
+2026-12-01,45,Avalon Park,South Side,9,streets,3
+2026-12-01,21,Avondale,North Side,20,trash,11
+2026-12-01,21,Avondale,North Side,20,housing,4
+2026-12-01,21,Avondale,North Side,20,streets,3
+2026-12-01,19,Belmont Cragin,North Side,71,parking,18
+2026-12-01,19,Belmont Cragin,North Side,71,trash,17
+2026-12-01,19,Belmont Cragin,North Side,71,streets,16
+2026-12-01,19,Belmont Cragin,North Side,71,critters,9
+2026-12-01,19,Belmont Cragin,North Side,71,housing,5
+2026-12-01,19,Belmont Cragin,North Side,71,trees,3
+2026-12-01,19,Belmont Cragin,North Side,71,water,3
+2026-12-01,72,Beverly,Southwest Side,27,trash,9
+2026-12-01,72,Beverly,Southwest Side,27,streets,6
+2026-12-01,72,Beverly,Southwest Side,27,critters,5
+2026-12-01,72,Beverly,Southwest Side,27,parking,3
+2026-12-01,60,Bridgeport,South Side,40,critters,12
+2026-12-01,60,Bridgeport,South Side,40,trash,11
+2026-12-01,60,Bridgeport,South Side,40,trees,8
+2026-12-01,60,Bridgeport,South Side,40,streets,4
+2026-12-01,60,Bridgeport,South Side,40,parking,3
+2026-12-01,58,Brighton Park,Southwest Side,35,trash,17
+2026-12-01,58,Brighton Park,Southwest Side,35,streets,9
+2026-12-01,58,Brighton Park,Southwest Side,35,parking,6
+2026-12-01,48,Calumet Heights,South Side,15,water,4
+2026-12-01,48,Calumet Heights,South Side,15,trees,4
+2026-12-01,48,Calumet Heights,South Side,15,trash,3
+2026-12-01,44,Chatham,South Side,56,trees,28
+2026-12-01,44,Chatham,South Side,56,streets,9
+2026-12-01,44,Chatham,South Side,56,trash,7
+2026-12-01,44,Chatham,South Side,56,water,5
+2026-12-01,44,Chatham,South Side,56,parking,3
+2026-12-01,66,Chicago Lawn,Southwest Side,54,trash,19
+2026-12-01,66,Chicago Lawn,Southwest Side,54,critters,10
+2026-12-01,66,Chicago Lawn,Southwest Side,54,streets,9
+2026-12-01,66,Chicago Lawn,Southwest Side,54,water,8
+2026-12-01,66,Chicago Lawn,Southwest Side,54,parking,4
+2026-12-01,64,Clearing,Southwest Side,15,trash,5
+2026-12-01,64,Clearing,Southwest Side,15,streets,3
+2026-12-01,64,Clearing,Southwest Side,15,parking,3
+2026-12-01,35,Douglas,South Side,7,streets,3
+2026-12-01,35,Douglas,South Side,7,housing,3
+2026-12-01,17,Dunning,North Side,68,streets,27
+2026-12-01,17,Dunning,North Side,68,trash,17
+2026-12-01,17,Dunning,North Side,68,parking,11
+2026-12-01,17,Dunning,North Side,68,critters,5
+2026-12-01,17,Dunning,North Side,68,water,4
+2026-12-01,17,Dunning,North Side,68,trees,3
+2026-12-01,27,East Garfield Park,West Side,22,trash,9
+2026-12-01,27,East Garfield Park,West Side,22,parking,4
+2026-12-01,27,East Garfield Park,West Side,22,streets,3
+2026-12-01,27,East Garfield Park,West Side,22,critters,3
+2026-12-01,52,East Side,South Side,19,trash,13
+2026-12-01,52,East Side,South Side,19,trees,3
+2026-12-01,77,Edgewater,North Side,45,trash,27
+2026-12-01,77,Edgewater,North Side,45,streets,9
+2026-12-01,77,Edgewater,North Side,45,parking,4
+2026-12-01,77,Edgewater,North Side,45,critters,3
+2026-12-01,9,Edison Park,North Side,10,parking,3
+2026-12-01,68,Englewood,Southwest Side,27,housing,13
+2026-12-01,68,Englewood,Southwest Side,27,critters,5
+2026-12-01,68,Englewood,Southwest Side,27,trash,5
+2026-12-01,12,Forest Glen,North Side,22,trash,12
+2026-12-01,12,Forest Glen,North Side,22,streets,4
+2026-12-01,12,Forest Glen,North Side,22,water,3
+2026-12-01,37,Fuller Park,South Side,15,trees,10
+2026-12-01,37,Fuller Park,South Side,15,trash,4
+2026-12-01,63,Gage Park,Southwest Side,68,trees,35
+2026-12-01,63,Gage Park,Southwest Side,68,streets,9
+2026-12-01,63,Gage Park,Southwest Side,68,trash,9
+2026-12-01,63,Gage Park,Southwest Side,68,parking,9
+2026-12-01,63,Gage Park,Southwest Side,68,critters,6
+2026-12-01,56,Garfield Ridge,Southwest Side,20,water,6
+2026-12-01,56,Garfield Ridge,Southwest Side,20,streets,4
+2026-12-01,56,Garfield Ridge,Southwest Side,20,critters,4
+2026-12-01,56,Garfield Ridge,Southwest Side,20,parking,3
+2026-12-01,38,Grand Boulevard,South Side,52,trees,27
+2026-12-01,38,Grand Boulevard,South Side,52,streets,7
+2026-12-01,38,Grand Boulevard,South Side,52,trash,7
+2026-12-01,38,Grand Boulevard,South Side,52,parking,6
+2026-12-01,38,Grand Boulevard,South Side,52,critters,3
+2026-12-01,69,Greater Grand Crossing,South Side,28,trash,8
+2026-12-01,69,Greater Grand Crossing,South Side,28,streets,6
+2026-12-01,69,Greater Grand Crossing,South Side,28,housing,4
+2026-12-01,69,Greater Grand Crossing,South Side,28,trees,4
+2026-12-01,69,Greater Grand Crossing,South Side,28,parking,3
+2026-12-01,69,Greater Grand Crossing,South Side,28,critters,3
+2026-12-01,20,Hermosa,North Side,17,streets,8
+2026-12-01,20,Hermosa,North Side,17,trash,4
+2026-12-01,23,Humboldt Park,West Side,37,parking,12
+2026-12-01,23,Humboldt Park,West Side,37,trash,7
+2026-12-01,23,Humboldt Park,West Side,37,streets,6
+2026-12-01,23,Humboldt Park,West Side,37,housing,5
+2026-12-01,23,Humboldt Park,West Side,37,water,4
+2026-12-01,23,Humboldt Park,West Side,37,critters,3
+2026-12-01,41,Hyde Park,South Side,29,trees,13
+2026-12-01,41,Hyde Park,South Side,29,trash,8
+2026-12-01,16,Irving Park,North Side,74,trees,38
+2026-12-01,16,Irving Park,North Side,74,trash,19
+2026-12-01,16,Irving Park,North Side,74,streets,7
+2026-12-01,16,Irving Park,North Side,74,critters,4
+2026-12-01,16,Irving Park,North Side,74,water,3
+2026-12-01,11,Jefferson Park,North Side,23,trash,7
+2026-12-01,11,Jefferson Park,North Side,23,parking,5
+2026-12-01,11,Jefferson Park,North Side,23,critters,4
+2026-12-01,11,Jefferson Park,North Side,23,streets,3
+2026-12-01,11,Jefferson Park,North Side,23,water,3
+2026-12-01,39,Kenwood,South Side,10,trees,3
+2026-12-01,39,Kenwood,South Side,10,housing,3
+2026-12-01,6,Lake View,North Side,86,trash,27
+2026-12-01,6,Lake View,North Side,86,streets,23
+2026-12-01,6,Lake View,North Side,86,critters,16
+2026-12-01,6,Lake View,North Side,86,housing,9
+2026-12-01,6,Lake View,North Side,86,water,5
+2026-12-01,6,Lake View,North Side,86,parking,5
+2026-12-01,7,Lincoln Park,North Side,81,streets,22
+2026-12-01,7,Lincoln Park,North Side,81,trash,17
+2026-12-01,7,Lincoln Park,North Side,81,trees,16
+2026-12-01,7,Lincoln Park,North Side,81,parking,12
+2026-12-01,7,Lincoln Park,North Side,81,critters,7
+2026-12-01,7,Lincoln Park,North Side,81,water,5
+2026-12-01,4,Lincoln Square,North Side,53,trees,28
+2026-12-01,4,Lincoln Square,North Side,53,trash,7
+2026-12-01,4,Lincoln Square,North Side,53,streets,6
+2026-12-01,4,Lincoln Square,North Side,53,critters,5
+2026-12-01,4,Lincoln Square,North Side,53,water,3
+2026-12-01,22,Logan Square,North Side,73,streets,22
+2026-12-01,22,Logan Square,North Side,73,trash,18
+2026-12-01,22,Logan Square,North Side,73,trees,13
+2026-12-01,22,Logan Square,North Side,73,parking,7
+2026-12-01,22,Logan Square,North Side,73,water,6
+2026-12-01,22,Logan Square,North Side,73,critters,4
+2026-12-01,31,Lower West Side,West Side,35,trash,8
+2026-12-01,31,Lower West Side,West Side,35,parking,7
+2026-12-01,31,Lower West Side,West Side,35,streets,6
+2026-12-01,31,Lower West Side,West Side,35,critters,4
+2026-12-01,31,Lower West Side,West Side,35,housing,3
+2026-12-01,31,Lower West Side,West Side,35,water,3
+2026-12-01,18,Montclare,North Side,26,streets,10
+2026-12-01,18,Montclare,North Side,26,trash,7
+2026-12-01,18,Montclare,North Side,26,critters,4
+2026-12-01,75,Morgan Park,Southwest Side,27,trash,12
+2026-12-01,75,Morgan Park,Southwest Side,27,streets,6
+2026-12-01,75,Morgan Park,Southwest Side,27,water,5
+2026-12-01,74,Mount Greenwood,Southwest Side,14,trash,7
+2026-12-01,8,Near North Side,Downtown,67,streets,30
+2026-12-01,8,Near North Side,Downtown,67,parking,20
+2026-12-01,8,Near North Side,Downtown,67,trash,8
+2026-12-01,8,Near North Side,Downtown,67,critters,5
+2026-12-01,33,Near South Side,Downtown,12,streets,4
+2026-12-01,33,Near South Side,Downtown,12,other,4
+2026-12-01,28,Near West Side,West Side,53,streets,26
+2026-12-01,28,Near West Side,West Side,53,trash,12
+2026-12-01,28,Near West Side,West Side,53,parking,5
+2026-12-01,28,Near West Side,West Side,53,water,4
+2026-12-01,28,Near West Side,West Side,53,other,3
+2026-12-01,61,New City,Southwest Side,55,trees,25
+2026-12-01,61,New City,Southwest Side,55,trash,10
+2026-12-01,61,New City,Southwest Side,55,streets,9
+2026-12-01,61,New City,Southwest Side,55,housing,5
+2026-12-01,5,North Center,North Side,47,trash,20
+2026-12-01,5,North Center,North Side,47,parking,13
+2026-12-01,5,North Center,North Side,47,critters,10
+2026-12-01,29,North Lawndale,West Side,34,streets,17
+2026-12-01,29,North Lawndale,West Side,34,trash,7
+2026-12-01,29,North Lawndale,West Side,34,trees,3
+2026-12-01,29,North Lawndale,West Side,34,critters,3
+2026-12-01,13,North Park,North Side,19,streets,5
+2026-12-01,13,North Park,North Side,19,trees,5
+2026-12-01,13,North Park,North Side,19,trash,4
+2026-12-01,10,Norwood Park,North Side,28,trash,13
+2026-12-01,10,Norwood Park,North Side,28,streets,6
+2026-12-01,10,Norwood Park,North Side,28,water,4
+2026-12-01,15,Portage Park,North Side,66,trash,25
+2026-12-01,15,Portage Park,North Side,66,parking,11
+2026-12-01,15,Portage Park,North Side,66,streets,10
+2026-12-01,15,Portage Park,North Side,66,critters,8
+2026-12-01,15,Portage Park,North Side,66,water,5
+2026-12-01,15,Portage Park,North Side,66,housing,3
+2026-12-01,50,Pullman,South Side,29,trees,19
+2026-12-01,50,Pullman,South Side,29,streets,4
+2026-12-01,50,Pullman,South Side,29,trash,4
+2026-12-01,1,Rogers Park,North Side,39,trash,10
+2026-12-01,1,Rogers Park,North Side,39,parking,7
+2026-12-01,1,Rogers Park,North Side,39,trees,7
+2026-12-01,1,Rogers Park,North Side,39,critters,6
+2026-12-01,1,Rogers Park,North Side,39,other,4
+2026-12-01,49,Roseland,South Side,36,trash,16
+2026-12-01,49,Roseland,South Side,36,streets,6
+2026-12-01,49,Roseland,South Side,36,critters,5
+2026-12-01,49,Roseland,South Side,36,parking,4
+2026-12-01,46,South Chicago,South Side,25,trash,5
+2026-12-01,46,South Chicago,South Side,25,streets,5
+2026-12-01,46,South Chicago,South Side,25,critters,5
+2026-12-01,46,South Chicago,South Side,25,trees,4
+2026-12-01,46,South Chicago,South Side,25,parking,4
+2026-12-01,51,South Deering,South Side,17,streets,8
+2026-12-01,51,South Deering,South Side,17,trees,4
+2026-12-01,51,South Deering,South Side,17,critters,3
+2026-12-01,30,South Lawndale,West Side,55,trash,20
+2026-12-01,30,South Lawndale,West Side,55,streets,9
+2026-12-01,30,South Lawndale,West Side,55,critters,7
+2026-12-01,30,South Lawndale,West Side,55,parking,7
+2026-12-01,30,South Lawndale,West Side,55,trees,5
+2026-12-01,30,South Lawndale,West Side,55,water,4
+2026-12-01,43,South Shore,South Side,34,streets,11
+2026-12-01,43,South Shore,South Side,34,housing,6
+2026-12-01,43,South Shore,South Side,34,trash,6
+2026-12-01,43,South Shore,South Side,34,critters,5
+2026-12-01,43,South Shore,South Side,34,trees,3
+2026-12-01,32,The Loop,Downtown,31,streets,15
+2026-12-01,32,The Loop,Downtown,31,other,8
+2026-12-01,32,The Loop,Downtown,31,trash,4
+2026-12-01,3,Uptown,North Side,14,trash,4
+2026-12-01,3,Uptown,North Side,14,streets,3
+2026-12-01,3,Uptown,North Side,14,housing,3
+2026-12-01,73,Washington Heights,Southwest Side,27,trash,10
+2026-12-01,73,Washington Heights,Southwest Side,27,parking,5
+2026-12-01,73,Washington Heights,Southwest Side,27,streets,4
+2026-12-01,73,Washington Heights,Southwest Side,27,critters,4
+2026-12-01,73,Washington Heights,Southwest Side,27,trees,3
+2026-12-01,40,Washington Park,South Side,9,parking,3
+2026-12-01,40,Washington Park,South Side,9,trash,3
+2026-12-01,62,West Elsdon,Southwest Side,8,parking,3
+2026-12-01,67,West Englewood,Southwest Side,24,trash,12
+2026-12-01,67,West Englewood,Southwest Side,24,streets,5
+2026-12-01,67,West Englewood,Southwest Side,24,water,4
+2026-12-01,26,West Garfield Park,West Side,9,streets,3
+2026-12-01,26,West Garfield Park,West Side,9,trash,3
+2026-12-01,65,West Lawn,Southwest Side,19,streets,10
+2026-12-01,65,West Lawn,Southwest Side,19,parking,3
+2026-12-01,53,West Pullman,South Side,22,trash,11
+2026-12-01,53,West Pullman,South Side,22,water,4
+2026-12-01,2,West Ridge,North Side,40,trash,18
+2026-12-01,2,West Ridge,North Side,40,streets,5
+2026-12-01,2,West Ridge,North Side,40,critters,4
+2026-12-01,2,West Ridge,North Side,40,parking,4
+2026-12-01,2,West Ridge,North Side,40,water,4
+2026-12-01,24,West Town,West Side,111,trees,41
+2026-12-01,24,West Town,West Side,111,trash,24
+2026-12-01,24,West Town,West Side,111,streets,18
+2026-12-01,24,West Town,West Side,111,critters,11
+2026-12-01,24,West Town,West Side,111,other,7
+2026-12-01,24,West Town,West Side,111,parking,6
+2026-12-01,24,West Town,West Side,111,water,3
+2026-12-01,42,Woodlawn,South Side,24,streets,10
+2026-12-01,42,Woodlawn,South Side,24,trash,4
+2026-12-01,42,Woodlawn,South Side,24,trees,3
+2026-12-01,42,Woodlawn,South Side,24,critters,3

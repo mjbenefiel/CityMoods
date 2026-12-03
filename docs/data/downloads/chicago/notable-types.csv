@@ -338,3 +338,19 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-11-30,Monday,Lead test kit,water,67,46,1.46,top
 2026-11-30,Monday,Traffic signal out,streets,65,76,0.85,top
 2026-11-30,Monday,Tree debris cleanup,trees,54,50,1.07,top
+2026-12-01,Tuesday,Alley light out,streets,27,11,2.4,spike
+2026-12-01,Tuesday,Tree trim (no longer accepted),trees,313,158,1.98,spike
+2026-12-01,Tuesday,Pothole,streets,108,59,1.82,spike
+2026-12-01,Tuesday,Busted garbage cart,trash,159,154,1.04,top
+2026-12-01,Tuesday,Abandoned car,parking,158,159,1.0,top
+2026-12-01,Tuesday,Graffiti,trash,157,285,0.55,top
+2026-12-01,Tuesday,Rats,critters,148,136,1.09,top
+2026-12-01,Tuesday,Yard waste pickup,trash,137,113,1.21,top
+2026-12-01,Tuesday,Street light out,streets,97,79,1.23,top
+2026-12-01,Tuesday,Traffic signal out,streets,87,76,1.14,top
+2026-12-01,Tuesday,Public way inspection,streets,69,45,1.52,top
+2026-12-01,Tuesday,Lead test kit,water,64,43,1.48,top
+2026-12-01,Tuesday,Parking enforcement review,parking,64,68,0.94,top
+2026-12-01,Tuesday,Building violation,housing,63,64,0.99,top
+2026-12-01,Tuesday,Recycling cart,trash,60,64,0.94,top
+2026-12-01,Tuesday,Illegal dumping,trash,58,58,0.99,top

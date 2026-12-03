@@ -1,0 +1,811 @@
+city,city_name,date,neighborhood_id,neighborhood,area,request_type,mood,requests
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,Tree trim (no longer accepted),trees,13
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,Yard waste pickup,trash,4
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,Abandoned car,parking,4
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,Graffiti,trash,3
+chicago,Chicago,2026-12-01,14,Albany Park,North Side,Pothole,streets,3
+chicago,Chicago,2026-12-01,57,Archer Heights,Southwest Side,Graffiti,trash,13
+chicago,Chicago,2026-12-01,34,Armour Square,South Side,Rats,critters,18
+chicago,Chicago,2026-12-01,70,Ashburn,Southwest Side,Sign repair,streets,6
+chicago,Chicago,2026-12-01,70,Ashburn,Southwest Side,Abandoned car,parking,5
+chicago,Chicago,2026-12-01,70,Ashburn,Southwest Side,Busted garbage cart,trash,5
+chicago,Chicago,2026-12-01,70,Ashburn,Southwest Side,Pothole,streets,5
+chicago,Chicago,2026-12-01,71,Auburn Gresham,Southwest Side,Abandoned car,parking,6
+chicago,Chicago,2026-12-01,71,Auburn Gresham,Southwest Side,Tree debris cleanup,trees,5
+chicago,Chicago,2026-12-01,71,Auburn Gresham,Southwest Side,Dead animal,critters,4
+chicago,Chicago,2026-12-01,71,Auburn Gresham,Southwest Side,Missed garbage pickup,trash,4
+chicago,Chicago,2026-12-01,25,Austin,West Side,Busted garbage cart,trash,11
+chicago,Chicago,2026-12-01,25,Austin,West Side,Illegal dumping,trash,8
+chicago,Chicago,2026-12-01,25,Austin,West Side,Abandoned car,parking,7
+chicago,Chicago,2026-12-01,25,Austin,West Side,Building violation,housing,5
+chicago,Chicago,2026-12-01,25,Austin,West Side,Dead animal,critters,3
+chicago,Chicago,2026-12-01,25,Austin,West Side,Traffic signal out,streets,3
+chicago,Chicago,2026-12-01,25,Austin,West Side,Street light out,streets,3
+chicago,Chicago,2026-12-01,21,Avondale,North Side,Yard waste pickup,trash,5
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Abandoned car,parking,11
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Traffic signal out,streets,5
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Rats,critters,5
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Building violation,housing,4
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Busted garbage cart,trash,4
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Parking enforcement review,parking,4
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Recycling cart,trash,3
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Missing city vehicle sticker,parking,3
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Illegal dumping,trash,3
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Alley pothole,streets,3
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Dead animal,critters,3
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Graffiti,trash,3
+chicago,Chicago,2026-12-01,19,Belmont Cragin,North Side,Street light out,streets,3
+chicago,Chicago,2026-12-01,72,Beverly,Southwest Side,Busted garbage cart,trash,5
+chicago,Chicago,2026-12-01,72,Beverly,Southwest Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,72,Beverly,Southwest Side,Rats,critters,3
+chicago,Chicago,2026-12-01,72,Beverly,Southwest Side,Missed garbage pickup,trash,3
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,Rats,critters,12
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,Tree trim (no longer accepted),trees,8
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,Yard waste pickup,trash,4
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,60,Bridgeport,South Side,Busted garbage cart,trash,3
+chicago,Chicago,2026-12-01,58,Brighton Park,Southwest Side,Graffiti,trash,9
+chicago,Chicago,2026-12-01,58,Brighton Park,Southwest Side,Busted garbage cart,trash,4
+chicago,Chicago,2026-12-01,58,Brighton Park,Southwest Side,Public way inspection,streets,4
+chicago,Chicago,2026-12-01,58,Brighton Park,Southwest Side,Parking enforcement review,parking,3
+chicago,Chicago,2026-12-01,58,Brighton Park,Southwest Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,48,Calumet Heights,South Side,Tree trim (no longer accepted),trees,4
+chicago,Chicago,2026-12-01,44,Chatham,South Side,Tree trim (no longer accepted),trees,25
+chicago,Chicago,2026-12-01,44,Chatham,South Side,Street light out,streets,5
+chicago,Chicago,2026-12-01,44,Chatham,South Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,44,Chatham,South Side,Street cleaning,trash,3
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,Busted garbage cart,trash,6
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,Sanitation code violation,trash,4
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,Rats,critters,3
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,Recycling cart,trash,3
+chicago,Chicago,2026-12-01,66,Chicago Lawn,Southwest Side,Street light out,streets,3
+chicago,Chicago,2026-12-01,64,Clearing,Southwest Side,Missed garbage pickup,trash,3
+chicago,Chicago,2026-12-01,64,Clearing,Southwest Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,17,Dunning,North Side,Pothole,streets,18
+chicago,Chicago,2026-12-01,17,Dunning,North Side,Busted garbage cart,trash,8
+chicago,Chicago,2026-12-01,17,Dunning,North Side,Abandoned car,parking,5
+chicago,Chicago,2026-12-01,17,Dunning,North Side,Recycling cart,trash,5
+chicago,Chicago,2026-12-01,17,Dunning,North Side,Alley pothole,streets,5
+chicago,Chicago,2026-12-01,17,Dunning,North Side,Street cleaning,trash,3
+chicago,Chicago,2026-12-01,17,Dunning,North Side,Rats,critters,3
+chicago,Chicago,2026-12-01,17,Dunning,North Side,Parking enforcement review,parking,3
+chicago,Chicago,2026-12-01,27,East Garfield Park,West Side,Abandoned car,parking,4
+chicago,Chicago,2026-12-01,27,East Garfield Park,West Side,Graffiti,trash,3
+chicago,Chicago,2026-12-01,52,East Side,South Side,Graffiti,trash,12
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,Yard waste pickup,trash,12
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,Graffiti,trash,5
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,Sign repair,streets,4
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,Parking enforcement review,parking,4
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,Rats,critters,3
+chicago,Chicago,2026-12-01,77,Edgewater,North Side,Illegal dumping,trash,3
+chicago,Chicago,2026-12-01,9,Edison Park,North Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,68,Englewood,Southwest Side,Plumbing violation,housing,5
+chicago,Chicago,2026-12-01,68,Englewood,Southwest Side,Building violation,housing,5
+chicago,Chicago,2026-12-01,68,Englewood,Southwest Side,Vacant building,housing,3
+chicago,Chicago,2026-12-01,12,Forest Glen,North Side,Yard waste pickup,trash,10
+chicago,Chicago,2026-12-01,37,Fuller Park,South Side,Tree trim (no longer accepted),trees,10
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,Tree trim (no longer accepted),trees,34
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,Abandoned car,parking,5
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,Street light out,streets,5
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,Public way inspection,streets,4
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,Rats,critters,4
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,Recycling cart,trash,3
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,Graffiti,trash,3
+chicago,Chicago,2026-12-01,63,Gage Park,Southwest Side,Parking enforcement review,parking,3
+chicago,Chicago,2026-12-01,56,Garfield Ridge,Southwest Side,Lead test kit,water,5
+chicago,Chicago,2026-12-01,56,Garfield Ridge,Southwest Side,Rats,critters,3
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,Tree trim (no longer accepted),trees,25
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,Traffic signal out,streets,4
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,38,Grand Boulevard,South Side,Parking enforcement review,parking,3
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,Building violation,housing,3
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,Busted garbage cart,trash,3
+chicago,Chicago,2026-12-01,69,Greater Grand Crossing,South Side,Street light out,streets,3
+chicago,Chicago,2026-12-01,20,Hermosa,North Side,Pothole,streets,3
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,Abandoned car,parking,8
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,Building violation,housing,4
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,Parking enforcement review,parking,4
+chicago,Chicago,2026-12-01,23,Humboldt Park,West Side,Rats,critters,3
+chicago,Chicago,2026-12-01,41,Hyde Park,South Side,Tree trim (no longer accepted),trees,13
+chicago,Chicago,2026-12-01,41,Hyde Park,South Side,Sanitation code violation,trash,3
+chicago,Chicago,2026-12-01,41,Hyde Park,South Side,Yard waste pickup,trash,3
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,Tree trim (no longer accepted),trees,36
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,Yard waste pickup,trash,10
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,Busted garbage cart,trash,4
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,Graffiti,trash,3
+chicago,Chicago,2026-12-01,16,Irving Park,North Side,Pothole,streets,3
+chicago,Chicago,2026-12-01,11,Jefferson Park,North Side,Abandoned car,parking,5
+chicago,Chicago,2026-12-01,11,Jefferson Park,North Side,Busted garbage cart,trash,3
+chicago,Chicago,2026-12-01,6,Lake View,North Side,Sign repair,streets,16
+chicago,Chicago,2026-12-01,6,Lake View,North Side,Yard waste pickup,trash,13
+chicago,Chicago,2026-12-01,6,Lake View,North Side,Rats,critters,10
+chicago,Chicago,2026-12-01,6,Lake View,North Side,Graffiti,trash,9
+chicago,Chicago,2026-12-01,6,Lake View,North Side,Building violation,housing,6
+chicago,Chicago,2026-12-01,6,Lake View,North Side,Dead animal,critters,5
+chicago,Chicago,2026-12-01,6,Lake View,North Side,Traffic signal out,streets,4
+chicago,Chicago,2026-12-01,6,Lake View,North Side,Lead test kit,water,3
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Tree trim (no longer accepted),trees,13
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Street light out,streets,8
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Graffiti,trash,7
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Badly parked e-scooter,parking,7
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Yard waste pickup,trash,6
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Rats,critters,6
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Public way inspection,streets,4
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Sidewalk inspection,streets,3
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,7,Lincoln Park,North Side,Lead test kit,water,3
+chicago,Chicago,2026-12-01,4,Lincoln Square,North Side,Tree trim (no longer accepted),trees,27
+chicago,Chicago,2026-12-01,4,Lincoln Square,North Side,Rats,critters,4
+chicago,Chicago,2026-12-01,4,Lincoln Square,North Side,Yard waste pickup,trash,3
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Street light out,streets,9
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Tree trim (no longer accepted),trees,8
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Yard waste pickup,trash,7
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Graffiti,trash,6
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Parking enforcement review,parking,4
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Lead test kit,water,4
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Pothole,streets,4
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Public way inspection,streets,3
+chicago,Chicago,2026-12-01,22,Logan Square,North Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,Graffiti,trash,6
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,Parking enforcement review,parking,5
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,Rats,critters,4
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,Public way inspection,streets,3
+chicago,Chicago,2026-12-01,31,Lower West Side,West Side,Building violation,housing,3
+chicago,Chicago,2026-12-01,18,Montclare,North Side,Busted garbage cart,trash,5
+chicago,Chicago,2026-12-01,18,Montclare,North Side,Traffic signal out,streets,3
+chicago,Chicago,2026-12-01,18,Montclare,North Side,Pothole,streets,3
+chicago,Chicago,2026-12-01,75,Morgan Park,Southwest Side,Busted garbage cart,trash,4
+chicago,Chicago,2026-12-01,75,Morgan Park,Southwest Side,Recycling cart,trash,3
+chicago,Chicago,2026-12-01,75,Morgan Park,Southwest Side,Pothole,streets,3
+chicago,Chicago,2026-12-01,74,Mount Greenwood,Southwest Side,Busted garbage cart,trash,6
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,Badly parked e-scooter,parking,13
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,Traffic signal out,streets,10
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,Public way inspection,streets,9
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,Graffiti,trash,7
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,Badly parked Divvy bike,parking,6
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,Pothole,streets,4
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,Rats,critters,3
+chicago,Chicago,2026-12-01,8,Near North Side,Downtown,Street light out,streets,3
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,Traffic signal out,streets,9
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,Public way inspection,streets,7
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,Street light out,streets,5
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,Parking enforcement review,parking,5
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,Pothole,streets,4
+chicago,Chicago,2026-12-01,28,Near West Side,West Side,Graffiti,trash,3
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,Tree trim (no longer accepted),trees,23
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,Traffic signal out,streets,5
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,Graffiti,trash,4
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,Illegal dumping,trash,3
+chicago,Chicago,2026-12-01,61,New City,Southwest Side,Building violation,housing,3
+chicago,Chicago,2026-12-01,5,North Center,North Side,Yard waste pickup,trash,9
+chicago,Chicago,2026-12-01,5,North Center,North Side,Abandoned car,parking,8
+chicago,Chicago,2026-12-01,5,North Center,North Side,Rats,critters,6
+chicago,Chicago,2026-12-01,5,North Center,North Side,Graffiti,trash,3
+chicago,Chicago,2026-12-01,5,North Center,North Side,Busted garbage cart,trash,3
+chicago,Chicago,2026-12-01,5,North Center,North Side,Parking enforcement review,parking,3
+chicago,Chicago,2026-12-01,29,North Lawndale,West Side,Street light out,streets,9
+chicago,Chicago,2026-12-01,29,North Lawndale,West Side,Alley light out,streets,6
+chicago,Chicago,2026-12-01,29,North Lawndale,West Side,Busted garbage cart,trash,4
+chicago,Chicago,2026-12-01,29,North Lawndale,West Side,Tree planting,trees,3
+chicago,Chicago,2026-12-01,10,Norwood Park,North Side,Busted garbage cart,trash,6
+chicago,Chicago,2026-12-01,10,Norwood Park,North Side,Recycling cart,trash,3
+chicago,Chicago,2026-12-01,10,Norwood Park,North Side,Yard waste pickup,trash,3
+chicago,Chicago,2026-12-01,10,Norwood Park,North Side,Street light out,streets,3
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Abandoned car,parking,7
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Yard waste pickup,trash,7
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Rats,critters,5
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Lead test kit,water,4
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Graffiti,trash,4
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Missed garbage pickup,trash,4
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Busted garbage cart,trash,3
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Recycling cart,trash,3
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Pothole,streets,3
+chicago,Chicago,2026-12-01,15,Portage Park,North Side,Traffic signal out,streets,3
+chicago,Chicago,2026-12-01,50,Pullman,South Side,Tree trim (no longer accepted),trees,19
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,Tree trim (no longer accepted),trees,7
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,Rats,critters,6
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,Abandoned car,parking,5
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,Yard waste pickup,trash,3
+chicago,Chicago,2026-12-01,1,Rogers Park,North Side,Wire trash basket,trash,3
+chicago,Chicago,2026-12-01,49,Roseland,South Side,Busted garbage cart,trash,8
+chicago,Chicago,2026-12-01,49,Roseland,South Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,49,Roseland,South Side,Recycling cart,trash,3
+chicago,Chicago,2026-12-01,49,Roseland,South Side,Injured animal,critters,3
+chicago,Chicago,2026-12-01,46,South Chicago,South Side,Abandoned car,parking,4
+chicago,Chicago,2026-12-01,51,South Deering,South Side,Street light out,streets,4
+chicago,Chicago,2026-12-01,51,South Deering,South Side,Tree trim (no longer accepted),trees,3
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,Graffiti,trash,15
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,Rats,critters,5
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,Abandoned car,parking,4
+chicago,Chicago,2026-12-01,30,South Lawndale,West Side,Parking enforcement review,parking,3
+chicago,Chicago,2026-12-01,43,South Shore,South Side,Building violation,housing,4
+chicago,Chicago,2026-12-01,43,South Shore,South Side,Stop sign repair,streets,4
+chicago,Chicago,2026-12-01,43,South Shore,South Side,Illegal dumping,trash,4
+chicago,Chicago,2026-12-01,43,South Shore,South Side,Vicious animal,critters,4
+chicago,Chicago,2026-12-01,32,The Loop,Downtown,Pothole,streets,13
+chicago,Chicago,2026-12-01,32,The Loop,Downtown,Graffiti,trash,3
+chicago,Chicago,2026-12-01,73,Washington Heights,Southwest Side,Abandoned car,parking,5
+chicago,Chicago,2026-12-01,73,Washington Heights,Southwest Side,Busted garbage cart,trash,3
+chicago,Chicago,2026-12-01,40,Washington Park,South Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,67,West Englewood,Southwest Side,Busted garbage cart,trash,4
+chicago,Chicago,2026-12-01,67,West Englewood,Southwest Side,Illegal dumping,trash,3
+chicago,Chicago,2026-12-01,65,West Lawn,Southwest Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,65,West Lawn,Southwest Side,Pothole,streets,3
+chicago,Chicago,2026-12-01,65,West Lawn,Southwest Side,Street light out,streets,3
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,Busted garbage cart,trash,8
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,Yard waste pickup,trash,5
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,Lead test kit,water,4
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,Recycling cart,trash,3
+chicago,Chicago,2026-12-01,2,West Ridge,North Side,Abandoned car,parking,3
+chicago,Chicago,2026-12-01,24,West Town,West Side,Tree trim (no longer accepted),trees,34
+chicago,Chicago,2026-12-01,24,West Town,West Side,Graffiti,trash,6
+chicago,Chicago,2026-12-01,24,West Town,West Side,Tree removal,trees,5
+chicago,Chicago,2026-12-01,24,West Town,West Side,Yard waste pickup,trash,5
+chicago,Chicago,2026-12-01,24,West Town,West Side,Public way inspection,streets,5
+chicago,Chicago,2026-12-01,24,West Town,West Side,Recycling cart,trash,4
+chicago,Chicago,2026-12-01,24,West Town,West Side,Dead animal,critters,4
+chicago,Chicago,2026-12-01,24,West Town,West Side,Traffic signal out,streets,4
+chicago,Chicago,2026-12-01,24,West Town,West Side,Pet wellness check,critters,3
+chicago,Chicago,2026-12-01,24,West Town,West Side,Parking enforcement review,parking,3
+chicago,Chicago,2026-12-01,24,West Town,West Side,Pothole,streets,3
+chicago,Chicago,2026-12-01,24,West Town,West Side,Busted garbage cart,trash,3
+chicago,Chicago,2026-12-01,42,Woodlawn,South Side,Pothole,streets,4
+la,Los Angeles,2026-12-01,6,Arleta,East Valley,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,42,Arroyo Seco,Eastside,Service not completed (follow-up),trash,5
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,Illegal dumping,trash,4
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,Tree obstruction,trees,3
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,Mudslide,streets,3
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,64,Bel Air-beverly Crest,Westside,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,50,Boyle Heights,Eastside,Graffiti,trash,9
+la,Los Angeles,2026-12-01,50,Boyle Heights,Eastside,Illegal dumping,trash,7
+la,Los Angeles,2026-12-01,50,Boyle Heights,Eastside,Dead animal,critters,5
+la,Los Angeles,2026-12-01,50,Boyle Heights,Eastside,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,50,Boyle Heights,Eastside,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,Graffiti,trash,5
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,Tree emergency,trees,4
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,13,Canoga Park,West Valley,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,110,Central Alameda,South LA,Illegal dumping,trash,14
+la,Los Angeles,2026-12-01,110,Central Alameda,South LA,Flooding,water,9
+la,Los Angeles,2026-12-01,32,Central Hollywood,Central LA,Flooding,water,3
+la,Los Angeles,2026-12-01,32,Central Hollywood,Central LA,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,32,Central Hollywood,Central LA,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,95,Central San Pedro,Harbor,Illegal dumping,trash,15
+la,Los Angeles,2026-12-01,95,Central San Pedro,Harbor,Parking,parking,3
+la,Los Angeles,2026-12-01,95,Central San Pedro,Harbor,Landscape maintenance,trees,3
+la,Los Angeles,2026-12-01,99,Chatsworth,West Valley,Service not completed (follow-up),trash,10
+la,Los Angeles,2026-12-01,99,Chatsworth,West Valley,Flooding,water,4
+la,Los Angeles,2026-12-01,99,Chatsworth,West Valley,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,96,Coastal San Pedro,Harbor,Illegal dumping,trash,10
+la,Los Angeles,2026-12-01,96,Coastal San Pedro,Harbor,Landscape maintenance,trees,4
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,Illegal dumping,trash,92
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,Flooding,water,20
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,Graffiti,trash,7
+la,Los Angeles,2026-12-01,86,Community And Neighbors For Ninth District Unity (canndu),South LA,Streetlight repair,streets,4
+la,Los Angeles,2026-12-01,70,Del Rey,Westside,Illegal dumping,trash,4
+la,Los Angeles,2026-12-01,70,Del Rey,Westside,Tree emergency,trees,4
+la,Los Angeles,2026-12-01,70,Del Rey,Westside,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,70,Del Rey,Westside,Flooding,water,3
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,Streetlight repair,streets,45
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,Flooding,water,34
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,Illegal dumping,trash,9
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,Graffiti,trash,7
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,Stormwater violation,water,4
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,Badly parked scooter or bike,parking,4
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,Obstructions,streets,3
+la,Los Angeles,2026-12-01,52,Downtown Los Angeles,Central LA,Street tree inspection,trees,3
+la,Los Angeles,2026-12-01,40,Eagle Rock,Eastside,Service not completed (follow-up),trash,5
+la,Los Angeles,2026-12-01,40,Eagle Rock,Eastside,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,34,East Hollywood,Central LA,Illegal dumping,trash,22
+la,Los Angeles,2026-12-01,34,East Hollywood,Central LA,Graffiti,trash,8
+la,Los Angeles,2026-12-01,34,East Hollywood,Central LA,Service not completed (follow-up),trash,6
+la,Los Angeles,2026-12-01,44,Echo Park,Eastside,Graffiti,trash,22
+la,Los Angeles,2026-12-01,44,Echo Park,Eastside,Illegal dumping,trash,21
+la,Los Angeles,2026-12-01,44,Echo Park,Eastside,Illegal signs or news racks,trash,7
+la,Los Angeles,2026-12-01,44,Echo Park,Eastside,Flooding,water,3
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,Illegal dumping,trash,20
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,Flooding,water,10
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,Service not completed (follow-up),trash,7
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,Graffiti,trash,4
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,Parking,parking,3
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,81,Empowerment Congress Central Area,South LA,Tree obstruction,trees,3
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,Flooding,water,14
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,Illegal dumping,trash,9
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,Tree emergency,trees,6
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,Streetlight repair,streets,4
+la,Los Angeles,2026-12-01,77,Empowerment Congress North Area,South LA,Landscape maintenance,trees,3
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,Illegal dumping,trash,20
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,Flooding,water,11
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,Graffiti,trash,4
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,General street inspection,streets,4
+la,Los Angeles,2026-12-01,87,Empowerment Congress Southeast Area,South LA,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,84,Empowerment Congress Southwest Area,South LA,Illegal dumping,trash,10
+la,Los Angeles,2026-12-01,84,Empowerment Congress Southwest Area,South LA,Streetlight repair,streets,5
+la,Los Angeles,2026-12-01,84,Empowerment Congress Southwest Area,South LA,Landscape maintenance,trees,3
+la,Los Angeles,2026-12-01,79,Empowerment Congress West Area,South LA,Illegal dumping,trash,9
+la,Los Angeles,2026-12-01,79,Empowerment Congress West Area,South LA,Service not completed (follow-up),trash,6
+la,Los Angeles,2026-12-01,79,Empowerment Congress West Area,South LA,Tree emergency,trees,5
+la,Los Angeles,2026-12-01,18,Encino,West Valley,Tree emergency,trees,24
+la,Los Angeles,2026-12-01,18,Encino,West Valley,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,18,Encino,West Valley,Tree obstruction,trees,3
+la,Los Angeles,2026-12-01,9,Foothill Trails District,East Valley,Guard/warning rail maintenance,streets,4
+la,Los Angeles,2026-12-01,39,Glassell Park,Eastside,Illegal dumping,trash,10
+la,Los Angeles,2026-12-01,39,Glassell Park,Eastside,Flooding,water,3
+la,Los Angeles,2026-12-01,4,Granada Hills North,West Valley,Service not completed (follow-up),trash,10
+la,Los Angeles,2026-12-01,4,Granada Hills North,West Valley,Illegal dumping,trash,5
+la,Los Angeles,2026-12-01,4,Granada Hills North,West Valley,Flooding,water,3
+la,Los Angeles,2026-12-01,118,Granada Hills South,West Valley,Illegal dumping,trash,13
+la,Los Angeles,2026-12-01,118,Granada Hills South,West Valley,Flooding,water,4
+la,Los Angeles,2026-12-01,28,Greater Toluca Lake,East Valley,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,21,Greater Valley Glen,East Valley,Illegal dumping,trash,10
+la,Los Angeles,2026-12-01,21,Greater Valley Glen,East Valley,Service not completed (follow-up),trash,7
+la,Los Angeles,2026-12-01,21,Greater Valley Glen,East Valley,Tree emergency,trees,5
+la,Los Angeles,2026-12-01,21,Greater Valley Glen,East Valley,Flooding,water,4
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,Illegal dumping,trash,19
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,Flooding,water,17
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,Streetlight repair,streets,9
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,Tree emergency,trees,4
+la,Los Angeles,2026-12-01,119,Greater Wilshire,Central LA,Trees or pests in the park,trees,3
+la,Los Angeles,2026-12-01,92,Harbor City,Harbor,Illegal dumping,trash,5
+la,Los Angeles,2026-12-01,92,Harbor City,Harbor,Flooding,water,3
+la,Los Angeles,2026-12-01,90,Harbor Gateway North,Harbor,Flooding,water,6
+la,Los Angeles,2026-12-01,90,Harbor Gateway North,Harbor,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,90,Harbor Gateway North,Harbor,Dead animal,critters,3
+la,Los Angeles,2026-12-01,90,Harbor Gateway North,Harbor,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,91,Harbor Gateway South,Harbor,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,91,Harbor Gateway South,Harbor,Graffiti,trash,3
+la,Los Angeles,2026-12-01,91,Harbor Gateway South,Harbor,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,128,Historic Cultural North,Central LA,Graffiti,trash,17
+la,Los Angeles,2026-12-01,128,Historic Cultural North,Central LA,Illegal dumping,trash,7
+la,Los Angeles,2026-12-01,41,Historic Highland Park,Eastside,Illegal dumping,trash,10
+la,Los Angeles,2026-12-01,41,Historic Highland Park,Eastside,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,41,Historic Highland Park,Eastside,Graffiti,trash,3
+la,Los Angeles,2026-12-01,29,Hollywood Hills West,Central LA,Potholes and pavement,streets,9
+la,Los Angeles,2026-12-01,29,Hollywood Hills West,Central LA,Illegal dumping,trash,8
+la,Los Angeles,2026-12-01,29,Hollywood Hills West,Central LA,Flooding,water,5
+la,Los Angeles,2026-12-01,29,Hollywood Hills West,Central LA,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,29,Hollywood Hills West,Central LA,Mudslide,streets,3
+la,Los Angeles,2026-12-01,33,Hollywood Studio District,Central LA,Illegal dumping,trash,14
+la,Los Angeles,2026-12-01,30,Hollywood United,Central LA,Dead animal,critters,3
+la,Los Angeles,2026-12-01,30,Hollywood United,Central LA,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,Streetlight repair,streets,9
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,Service not completed (follow-up),trash,6
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,Dead animal,critters,3
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,Graffiti,trash,3
+la,Los Angeles,2026-12-01,48,LA-32,Eastside,Flooding,water,3
+la,Los Angeles,2026-12-01,19,Lake Balboa,West Valley,Illegal dumping,trash,75
+la,Los Angeles,2026-12-01,19,Lake Balboa,West Valley,Tree emergency,trees,18
+la,Los Angeles,2026-12-01,19,Lake Balboa,West Valley,Potholes and pavement,streets,5
+la,Los Angeles,2026-12-01,19,Lake Balboa,West Valley,Graffiti,trash,5
+la,Los Angeles,2026-12-01,47,Lincoln Heights,Eastside,Graffiti,trash,7
+la,Los Angeles,2026-12-01,47,Lincoln Heights,Eastside,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,36,Los Feliz,Eastside,Illegal dumping,trash,4
+la,Los Angeles,2026-12-01,36,Los Feliz,Eastside,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,54,Macarthur Park,Central LA,Graffiti,trash,190
+la,Los Angeles,2026-12-01,54,Macarthur Park,Central LA,Illegal dumping,trash,7
+la,Los Angeles,2026-12-01,54,Macarthur Park,Central LA,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,67,Mar Vista,Westside,Tree emergency,trees,11
+la,Los Angeles,2026-12-01,67,Mar Vista,Westside,Illegal dumping,trash,9
+la,Los Angeles,2026-12-01,67,Mar Vista,Westside,Service not completed (follow-up),trash,7
+la,Los Angeles,2026-12-01,73,Mid City,South LA,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,73,Mid City,South LA,Flooding,water,4
+la,Los Angeles,2026-12-01,73,Mid City,South LA,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,Flooding,water,10
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,Illegal dumping,trash,9
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,Tree emergency,trees,6
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,58,Mid City West,Central LA,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,101,Mission Hills,East Valley,Potholes and pavement,streets,5
+la,Los Angeles,2026-12-01,101,Mission Hills,East Valley,Illegal dumping,trash,5
+la,Los Angeles,2026-12-01,24,NoHo,East Valley,Illegal dumping,trash,18
+la,Los Angeles,2026-12-01,24,NoHo,East Valley,Tree emergency,trees,6
+la,Los Angeles,2026-12-01,24,NoHo,East Valley,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,22,NoHo West,East Valley,Service not completed (follow-up),trash,5
+la,Los Angeles,2026-12-01,22,NoHo West,East Valley,Graffiti,trash,3
+la,Los Angeles,2026-12-01,112,North Hills East,West Valley,Illegal dumping,trash,24
+la,Los Angeles,2026-12-01,112,North Hills East,West Valley,Flooding,water,5
+la,Los Angeles,2026-12-01,111,North Hills West,East Valley,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,111,North Hills West,East Valley,Tree emergency,trees,4
+la,Los Angeles,2026-12-01,23,North Hollywood Northeast,East Valley,Flooding,water,14
+la,Los Angeles,2026-12-01,23,North Hollywood Northeast,East Valley,Illegal dumping,trash,11
+la,Los Angeles,2026-12-01,23,North Hollywood Northeast,East Valley,Service not completed (follow-up),trash,11
+la,Los Angeles,2026-12-01,23,North Hollywood Northeast,East Valley,Graffiti,trash,4
+la,Los Angeles,2026-12-01,120,Northridge East,West Valley,Property violation,housing,26
+la,Los Angeles,2026-12-01,120,Northridge East,West Valley,Flooding,water,4
+la,Los Angeles,2026-12-01,124,Northridge South,West Valley,Service not completed (follow-up),trash,6
+la,Los Angeles,2026-12-01,124,Northridge South,West Valley,Illegal dumping,trash,5
+la,Los Angeles,2026-12-01,124,Northridge South,West Valley,Illegal signs or news racks,trash,4
+la,Los Angeles,2026-12-01,113,Northridge West,West Valley,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,94,Northwest San Pedro,Harbor,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,104,Olympic Park,Central LA,Flooding,water,6
+la,Los Angeles,2026-12-01,104,Olympic Park,Central LA,Graffiti,trash,3
+la,Los Angeles,2026-12-01,104,Olympic Park,Central LA,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,104,Olympic Park,Central LA,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,60,P.i.c.o.,Central LA,Illegal dumping,trash,4
+la,Los Angeles,2026-12-01,60,P.i.c.o.,Central LA,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,7,Pacoima,East Valley,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,7,Pacoima,East Valley,Tree emergency,trees,4
+la,Los Angeles,2026-12-01,7,Pacoima,East Valley,Parking,parking,3
+la,Los Angeles,2026-12-01,115,Palms,Westside,Illegal dumping,trash,4
+la,Los Angeles,2026-12-01,115,Palms,Westside,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,Illegal dumping,trash,11
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,Flooding,water,6
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,100,Panorama City,East Valley,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,80,Park Mesa Heights,South LA,Illegal dumping,trash,12
+la,Los Angeles,2026-12-01,80,Park Mesa Heights,South LA,Graffiti,trash,4
+la,Los Angeles,2026-12-01,80,Park Mesa Heights,South LA,Flooding,water,3
+la,Los Angeles,2026-12-01,76,Pico Union,Central LA,Graffiti,trash,15
+la,Los Angeles,2026-12-01,76,Pico Union,Central LA,Illegal dumping,trash,7
+la,Los Angeles,2026-12-01,76,Pico Union,Central LA,Flooding,water,6
+la,Los Angeles,2026-12-01,76,Pico Union,Central LA,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,114,Porter Ranch,West Valley,Service not completed (follow-up),trash,5
+la,Los Angeles,2026-12-01,53,Rampart Village,Eastside,Illegal dumping,trash,10
+la,Los Angeles,2026-12-01,53,Rampart Village,Eastside,Graffiti,trash,4
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,Tree emergency,trees,12
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,Illegal dumping,trash,8
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,Obstructions,streets,4
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,Flooding,water,3
+la,Los Angeles,2026-12-01,15,Reseda,West Valley,Landscape maintenance,trees,3
+la,Los Angeles,2026-12-01,26,Sherman Oaks,East Valley,Illegal dumping,trash,21
+la,Los Angeles,2026-12-01,26,Sherman Oaks,East Valley,Flooding,water,12
+la,Los Angeles,2026-12-01,26,Sherman Oaks,East Valley,Tree emergency,trees,10
+la,Los Angeles,2026-12-01,26,Sherman Oaks,East Valley,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,Graffiti,trash,4
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,Flooding,water,3
+la,Los Angeles,2026-12-01,38,Silver Lake,Eastside,Landscape maintenance,trees,3
+la,Los Angeles,2026-12-01,78,South Central,South LA,Illegal dumping,trash,27
+la,Los Angeles,2026-12-01,78,South Central,South LA,Flooding,water,7
+la,Los Angeles,2026-12-01,61,South Robertson,Westside,Illegal dumping,trash,18
+la,Los Angeles,2026-12-01,61,South Robertson,Westside,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,Illegal dumping,trash,9
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,Flooding,water,9
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,27,Studio City,East Valley,Graffiti,trash,3
+la,Los Angeles,2026-12-01,8,Sun Valley Area,East Valley,Flooding,water,9
+la,Los Angeles,2026-12-01,8,Sun Valley Area,East Valley,Service not completed (follow-up),trash,9
+la,Los Angeles,2026-12-01,8,Sun Valley Area,East Valley,Graffiti,trash,7
+la,Los Angeles,2026-12-01,8,Sun Valley Area,East Valley,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,10,Sunland-tujunga,East Valley,Flooding,water,9
+la,Los Angeles,2026-12-01,10,Sunland-tujunga,East Valley,Service not completed (follow-up),trash,8
+la,Los Angeles,2026-12-01,10,Sunland-tujunga,East Valley,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,5,Sylmar,East Valley,Service not completed (follow-up),trash,9
+la,Los Angeles,2026-12-01,5,Sylmar,East Valley,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,5,Sylmar,East Valley,Flooding,water,3
+la,Los Angeles,2026-12-01,17,Tarzana,West Valley,Tree emergency,trees,16
+la,Los Angeles,2026-12-01,17,Tarzana,West Valley,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,Illegal dumping,trash,18
+la,Los Angeles,2026-12-01,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,Service not completed (follow-up),trash,7
+la,Los Angeles,2026-12-01,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,Flooding,water,3
+la,Los Angeles,2026-12-01,25,Valley Village,East Valley,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,25,Valley Village,East Valley,Flooding,water,4
+la,Los Angeles,2026-12-01,25,Valley Village,East Valley,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,Illegal dumping,trash,121
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,Tree emergency,trees,11
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,Service not completed (follow-up),trash,9
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,Flooding,water,6
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,Graffiti,trash,5
+la,Los Angeles,2026-12-01,20,Van Nuys,East Valley,Potholes and pavement,streets,4
+la,Los Angeles,2026-12-01,68,Venice,Westside,Service not completed (follow-up),trash,11
+la,Los Angeles,2026-12-01,68,Venice,Westside,Flooding,water,10
+la,Los Angeles,2026-12-01,68,Venice,Westside,Illegal dumping,trash,8
+la,Los Angeles,2026-12-01,68,Venice,Westside,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,68,Venice,Westside,Stormwater violation,water,3
+la,Los Angeles,2026-12-01,109,Voices Of 90037,South LA,Illegal dumping,trash,22
+la,Los Angeles,2026-12-01,109,Voices Of 90037,South LA,Flooding,water,5
+la,Los Angeles,2026-12-01,109,Voices Of 90037,South LA,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,109,Voices Of 90037,South LA,Graffiti,trash,3
+la,Los Angeles,2026-12-01,88,Watts,South LA,Flooding,water,24
+la,Los Angeles,2026-12-01,88,Watts,South LA,Illegal dumping,trash,17
+la,Los Angeles,2026-12-01,88,Watts,South LA,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,75,West Adams,South LA,Service not completed (follow-up),trash,8
+la,Los Angeles,2026-12-01,75,West Adams,South LA,Illegal dumping,trash,6
+la,Los Angeles,2026-12-01,75,West Adams,South LA,Flooding,water,4
+la,Los Angeles,2026-12-01,75,West Adams,South LA,Tree emergency,trees,4
+la,Los Angeles,2026-12-01,11,West Hills,West Valley,Tree emergency,trees,8
+la,Los Angeles,2026-12-01,11,West Hills,West Valley,Service not completed (follow-up),trash,4
+la,Los Angeles,2026-12-01,11,West Hills,West Valley,Streetlight repair,streets,3
+la,Los Angeles,2026-12-01,66,West Los Angeles,Westside,Illegal dumping,trash,12
+la,Los Angeles,2026-12-01,66,West Los Angeles,Westside,Flooding,water,3
+la,Los Angeles,2026-12-01,71,Westchester/playa,Westside,Potholes and pavement,streets,24
+la,Los Angeles,2026-12-01,71,Westchester/playa,Westside,Service not completed (follow-up),trash,9
+la,Los Angeles,2026-12-01,71,Westchester/playa,Westside,Tree emergency,trees,4
+la,Los Angeles,2026-12-01,71,Westchester/playa,Westside,Flooding,water,3
+la,Los Angeles,2026-12-01,97,Westlake North,Central LA,Graffiti,trash,19
+la,Los Angeles,2026-12-01,97,Westlake North,Central LA,Illegal dumping,trash,8
+la,Los Angeles,2026-12-01,121,Westlake South,Central LA,Graffiti,trash,12
+la,Los Angeles,2026-12-01,121,Westlake South,Central LA,Illegal dumping,trash,5
+la,Los Angeles,2026-12-01,121,Westlake South,Central LA,Service not completed (follow-up),trash,3
+la,Los Angeles,2026-12-01,62,Westside,Westside,Tree emergency,trees,8
+la,Los Angeles,2026-12-01,62,Westside,Westside,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,63,Westwood,Westside,Illegal dumping,trash,3
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,Flooding,water,26
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,Illegal dumping,trash,16
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,Service not completed (follow-up),trash,5
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,Potholes and pavement,streets,4
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,Graffiti,trash,3
+la,Los Angeles,2026-12-01,93,Wilmington,Harbor,Tree emergency,trees,3
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,Illegal dumping,trash,25
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,Flooding,water,6
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,Landscape maintenance,trees,5
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,Graffiti,trash,4
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,Potholes and pavement,streets,3
+la,Los Angeles,2026-12-01,55,Wilshire Center - Koreatown,Central LA,Streetlight repair,streets,3
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,Flooding,water,11
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,Service not completed (follow-up),trash,10
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,Tree emergency,trees,9
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,Illegal dumping,trash,5
+la,Los Angeles,2026-12-01,14,Winnetka,West Valley,Graffiti,trash,3
+la,Los Angeles,2026-12-01,16,Woodland Hills-warner Center,West Valley,Tree emergency,trees,42
+la,Los Angeles,2026-12-01,16,Woodland Hills-warner Center,West Valley,Illegal dumping,trash,5
+la,Los Angeles,2026-12-01,16,Woodland Hills-warner Center,West Valley,Tree obstruction,trees,3
+la,Los Angeles,2026-12-01,125,Zapata King,South LA,Illegal dumping,trash,28
+la,Los Angeles,2026-12-01,125,Zapata King,South LA,Flooding,water,16
+la,Los Angeles,2026-12-01,125,Zapata King,South LA,Graffiti,trash,5
+la,Los Angeles,2026-12-01,125,Zapata King,South LA,Tree emergency,trees,4
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Loose garbage,trash,41
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Bagged or boxed garbage,trash,15
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Illegal parking,parking,11
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Parking on the sidewalk,parking,7
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Abandoned car,parking,7
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Oil paint other liquid spill wet,trash,6
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Clogged storm drain: maintenance,water,4
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Furniture,trash,3
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Oversized vehicle,parking,3
+sf,San Francisco,2026-12-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Pavement defect,streets,3
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Abandoned car,parking,11
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Loose garbage,trash,7
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Parking on the sidewalk,parking,7
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Illegal parking,parking,6
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Furniture,trash,6
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Blocked driveway,parking,4
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Blocked driveway (tow requested),parking,4
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Graffiti on signal box,trash,3
+sf,San Francisco,2026-12-01,bernal-heights,Bernal Heights,San Francisco,Graffiti on pole,trash,3
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,Loose garbage,trash,9
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,Overflowing city trash can,trash,6
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,Mattress,trash,4
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,Abandoned trash bin,trash,3
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,Graffiti on pole,trash,3
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,Graffiti (public),trash,3
+sf,San Francisco,2026-12-01,castro-upper-market,Castro/Upper Market,San Francisco,Abandoned car,parking,3
+sf,San Francisco,2026-12-01,chinatown,Chinatown,San Francisco,Mattress,trash,5
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,Furniture,trash,5
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,Loose garbage,trash,4
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,Parking on the sidewalk,parking,3
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,Bagged or boxed garbage,trash,3
+sf,San Francisco,2026-12-01,excelsior,Excelsior,San Francisco,Abandoned car,parking,3
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Loose garbage,trash,11
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Scooter with no license plate,parking,9
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Lime scooter,parking,7
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Illegal parking,parking,6
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Missing side sewer vent cover,streets,3
+sf,San Francisco,2026-12-01,golden-gate-park,Golden Gate Park,San Francisco,Other: defaced ok,streets,3
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Loose garbage,trash,14
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Graffiti (public),trash,10
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Graffiti on pole,trash,9
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Furniture,trash,7
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Graffiti on signal box,trash,4
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Blocked driveway,parking,4
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Parking on the sidewalk,parking,4
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Mattress,trash,3
+sf,San Francisco,2026-12-01,haight-ashbury,Haight Ashbury,San Francisco,Blocked driveway (tow requested),parking,3
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Graffiti on pole,trash,39
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Loose garbage,trash,14
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Furniture,trash,8
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Graffiti (public),trash,8
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Blocked driveway,parking,7
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Overflowing city trash can,trash,6
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Mattress,trash,5
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Blocked driveway (tow requested),parking,5
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Graffiti on sidewalk in front of property,trash,3
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Graffiti on building commercial,trash,3
+sf,San Francisco,2026-12-01,hayes-valley,Hayes Valley,San Francisco,Glass,trash,3
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,Blocked driveway,parking,4
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,Furniture,trash,4
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,Loose garbage,trash,3
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,Glass,trash,3
+sf,San Francisco,2026-12-01,inner-richmond,Inner Richmond,San Francisco,Light burnt out,streets,3
+sf,San Francisco,2026-12-01,inner-sunset,Inner Sunset,San Francisco,Blocked driveway,parking,9
+sf,San Francisco,2026-12-01,inner-sunset,Inner Sunset,San Francisco,Loose garbage,trash,3
+sf,San Francisco,2026-12-01,japantown,Japantown,San Francisco,Blocking bicycle lane,parking,5
+sf,San Francisco,2026-12-01,japantown,Japantown,San Francisco,Loose garbage,trash,3
+sf,San Francisco,2026-12-01,lakeshore,Lakeshore,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2026-12-01,lakeshore,Lakeshore,San Francisco,Abandoned car,parking,3
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,Graffiti on pole,trash,10
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,Loose garbage,trash,7
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,Illegal parking,parking,5
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,Lime scooter,parking,3
+sf,San Francisco,2026-12-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,Parking on the sidewalk,parking,3
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,Bagged or boxed garbage,trash,8
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,Blocked driveway,parking,6
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,Illegal parking,parking,5
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,Blocked driveway (tow requested),parking,5
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,Furniture,trash,4
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,Overflowing city trash can,trash,3
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,Loose garbage,trash,3
+sf,San Francisco,2026-12-01,marina,Marina,San Francisco,Glass,trash,3
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Loose garbage,trash,77
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Furniture,trash,35
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Graffiti (public),trash,27
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Bagged or boxed garbage,trash,24
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Illegal parking,parking,16
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Parking on the sidewalk,parking,10
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Glass,trash,9
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Offensive graffiti on sidewalk in front of property,trash,9
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Abandoned car,parking,8
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Blocked driveway (tow requested),parking,8
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Blocked driveway,parking,7
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Pavement defect,streets,7
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Mattress,trash,6
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Offensive graffiti on building commercial,trash,6
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Offensive graffiti on pole,trash,6
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Offensive graffiti on building residential,trash,6
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Graffiti (private property),trash,6
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Bag and tag,trash,5
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Sidewalk defect: collapsed sidewalk,streets,5
+sf,San Francisco,2026-12-01,mission,Mission,San Francisco,Blocked street and sidewalk,parking,5
+sf,San Francisco,2026-12-01,mission-bay,Mission Bay,San Francisco,Loose garbage,trash,7
+sf,San Francisco,2026-12-01,mission-bay,Mission Bay,San Francisco,Lime scooter,parking,3
+sf,San Francisco,2026-12-01,mission-bay,Mission Bay,San Francisco,Illegal parking,parking,3
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,Loose garbage,trash,17
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,Furniture,trash,13
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,Bagged or boxed garbage,trash,10
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,Illegal parking,parking,7
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,Lime seated scooter,parking,3
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,Parking on the sidewalk,parking,3
+sf,San Francisco,2026-12-01,nob-hill,Nob Hill,San Francisco,Graffiti on pole,trash,3
+sf,San Francisco,2026-12-01,noe-valley,Noe Valley,San Francisco,Blocked driveway (tow requested),parking,6
+sf,San Francisco,2026-12-01,noe-valley,Noe Valley,San Francisco,Illegal parking,parking,5
+sf,San Francisco,2026-12-01,noe-valley,Noe Valley,San Francisco,Bagged or boxed garbage,trash,5
+sf,San Francisco,2026-12-01,noe-valley,Noe Valley,San Francisco,Blocked driveway,parking,3
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,Lime scooter,parking,10
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,Graffiti on mail box,trash,5
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,Loose garbage,trash,4
+sf,San Francisco,2026-12-01,north-beach,North Beach,San Francisco,Graffiti on signal box,trash,4
+sf,San Francisco,2026-12-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Abandoned car,parking,9
+sf,San Francisco,2026-12-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Loose garbage,trash,7
+sf,San Francisco,2026-12-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Parking on the sidewalk,parking,6
+sf,San Francisco,2026-12-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2026-12-01,outer-mission,Outer Mission,San Francisco,Parking on the sidewalk,parking,9
+sf,San Francisco,2026-12-01,outer-mission,Outer Mission,San Francisco,Loose garbage,trash,9
+sf,San Francisco,2026-12-01,outer-mission,Outer Mission,San Francisco,Illegal parking,parking,7
+sf,San Francisco,2026-12-01,outer-mission,Outer Mission,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,Blocked driveway,parking,10
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,Furniture,trash,6
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,Illegal parking,parking,5
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,Blocked driveway (tow requested),parking,4
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,Loose garbage,trash,4
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,Abandoned car,parking,3
+sf,San Francisco,2026-12-01,outer-richmond,Outer Richmond,San Francisco,Bagged or boxed garbage,trash,3
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,Blocked driveway,parking,9
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,Illegal parking,parking,8
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,Loose garbage,trash,6
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,Furniture,trash,5
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,Parking on the sidewalk,parking,4
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,Blocked driveway (tow requested),parking,4
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,Bagged or boxed garbage,trash,3
+sf,San Francisco,2026-12-01,pacific-heights,Pacific Heights,San Francisco,Affixed improperly,trash,3
+sf,San Francisco,2026-12-01,portola,Portola,San Francisco,Loose garbage,trash,15
+sf,San Francisco,2026-12-01,portola,Portola,San Francisco,Bagged or boxed garbage,trash,5
+sf,San Francisco,2026-12-01,portola,Portola,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2026-12-01,portola,Portola,San Francisco,Abandoned car,parking,3
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,Loose garbage,trash,9
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,Graffiti (public),trash,5
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,Blocked driveway,parking,3
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,Blocked street and sidewalk,parking,3
+sf,San Francisco,2026-12-01,potrero-hill,Potrero Hill,San Francisco,Furniture,trash,3
+sf,San Francisco,2026-12-01,presidio-heights,Presidio Heights,San Francisco,Illegal parking,parking,3
+sf,San Francisco,2026-12-01,russian-hill,Russian Hill,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,russian-hill,Russian Hill,San Francisco,Furniture,trash,4
+sf,San Francisco,2026-12-01,russian-hill,Russian Hill,San Francisco,Blocked driveway,parking,3
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Loose garbage,trash,27
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Furniture,trash,16
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Illegal parking,parking,9
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Mattress,trash,7
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Overflowing city trash can,trash,6
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Abandoned car,parking,6
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Bagged or boxed garbage,trash,5
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Parking on the sidewalk,parking,5
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Scooter with no license plate,parking,3
+sf,San Francisco,2026-12-01,south-of-market,South of Market,San Francisco,Graffiti on building commercial,trash,3
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Illegal parking,parking,13
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Parking on the sidewalk,parking,13
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Blocked driveway,parking,6
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Abandoned car,parking,5
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Pavement defect,streets,5
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Loose garbage,trash,5
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Overflowing city trash can,trash,4
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Blocked driveway (tow requested),parking,3
+sf,San Francisco,2026-12-01,sunset-parkside,Sunset/Parkside,San Francisco,Furniture,trash,3
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,Loose garbage,trash,23
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,Overflowing city trash can,trash,13
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,Bagged or boxed garbage,trash,8
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,Furniture,trash,6
+sf,San Francisco,2026-12-01,tenderloin,Tenderloin,San Francisco,Graffiti on building commercial,trash,3
+sf,San Francisco,2026-12-01,visitacion-valley,Visitacion Valley,San Francisco,Loose garbage,trash,10
+sf,San Francisco,2026-12-01,visitacion-valley,Visitacion Valley,San Francisco,Furniture,trash,5
+sf,San Francisco,2026-12-01,visitacion-valley,Visitacion Valley,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2026-12-01,visitacion-valley,Visitacion Valley,San Francisco,Parking on the sidewalk,parking,4
+sf,San Francisco,2026-12-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Abandoned car,parking,5
+sf,San Francisco,2026-12-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Light burnt out,streets,3
+sf,San Francisco,2026-12-01,western-addition,Western Addition,San Francisco,Loose garbage,trash,5
+sf,San Francisco,2026-12-01,western-addition,Western Addition,San Francisco,Graffiti on pole,trash,4
+sf,San Francisco,2026-12-01,western-addition,Western Addition,San Francisco,Furniture,trash,3
+sf,San Francisco,2026-12-01,western-addition,Western Addition,San Francisco,Bagged or boxed garbage,trash,3
+boston,Boston,2026-12-01,allston,Allston,Boston,Illegal parking,parking,7
+boston,Boston,2026-12-01,back-bay,Back Bay,Boston,Trash put out too early,trash,4
+boston,Boston,2026-12-01,back-bay,Back Bay,Boston,Litter and debris,trash,4
+boston,Boston,2026-12-01,back-bay,Back Bay,Boston,Missing or knocked-down sign,streets,3
+boston,Boston,2026-12-01,back-bay,Back Bay,Boston,Illegal parking,parking,3
+boston,Boston,2026-12-01,brighton,Brighton,Boston,Illegal parking,parking,10
+boston,Boston,2026-12-01,brighton,Brighton,Boston,Improper trash storage,trash,5
+boston,Boston,2026-12-01,brighton,Brighton,Boston,Missed trash pickup,trash,4
+boston,Boston,2026-12-01,brighton,Brighton,Boston,Unsatisfactory living conditions,housing,3
+boston,Boston,2026-12-01,brighton,Brighton,Boston,Illegal dumping or disposal,trash,3
+boston,Boston,2026-12-01,brighton,Brighton,Boston,Litter and debris,trash,3
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Illegal parking,parking,22
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Missed trash pickup,trash,20
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Litter and debris,trash,14
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Improper trash storage,trash,6
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Missing or knocked-down sign,streets,5
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Unsatisfactory living conditions,housing,5
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Street light outage,streets,4
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Unauthorized signage,trash,3
+boston,Boston,2026-12-01,dorchester,Dorchester,Boston,Abandoned vehicles,parking,3
+boston,Boston,2026-12-01,downtown,Downtown,Boston,Illegal parking,parking,9
+boston,Boston,2026-12-01,east-boston,East Boston,Boston,Illegal parking,parking,20
+boston,Boston,2026-12-01,east-boston,East Boston,Boston,Litter and debris,trash,6
+boston,Boston,2026-12-01,east-boston,East Boston,Boston,Illegal dumping or disposal,trash,3
+boston,Boston,2026-12-01,east-boston,East Boston,Boston,Street light outage,streets,3
+boston,Boston,2026-12-01,fenway,Fenway,Boston,Litter and debris,trash,3
+boston,Boston,2026-12-01,hyde-park,Hyde Park,Boston,Missed trash pickup,trash,7
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,Illegal parking,parking,18
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,Missed trash pickup,trash,6
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,Street light other,streets,4
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,Sticker,parking,3
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,Improper trash storage,trash,3
+boston,Boston,2026-12-01,jamaica-plain,Jamaica Plain,Boston,Traffic signal,streets,3
+boston,Boston,2026-12-01,longwood,Longwood,Boston,Illegal parking,parking,11
+boston,Boston,2026-12-01,mattapan,Mattapan,Boston,Litter and debris,trash,4
+boston,Boston,2026-12-01,mission-hill,Mission Hill,Boston,Illegal parking,parking,5
+boston,Boston,2026-12-01,north-end,North End,Boston,Street light outage,streets,6
+boston,Boston,2026-12-01,north-end,North End,Boston,Litter and debris,trash,4
+boston,Boston,2026-12-01,north-end,North End,Boston,Illegal parking,parking,4
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,Missed trash pickup,trash,6
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,Street light outage,streets,4
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,Litter and debris,trash,4
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,Rats,critters,3
+boston,Boston,2026-12-01,roslindale,Roslindale,Boston,Request new crosswalk,streets,3
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,Litter and debris,trash,8
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,Illegal parking,parking,8
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,Illegal dumping or disposal,trash,8
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,Missed trash pickup,trash,8
+boston,Boston,2026-12-01,roxbury,Roxbury,Boston,Overflowing trash,trash,3
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,Illegal parking,parking,21
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,Missed trash pickup,trash,6
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,Unsatisfactory living conditions,housing,4
+boston,Boston,2026-12-01,south-boston,South Boston,Boston,Abandoned vehicles,parking,3
+boston,Boston,2026-12-01,south-end,South End,Boston,Illegal parking,parking,15
+boston,Boston,2026-12-01,south-end,South End,Boston,Litter and debris,trash,10
+boston,Boston,2026-12-01,south-end,South End,Boston,Trash put out too early,trash,4
+boston,Boston,2026-12-01,south-end,South End,Boston,Street light outage,streets,4
+boston,Boston,2026-12-01,south-end,South End,Boston,Sidewalk repair,streets,3
+boston,Boston,2026-12-01,west-roxbury,West Roxbury,Boston,Missed trash pickup,trash,5

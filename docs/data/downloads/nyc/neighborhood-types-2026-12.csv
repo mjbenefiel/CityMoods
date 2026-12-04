@@ -1,0 +1,592 @@
+date,neighborhood_id,neighborhood,borough,request_type,mood,requests
+2026-12-01,SI0303,Arden Heights-Rossville,Staten Island,Driveway fully blocked,parking,3
+2026-12-01,QN0103,Astoria (Central),Queens,Blocked sidewalk,parking,31
+2026-12-01,QN0103,Astoria (Central),Queens,Driveway fully blocked,parking,5
+2026-12-01,QN0103,Astoria (Central),Queens,Construction at odd hours,noise,3
+2026-12-01,QN0103,Astoria (Central),Queens,Blocked hydrant,parking,3
+2026-12-01,QN0103,Astoria (Central),Queens,Posted parking sign violation,parking,3
+2026-12-01,QN0104,Astoria (East)-Woodside (North),Queens,Blocked hydrant,parking,7
+2026-12-01,QN0104,Astoria (East)-Woodside (North),Queens,Driveway fully blocked,parking,4
+2026-12-01,QN0104,Astoria (East)-Woodside (North),Queens,Littering,trash,3
+2026-12-01,QN0101,Astoria (North)-Ditmars-Steinway,Queens,Double parked blocking traffic,parking,12
+2026-12-01,QN0101,Astoria (North)-Ditmars-Steinway,Queens,Driveway fully blocked,parking,6
+2026-12-01,QN0101,Astoria (North)-Ditmars-Steinway,Queens,Blocked hydrant,parking,6
+2026-12-01,QN0101,Astoria (North)-Ditmars-Steinway,Queens,Dumped stuff to haul away,trash,3
+2026-12-01,QN0101,Astoria (North)-Ditmars-Steinway,Queens,Posted parking sign violation,parking,3
+2026-12-01,QN1101,Auburndale,Queens,Driveway fully blocked,parking,5
+2026-12-01,QN1203,Baisley Park,Queens,Driveway fully blocked,parking,8
+2026-12-01,QN1203,Baisley Park,Queens,Posted parking sign violation,parking,4
+2026-12-01,QN1203,Baisley Park,Queens,Abandoned car (with plates),parking,3
+2026-12-01,BK1102,Bath Beach,Brooklyn,Blocked hydrant,parking,7
+2026-12-01,BK1102,Bath Beach,Brooklyn,Driveway fully blocked,parking,5
+2026-12-01,BK1102,Bath Beach,Brooklyn,Blocked crosswalk,parking,3
+2026-12-01,BK1001,Bay Ridge,Brooklyn,Blocked hydrant,parking,27
+2026-12-01,BK1001,Bay Ridge,Brooklyn,Posted parking sign violation,parking,11
+2026-12-01,BK1001,Bay Ridge,Brooklyn,Driveway fully blocked,parking,5
+2026-12-01,BK1001,Bay Ridge,Brooklyn,Commercial overnight parking,parking,3
+2026-12-01,QN0703,Bay Terrace-Clearview,Queens,Low pressure,water,3
+2026-12-01,QN1102,Bayside,Queens,Double parked blocking traffic,parking,6
+2026-12-01,QN1102,Bayside,Queens,Blocked hydrant,parking,4
+2026-12-01,BX0702,Bedford Park,Bronx,Banging/pounding (next door),noise,8
+2026-12-01,BX0702,Bedford Park,Bronx,Loud music/party (on the street),noise,4
+2026-12-01,BK0302,Bedford-Stuyvesant (East),Brooklyn,Loud music/party (next door),noise,7
+2026-12-01,BK0302,Bedford-Stuyvesant (East),Brooklyn,Banging/pounding (next door),noise,5
+2026-12-01,BK0302,Bedford-Stuyvesant (East),Brooklyn,Compost,trash,4
+2026-12-01,BK0302,Bedford-Stuyvesant (East),Brooklyn,Bathtub/shower: faucet broken/missing/leaking,housing,3
+2026-12-01,BK0302,Bedford-Stuyvesant (East),Brooklyn,Double parked blocking vehicle,parking,3
+2026-12-01,BK0302,Bedford-Stuyvesant (East),Brooklyn,Posted parking sign violation,parking,3
+2026-12-01,BK0302,Bedford-Stuyvesant (East),Brooklyn,Driveway fully blocked,parking,3
+2026-12-01,BK0301,Bedford-Stuyvesant (West),Brooklyn,Posted parking sign violation,parking,5
+2026-12-01,BK0301,Bedford-Stuyvesant (West),Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK0301,Bedford-Stuyvesant (West),Brooklyn,Loud music/party (on the street),noise,3
+2026-12-01,BK0301,Bedford-Stuyvesant (West),Brooklyn,Graffiti,trash,3
+2026-12-01,BK0301,Bedford-Stuyvesant (West),Brooklyn,Banging/pounding (next door),noise,3
+2026-12-01,BK0301,Bedford-Stuyvesant (West),Brooklyn,Construction at odd hours,noise,3
+2026-12-01,QN1302,Bellerose,Queens,Blocked sidewalk,parking,3
+2026-12-01,BX0603,Belmont,Bronx,Banging/pounding (next door),noise,5
+2026-12-01,BK1101,Bensonhurst,Brooklyn,Blocked hydrant,parking,40
+2026-12-01,BK1101,Bensonhurst,Brooklyn,Banging/pounding (next door),noise,30
+2026-12-01,BK1101,Bensonhurst,Brooklyn,Commercial overnight parking,parking,10
+2026-12-01,BK1101,Bensonhurst,Brooklyn,Driveway fully blocked,parking,7
+2026-12-01,BK1101,Bensonhurst,Brooklyn,Blocked crosswalk,parking,6
+2026-12-01,BK1101,Bensonhurst,Brooklyn,Posted parking sign violation,parking,5
+2026-12-01,BK1202,Borough Park,Brooklyn,Posted parking sign violation,parking,5
+2026-12-01,BK1202,Borough Park,Brooklyn,Derelict car,parking,3
+2026-12-01,BK1202,Borough Park,Brooklyn,Loud music/party (on the street),noise,3
+2026-12-01,BK1202,Borough Park,Brooklyn,Double parked blocking traffic,parking,3
+2026-12-01,QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,Pothole,streets,3
+2026-12-01,QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,Trash,trash,3
+2026-12-01,QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,Posted parking sign violation,parking,3
+2026-12-01,BK1303,Brighton Beach,Brooklyn,Blocked sidewalk,parking,5
+2026-12-01,BK1303,Brighton Beach,Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK1303,Brighton Beach,Brooklyn,Blocked hydrant,parking,4
+2026-12-01,BK1303,Brighton Beach,Brooklyn,Banging/pounding (next door),noise,3
+2026-12-01,BK1303,Brighton Beach,Brooklyn,Posted parking sign violation,parking,3
+2026-12-01,BK0201,Brooklyn Heights,Brooklyn,Posted parking sign violation,parking,6
+2026-12-01,BK0261,Brooklyn Navy Yard,Brooklyn,Loud music/party (on the street),noise,4
+2026-12-01,BK1602,Brownsville,Brooklyn,Banging/pounding (next door),noise,5
+2026-12-01,BK1602,Brownsville,Brooklyn,Loud music/party (next door),noise,3
+2026-12-01,BK0402,Bushwick (East),Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK0402,Bushwick (East),Brooklyn,Blocked hydrant,parking,3
+2026-12-01,BK0402,Bushwick (East),Brooklyn,Banging/pounding (next door),noise,3
+2026-12-01,BK0402,Bushwick (East),Brooklyn,Loud music/party (next door),noise,3
+2026-12-01,BK0401,Bushwick (West),Brooklyn,Loud music/party (next door),noise,4
+2026-12-01,BK0401,Bushwick (West),Brooklyn,Littering,trash,3
+2026-12-01,QN1304,Cambria Heights,Queens,Street light out,streets,3
+2026-12-01,BK1803,Canarsie,Brooklyn,Abandoned car (with plates),parking,5
+2026-12-01,BK1803,Canarsie,Brooklyn,Blocked hydrant,parking,5
+2026-12-01,BK1803,Canarsie,Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK1803,Canarsie,Brooklyn,Pothole,streets,4
+2026-12-01,BK1803,Canarsie,Brooklyn,Branch or limb has fallen down: blocking sidewalk,trees,3
+2026-12-01,BK1803,Canarsie,Brooklyn,Posted parking sign violation,parking,3
+2026-12-01,BK1803,Canarsie,Brooklyn,Street light out,streets,3
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Posted parking sign violation,parking,26
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Blocked sidewalk,parking,22
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Blocked hydrant,parking,8
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Blocked bike lane,parking,6
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Loud talking (on the street),noise,4
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Construction at odd hours,noise,4
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Trash left by property owner,trash,3
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Driveway fully blocked,parking,3
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Recycling - paper/metal/glass/rigid plastic,trash,3
+2026-12-01,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,Abandoned car (with plates),parking,3
+2026-12-01,BX0903,Castle Hill-Unionport,Bronx,Blocked hydrant,parking,4
+2026-12-01,BX0903,Castle Hill-Unionport,Bronx,Loud music/party (next door),noise,3
+2026-12-01,BX0903,Castle Hill-Unionport,Bronx,Banging/pounding (next door),noise,3
+2026-12-01,BX0903,Castle Hill-Unionport,Bronx,Posted parking sign violation,parking,3
+2026-12-01,MN6491,Central Park,Manhattan,Street light out,streets,3
+2026-12-01,MN0401,Chelsea-Hudson Yards,Manhattan,Construction at odd hours,noise,6
+2026-12-01,MN0401,Chelsea-Hudson Yards,Manhattan,Posted parking sign violation,parking,4
+2026-12-01,MN0401,Chelsea-Hudson Yards,Manhattan,Traffic signal acting up,streets,3
+2026-12-01,MN0401,Chelsea-Hudson Yards,Manhattan,Loud talking (on the street),noise,3
+2026-12-01,BX0302,Claremont Village-Claremont (East),Bronx,Banging/pounding (next door),noise,4
+2026-12-01,BK0204,Clinton Hill,Brooklyn,Blocked sidewalk,parking,9
+2026-12-01,BK0204,Clinton Hill,Brooklyn,Construction at odd hours,noise,3
+2026-12-01,QN0701,College Point,Queens,Branch or limb has fallen down: blocking sidewalk,trees,3
+2026-12-01,QN0701,College Point,Queens,Abandoned car (with plates),parking,3
+2026-12-01,QN0701,College Point,Queens,Compost,trash,3
+2026-12-01,QN0701,College Point,Queens,Trash,trash,3
+2026-12-01,BX0401,Concourse-Concourse Village,Bronx,Banging/pounding (next door),noise,11
+2026-12-01,BX0401,Concourse-Concourse Village,Bronx,Elevator out,housing,7
+2026-12-01,BX0401,Concourse-Concourse Village,Bronx,Loud music/party (next door),noise,6
+2026-12-01,BX0401,Concourse-Concourse Village,Bronx,Posted parking sign violation,parking,3
+2026-12-01,BK1302,Coney Island-Sea Gate,Brooklyn,Banging/pounding (next door),noise,5
+2026-12-01,BK1302,Coney Island-Sea Gate,Brooklyn,Blocked hydrant,parking,4
+2026-12-01,QN0402,Corona,Queens,Commercial overnight parking,parking,37
+2026-12-01,QN0402,Corona,Queens,Driveway fully blocked,parking,11
+2026-12-01,QN0402,Corona,Queens,Posted parking sign violation,parking,7
+2026-12-01,QN0402,Corona,Queens,Blocked sidewalk,parking,6
+2026-12-01,BX0303,Crotona Park East,Bronx,Traffic signal completely out,streets,4
+2026-12-01,BX0303,Crotona Park East,Bronx,Abandoned car (with plates),parking,3
+2026-12-01,BX0303,Crotona Park East,Bronx,Banging/pounding (next door),noise,3
+2026-12-01,BK0802,Crown Heights (North),Brooklyn,Blocked hydrant,parking,6
+2026-12-01,BK0802,Crown Heights (North),Brooklyn,Loud talking (on the street),noise,4
+2026-12-01,BK0802,Crown Heights (North),Brooklyn,Loud music/party (next door),noise,3
+2026-12-01,BK0901,Crown Heights (South),Brooklyn,Loud music/party (at a business),noise,17
+2026-12-01,BK0901,Crown Heights (South),Brooklyn,Loud music/party (next door),noise,15
+2026-12-01,BK0901,Crown Heights (South),Brooklyn,Loud music/party (on the street),noise,5
+2026-12-01,BK0901,Crown Heights (South),Brooklyn,Abandoned car (with plates),parking,4
+2026-12-01,BK0901,Crown Heights (South),Brooklyn,Blocked hydrant,parking,3
+2026-12-01,BK0901,Crown Heights (South),Brooklyn,Loud talking (next door),noise,3
+2026-12-01,BK0501,Cypress Hills,Brooklyn,Posted parking sign violation,parking,7
+2026-12-01,BK0501,Cypress Hills,Brooklyn,Blocked hydrant,parking,7
+2026-12-01,BK0501,Cypress Hills,Brooklyn,Driveway fully blocked,parking,6
+2026-12-01,BK0501,Cypress Hills,Brooklyn,Compost,trash,5
+2026-12-01,BK0501,Cypress Hills,Brooklyn,Abandoned car (with plates),parking,4
+2026-12-01,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Posted parking sign violation,parking,22
+2026-12-01,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Blocked bike lane,parking,11
+2026-12-01,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Blocked sidewalk,parking,9
+2026-12-01,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Blocked hydrant,parking,8
+2026-12-01,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Banging/pounding (next door),noise,7
+2026-12-01,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Construction at odd hours,noise,3
+2026-12-01,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,Loud music/party (next door),noise,3
+2026-12-01,BK1002,Dyker Heights,Brooklyn,Blocked hydrant,parking,4
+2026-12-01,BK1002,Dyker Heights,Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK1002,Dyker Heights,Brooklyn,Recycling - paper/metal/glass/rigid plastic,trash,3
+2026-12-01,QN0302,East Elmhurst,Queens,Driveway fully blocked,parking,4
+2026-12-01,QN0302,East Elmhurst,Queens,Parking permit improper use: blocking driveway,parking,3
+2026-12-01,QN0302,East Elmhurst,Queens,Posted parking sign violation,parking,3
+2026-12-01,BK1701,East Flatbush-Erasmus,Brooklyn,Posted parking sign violation,parking,6
+2026-12-01,BK1701,East Flatbush-Erasmus,Brooklyn,Banging/pounding (next door),noise,5
+2026-12-01,BK1701,East Flatbush-Erasmus,Brooklyn,Double parked blocking traffic,parking,3
+2026-12-01,BK1702,East Flatbush-Farragut,Brooklyn,Banging/pounding (next door),noise,7
+2026-12-01,BK1702,East Flatbush-Farragut,Brooklyn,Street light out,streets,4
+2026-12-01,BK1702,East Flatbush-Farragut,Brooklyn,Driveway fully blocked,parking,3
+2026-12-01,BK1704,East Flatbush-Remsen Village,Brooklyn,Loud music/party (next door),noise,5
+2026-12-01,BK1704,East Flatbush-Remsen Village,Brooklyn,Blocked hydrant,parking,3
+2026-12-01,BK1703,East Flatbush-Rugby,Brooklyn,Driveway fully blocked,parking,5
+2026-12-01,BK1703,East Flatbush-Rugby,Brooklyn,Posted parking sign violation,parking,3
+2026-12-01,QN0705,East Flushing,Queens,Posted parking sign violation,parking,5
+2026-12-01,QN0705,East Flushing,Queens,Blocked hydrant,parking,3
+2026-12-01,MN1102,East Harlem (North),Manhattan,Loud music/party (on the street),noise,5
+2026-12-01,MN1102,East Harlem (North),Manhattan,Posted parking sign violation,parking,5
+2026-12-01,MN1102,East Harlem (North),Manhattan,Construction at odd hours,noise,5
+2026-12-01,MN1102,East Harlem (North),Manhattan,Driveway fully blocked,parking,3
+2026-12-01,MN1102,East Harlem (North),Manhattan,Loud talking (on the street),noise,3
+2026-12-01,MN1102,East Harlem (North),Manhattan,Loud music/party (next door),noise,3
+2026-12-01,MN1101,East Harlem (South),Manhattan,Banging/pounding (next door),noise,8
+2026-12-01,MN1101,East Harlem (South),Manhattan,Graffiti,trash,8
+2026-12-01,MN1101,East Harlem (South),Manhattan,Loud talking (on the street),noise,4
+2026-12-01,MN1101,East Harlem (South),Manhattan,Littering,trash,4
+2026-12-01,MN1101,East Harlem (South),Manhattan,Blocked bike lane,parking,4
+2026-12-01,MN1101,East Harlem (South),Manhattan,Loud music/party (on the street),noise,3
+2026-12-01,MN1101,East Harlem (South),Manhattan,Blocked sidewalk,parking,3
+2026-12-01,MN1101,East Harlem (South),Manhattan,Loud music/party (next door),noise,3
+2026-12-01,MN0604,East Midtown-Turtle Bay,Manhattan,Construction at odd hours,noise,6
+2026-12-01,MN0604,East Midtown-Turtle Bay,Manhattan,Blocked bike lane,parking,3
+2026-12-01,BK0502,East New York (North),Brooklyn,Blocked hydrant,parking,5
+2026-12-01,BK0502,East New York (North),Brooklyn,Posted parking sign violation,parking,4
+2026-12-01,BK0502,East New York (North),Brooklyn,Blocked sidewalk,parking,3
+2026-12-01,BK0502,East New York (North),Brooklyn,Poster or sign: utility pole,trash,3
+2026-12-01,BK0505,East New York-City Line,Brooklyn,Pothole,streets,6
+2026-12-01,BK0505,East New York-City Line,Brooklyn,Driveway partly blocked,parking,5
+2026-12-01,BK0505,East New York-City Line,Brooklyn,Driveway fully blocked,parking,5
+2026-12-01,BK0505,East New York-City Line,Brooklyn,Blocked hydrant,parking,3
+2026-12-01,BK0503,East New York-New Lots,Brooklyn,Banging/pounding (next door),noise,7
+2026-12-01,BK0503,East New York-New Lots,Brooklyn,Posted parking sign violation,parking,5
+2026-12-01,BK0503,East New York-New Lots,Brooklyn,Loud music/party (next door),noise,3
+2026-12-01,MN0303,East Village,Manhattan,Posted parking sign violation,parking,7
+2026-12-01,MN0303,East Village,Manhattan,Loud music/party (at a business),noise,3
+2026-12-01,MN0303,East Village,Manhattan,Lead test kit request,housing,3
+2026-12-01,MN0303,East Village,Manhattan,Banging/pounding (next door),noise,3
+2026-12-01,MN0303,East Village,Manhattan,Engine idling,noise,3
+2026-12-01,MN0303,East Village,Manhattan,Loud music/party (on the street),noise,3
+2026-12-01,MN0303,East Village,Manhattan,Blocked sidewalk,parking,3
+2026-12-01,BK0104,East Williamsburg,Brooklyn,Driveway fully blocked,parking,6
+2026-12-01,BK0104,East Williamsburg,Brooklyn,Posted parking sign violation,parking,5
+2026-12-01,BK0104,East Williamsburg,Brooklyn,Banging/pounding (next door),noise,3
+2026-12-01,BK0104,East Williamsburg,Brooklyn,Rat sighting,critters,3
+2026-12-01,BK0104,East Williamsburg,Brooklyn,Lead test kit request,housing,3
+2026-12-01,BX1202,Eastchester-Edenwald-Baychester,Bronx,Banging/pounding (next door),noise,3
+2026-12-01,QN0401,Elmhurst,Queens,Driveway fully blocked,parking,8
+2026-12-01,QN0401,Elmhurst,Queens,Posted parking sign violation,parking,4
+2026-12-01,QN0401,Elmhurst,Queens,Banging/pounding (next door),noise,4
+2026-12-01,QN0401,Elmhurst,Queens,Driveway partly blocked,parking,4
+2026-12-01,QN0401,Elmhurst,Queens,Blocked hydrant,parking,3
+2026-12-01,QN1401,Far Rockaway-Bayswater,Queens,Loud music/party (next door),noise,6
+2026-12-01,QN1401,Far Rockaway-Bayswater,Queens,Driveway fully blocked,parking,4
+2026-12-01,QN1401,Far Rockaway-Bayswater,Queens,Construction at odd hours,noise,3
+2026-12-01,QN1401,Far Rockaway-Bayswater,Queens,Banging/pounding (next door),noise,3
+2026-12-01,MN0101,Financial District-Battery Park City,Manhattan,Posted parking sign violation,parking,9
+2026-12-01,MN0101,Financial District-Battery Park City,Manhattan,Blocked bike lane,parking,4
+2026-12-01,BK1401,Flatbush,Brooklyn,Banging/pounding (next door),noise,20
+2026-12-01,BK1401,Flatbush,Brooklyn,Blocked hydrant,parking,5
+2026-12-01,BK1401,Flatbush,Brooklyn,Loud music/party (next door),noise,4
+2026-12-01,BK1401,Flatbush,Brooklyn,Posted parking sign violation,parking,3
+2026-12-01,BK1401,Flatbush,Brooklyn,Driveway fully blocked,parking,3
+2026-12-01,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,Blocked sidewalk,parking,16
+2026-12-01,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,Parking permit improper use: parked on sidewalk,parking,4
+2026-12-01,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,Blocked hydrant,parking,3
+2026-12-01,BK1801,Flatlands,Brooklyn,Derelict car,parking,6
+2026-12-01,BK1801,Flatlands,Brooklyn,Driveway partly blocked,parking,4
+2026-12-01,BK1801,Flatlands,Brooklyn,Trash,trash,4
+2026-12-01,BK1801,Flatlands,Brooklyn,Posted parking sign violation,parking,4
+2026-12-01,BK1801,Flatlands,Brooklyn,Loud music/party (at a business),noise,3
+2026-12-01,BK1801,Flatlands,Brooklyn,Abandoned car (with plates),parking,3
+2026-12-01,BK1801,Flatlands,Brooklyn,Dumped stuff to haul away,trash,3
+2026-12-01,BK1801,Flatlands,Brooklyn,Street light out,streets,3
+2026-12-01,QN0707,Flushing-Willets Point,Queens,Elevator out,housing,4
+2026-12-01,QN0707,Flushing-Willets Point,Queens,Driveway fully blocked,parking,4
+2026-12-01,BX0503,Fordham Heights,Bronx,Loud music/party (next door),noise,11
+2026-12-01,BX0503,Fordham Heights,Bronx,Banging/pounding (next door),noise,5
+2026-12-01,BX0503,Fordham Heights,Bronx,Rat sighting,critters,3
+2026-12-01,BX0503,Fordham Heights,Bronx,Loud music/party (on the street),noise,3
+2026-12-01,QN0602,Forest Hills,Queens,Driveway fully blocked,parking,7
+2026-12-01,QN0602,Forest Hills,Queens,Posted parking sign violation,parking,3
+2026-12-01,QN0602,Forest Hills,Queens,Blocked hydrant,parking,3
+2026-12-01,QN0602,Forest Hills,Queens,Banging/pounding (next door),noise,3
+2026-12-01,QN0602,Forest Hills,Queens,Blocked crosswalk,parking,3
+2026-12-01,BK0203,Fort Greene,Brooklyn,Blocked hydrant,parking,8
+2026-12-01,BK0203,Fort Greene,Brooklyn,Posted parking sign violation,parking,7
+2026-12-01,QN0503,Glendale,Queens,Posted parking sign violation,parking,6
+2026-12-01,QN0503,Glendale,Queens,Blocked hydrant,parking,6
+2026-12-01,QN0503,Glendale,Queens,Abandoned car (with plates),parking,6
+2026-12-01,MN0602,Gramercy,Manhattan,Construction at odd hours,noise,5
+2026-12-01,SI0201,Grasmere-Arrochar-South Beach-Dongan Hills,Staten Island,Loud music/party (next door),noise,3
+2026-12-01,BK1501,Gravesend (East)-Homecrest,Brooklyn,Driveway fully blocked,parking,7
+2026-12-01,BK1501,Gravesend (East)-Homecrest,Brooklyn,Blocked hydrant,parking,6
+2026-12-01,BK1501,Gravesend (East)-Homecrest,Brooklyn,Blocked sidewalk,parking,5
+2026-12-01,BK1501,Gravesend (East)-Homecrest,Brooklyn,Posted parking sign violation,parking,4
+2026-12-01,BK1501,Gravesend (East)-Homecrest,Brooklyn,Banging/pounding (next door),noise,3
+2026-12-01,BK1501,Gravesend (East)-Homecrest,Brooklyn,Double parked blocking traffic,parking,3
+2026-12-01,BK1301,Gravesend (South),Brooklyn,Driveway fully blocked,parking,7
+2026-12-01,BK1301,Gravesend (South),Brooklyn,Blocked sidewalk,parking,6
+2026-12-01,BK1301,Gravesend (South),Brooklyn,Posted parking sign violation,parking,3
+2026-12-01,BK1301,Gravesend (South),Brooklyn,Banging/pounding (next door),noise,3
+2026-12-01,BK1103,Gravesend (West),Brooklyn,Blocked hydrant,parking,11
+2026-12-01,BK1103,Gravesend (West),Brooklyn,Posted parking sign violation,parking,7
+2026-12-01,BK1103,Gravesend (West),Brooklyn,Driveway fully blocked,parking,5
+2026-12-01,BK1103,Gravesend (West),Brooklyn,Driveway partly blocked,parking,5
+2026-12-01,BK1103,Gravesend (West),Brooklyn,Commercial overnight parking,parking,3
+2026-12-01,BK1103,Gravesend (West),Brooklyn,Abandoned car (with plates),parking,3
+2026-12-01,BK1103,Gravesend (West),Brooklyn,Blocked sidewalk,parking,3
+2026-12-01,SI0302,Great Kills-Eltingville,Staten Island,Dirty tap water,water,33
+2026-12-01,SI0302,Great Kills-Eltingville,Staten Island,Trash,trash,5
+2026-12-01,SI0302,Great Kills-Eltingville,Staten Island,Street light out,streets,4
+2026-12-01,SI0302,Great Kills-Eltingville,Staten Island,Abandoned car (with plates),parking,4
+2026-12-01,SI0302,Great Kills-Eltingville,Staten Island,Posted parking sign violation,parking,4
+2026-12-01,BK0101,Greenpoint,Brooklyn,Blocked sidewalk,parking,49
+2026-12-01,BK0101,Greenpoint,Brooklyn,Posted parking sign violation,parking,7
+2026-12-01,BK0101,Greenpoint,Brooklyn,Driveway fully blocked,parking,5
+2026-12-01,BK0101,Greenpoint,Brooklyn,Dog off leash,critters,4
+2026-12-01,BK0101,Greenpoint,Brooklyn,Construction at odd hours,noise,3
+2026-12-01,BK0101,Greenpoint,Brooklyn,Construction equipment,noise,3
+2026-12-01,BK0101,Greenpoint,Brooklyn,Parking permit improper use: parked on sidewalk,parking,3
+2026-12-01,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Loud talking (on the street),noise,4
+2026-12-01,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Loud music/party (on the street),noise,4
+2026-12-01,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Loud music/party (next door),noise,3
+2026-12-01,MN0903,Hamilton Heights-Sugar Hill,Manhattan,Posted parking sign violation,parking,3
+2026-12-01,MN1002,Harlem (North),Manhattan,Banging/pounding (next door),noise,11
+2026-12-01,MN1002,Harlem (North),Manhattan,Loud talking (next door),noise,6
+2026-12-01,MN1002,Harlem (North),Manhattan,Loud music/party (next door),noise,3
+2026-12-01,MN1001,Harlem (South),Manhattan,Barking dog,noise,5
+2026-12-01,MN1001,Harlem (South),Manhattan,Loud music/party (at a business),noise,4
+2026-12-01,MN1001,Harlem (South),Manhattan,Elevator out,housing,3
+2026-12-01,MN1001,Harlem (South),Manhattan,Blocked hydrant,parking,3
+2026-12-01,MN1001,Harlem (South),Manhattan,Blocked sidewalk,parking,3
+2026-12-01,MN0402,Hell's Kitchen,Manhattan,Construction at odd hours,noise,9
+2026-12-01,MN0402,Hell's Kitchen,Manhattan,Banging/pounding (next door),noise,5
+2026-12-01,MN0402,Hell's Kitchen,Manhattan,Posted parking sign violation,parking,3
+2026-12-01,BX0402,Highbridge,Bronx,Elevator out,housing,4
+2026-12-01,BX0402,Highbridge,Bronx,Loud music/party (on the street),noise,3
+2026-12-01,BX0402,Highbridge,Bronx,Banging/pounding (next door),noise,3
+2026-12-01,QN1206,Hollis,Queens,Abandoned car (with plates),parking,4
+2026-12-01,QN1003,Howard Beach-Lindenwood,Queens,Posted parking sign violation,parking,4
+2026-12-01,MN1203,Inwood,Manhattan,Loud music/party (next door),noise,3
+2026-12-01,QN0301,Jackson Heights,Queens,Blocked hydrant,parking,4
+2026-12-01,QN0301,Jackson Heights,Queens,Posted parking sign violation,parking,4
+2026-12-01,QN0301,Jackson Heights,Queens,Car/truck horn,noise,4
+2026-12-01,QN0301,Jackson Heights,Queens,Banging/pounding (next door),noise,3
+2026-12-01,QN0301,Jackson Heights,Queens,Entire tree has fallen down: blocking sidewalk,trees,3
+2026-12-01,QN1201,Jamaica,Queens,Driveway fully blocked,parking,4
+2026-12-01,QN1201,Jamaica,Queens,Elevator out,housing,4
+2026-12-01,QN1201,Jamaica,Queens,Abandoned car (with plates),parking,4
+2026-12-01,QN1201,Jamaica,Queens,Banging/pounding (next door),noise,4
+2026-12-01,QN1201,Jamaica,Queens,Trash,trash,3
+2026-12-01,QN1201,Jamaica,Queens,Posted parking sign violation,parking,3
+2026-12-01,QN1201,Jamaica,Queens,Driveway partly blocked,parking,3
+2026-12-01,QN0804,Jamaica Estates-Holliswood,Queens,Pothole,streets,8
+2026-12-01,BK1203,Kensington,Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK1203,Kensington,Brooklyn,Loud music/party (next door),noise,4
+2026-12-01,BK1203,Kensington,Brooklyn,Blocked sidewalk,parking,3
+2026-12-01,BK1203,Kensington,Brooklyn,Commercial overnight parking,parking,3
+2026-12-01,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Posted parking sign violation,parking,10
+2026-12-01,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Street light out,streets,10
+2026-12-01,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Blocked hydrant,parking,7
+2026-12-01,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Banging/pounding (next door),noise,4
+2026-12-01,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Littering,trash,3
+2026-12-01,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,Loud talking (next door),noise,3
+2026-12-01,BX0802,Kingsbridge-Marble Hill,Bronx,Banging/pounding (next door),noise,4
+2026-12-01,BX0802,Kingsbridge-Marble Hill,Bronx,Blocked hydrant,parking,4
+2026-12-01,BX0802,Kingsbridge-Marble Hill,Bronx,Water supply: no water,housing,3
+2026-12-01,BX0802,Kingsbridge-Marble Hill,Bronx,Posted parking sign violation,parking,3
+2026-12-01,QN0201,Long Island City-Hunters Point,Queens,Blocked sidewalk,parking,30
+2026-12-01,QN0201,Long Island City-Hunters Point,Queens,Posted parking sign violation,parking,10
+2026-12-01,QN0201,Long Island City-Hunters Point,Queens,Blocked crosswalk,parking,6
+2026-12-01,QN0201,Long Island City-Hunters Point,Queens,Abandoned car (with plates),parking,5
+2026-12-01,QN0201,Long Island City-Hunters Point,Queens,Blocked hydrant,parking,4
+2026-12-01,BX0202,Longwood,Bronx,Littering,trash,3
+2026-12-01,MN0302,Lower East Side,Manhattan,Truck route violation,streets,80
+2026-12-01,MN0302,Lower East Side,Manhattan,Graffiti,trash,11
+2026-12-01,MN0302,Lower East Side,Manhattan,Posted parking sign violation,parking,4
+2026-12-01,MN0302,Lower East Side,Manhattan,Street light out,streets,4
+2026-12-01,BK1502,Madison,Brooklyn,Abandoned car (with plates),parking,3
+2026-12-01,BK1204,Mapleton-Midwood (West),Brooklyn,Posted parking sign violation,parking,5
+2026-12-01,BK1204,Mapleton-Midwood (West),Brooklyn,Driveway fully blocked,parking,5
+2026-12-01,BK1204,Mapleton-Midwood (West),Brooklyn,Blocked hydrant,parking,5
+2026-12-01,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,Trash,trash,6
+2026-12-01,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,Posted parking sign violation,parking,5
+2026-12-01,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,Blocked hydrant,parking,4
+2026-12-01,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,Abandoned car (with plates),parking,4
+2026-12-01,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,Double parked blocking traffic,parking,3
+2026-12-01,SI0107,Mariner's Harbor-Arlington-Graniteville,Staten Island,Trash,trash,3
+2026-12-01,QN0501,Maspeth,Queens,Posted parking sign violation,parking,6
+2026-12-01,QN0501,Maspeth,Queens,Blocked hydrant,parking,5
+2026-12-01,QN0501,Maspeth,Queens,Abandoned car (with plates),parking,5
+2026-12-01,QN0501,Maspeth,Queens,Driveway fully blocked,parking,5
+2026-12-01,QN0501,Maspeth,Queens,Blocked crosswalk,parking,4
+2026-12-01,BX0102,Melrose,Bronx,Banging/pounding (next door),noise,8
+2026-12-01,MN0502,Midtown-Times Square,Manhattan,Engine idling,noise,5
+2026-12-01,MN0502,Midtown-Times Square,Manhattan,Posted parking sign violation,parking,5
+2026-12-01,MN0502,Midtown-Times Square,Manhattan,Loud music/party (on the street),noise,4
+2026-12-01,BK1403,Midwood,Brooklyn,Blocked hydrant,parking,7
+2026-12-01,BX1102,Morris Park,Bronx,Blocked crosswalk,parking,4
+2026-12-01,BX1102,Morris Park,Bronx,Commercial overnight parking,parking,4
+2026-12-01,BX1102,Morris Park,Bronx,Blocked hydrant,parking,4
+2026-12-01,BX1102,Morris Park,Bronx,Double parked blocking traffic,parking,3
+2026-12-01,BX0301,Morrisania,Bronx,Cat: street or sidewalk,critters,3
+2026-12-01,BX0101,Mott Haven-Port Morris,Bronx,Banging/pounding (next door),noise,8
+2026-12-01,BX0101,Mott Haven-Port Morris,Bronx,Driveway fully blocked,parking,8
+2026-12-01,BX0101,Mott Haven-Port Morris,Bronx,Posted parking sign violation,parking,6
+2026-12-01,BX0101,Mott Haven-Port Morris,Bronx,Graffiti,trash,4
+2026-12-01,BX0101,Mott Haven-Port Morris,Bronx,Loud talking (next door),noise,4
+2026-12-01,BX0101,Mott Haven-Port Morris,Bronx,Littering,trash,4
+2026-12-01,BX0101,Mott Haven-Port Morris,Bronx,Elevator out,housing,4
+2026-12-01,BX0403,Mount Eden-Claremont (West),Bronx,Double parked blocking traffic,parking,6
+2026-12-01,BX0403,Mount Eden-Claremont (West),Bronx,Blocked hydrant,parking,3
+2026-12-01,BX0502,Mount Hope,Bronx,Banging/pounding (next door),noise,9
+2026-12-01,BX0502,Mount Hope,Bronx,Double parked blocking traffic,parking,4
+2026-12-01,BX0502,Mount Hope,Bronx,Loud music/party (next door),noise,4
+2026-12-01,BX0502,Mount Hope,Bronx,Blocked crosswalk,parking,3
+2026-12-01,QN0704,Murray Hill-Broadway Flushing,Queens,Blocked hydrant,parking,7
+2026-12-01,QN0704,Murray Hill-Broadway Flushing,Queens,Driveway fully blocked,parking,4
+2026-12-01,QN0704,Murray Hill-Broadway Flushing,Queens,Driveway partly blocked,parking,3
+2026-12-01,QN0704,Murray Hill-Broadway Flushing,Queens,Illegal conversion of residential building/space,housing,3
+2026-12-01,MN0603,Murray Hill-Kips Bay,Manhattan,Hovering,noise,16
+2026-12-01,MN0603,Murray Hill-Kips Bay,Manhattan,Flying too low,noise,12
+2026-12-01,MN0603,Murray Hill-Kips Bay,Manhattan,Banging/pounding (next door),noise,7
+2026-12-01,MN0603,Murray Hill-Kips Bay,Manhattan,Lead test kit request,housing,3
+2026-12-01,MN0603,Murray Hill-Kips Bay,Manhattan,Jackhammer,noise,3
+2026-12-01,MN0603,Murray Hill-Kips Bay,Manhattan,Posted parking sign violation,parking,3
+2026-12-01,SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,Driveway partly blocked,parking,6
+2026-12-01,QN0303,North Corona,Queens,Driveway partly blocked,parking,5
+2026-12-01,QN0303,North Corona,Queens,Driveway fully blocked,parking,5
+2026-12-01,BX0703,Norwood,Bronx,Blocked hydrant,parking,4
+2026-12-01,BX0703,Norwood,Bronx,Banging/pounding (next door),noise,3
+2026-12-01,BX0703,Norwood,Bronx,Basin/sink: faucet broken/missing/leaking,housing,3
+2026-12-01,BX0703,Norwood,Bronx,Blocked crosswalk,parking,3
+2026-12-01,QN1104,Oakland Gardens-Hollis Hills,Queens,Blocked hydrant,parking,9
+2026-12-01,QN1104,Oakland Gardens-Hollis Hills,Queens,Abandoned car (with plates),parking,3
+2026-12-01,SI0301,Oakwood-Richmondtown,Staten Island,Illegal conversion of residential building/space,housing,3
+2026-12-01,SI0301,Oakwood-Richmondtown,Staten Island,No certificate of occupancy/illegal/contrary to co,housing,3
+2026-12-01,BK1601,Ocean Hill,Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK1601,Ocean Hill,Brooklyn,Posted parking sign violation,parking,4
+2026-12-01,BK1601,Ocean Hill,Brooklyn,Blocked hydrant,parking,3
+2026-12-01,QN0102,Old Astoria-Hallets Point,Queens,Banging/pounding (next door),noise,3
+2026-12-01,QN1002,Ozone Park,Queens,Compost,trash,5
+2026-12-01,QN1002,Ozone Park,Queens,Blocked hydrant,parking,4
+2026-12-01,QN1002,Ozone Park,Queens,Abandoned car (with plates),parking,3
+2026-12-01,QN0904,Ozone Park (North),Queens,Driveway fully blocked,parking,6
+2026-12-01,QN0904,Ozone Park (North),Queens,Blocked hydrant,parking,5
+2026-12-01,BK0602,Park Slope,Brooklyn,Posted parking sign violation,parking,124
+2026-12-01,BK0602,Park Slope,Brooklyn,Blocked hydrant,parking,7
+2026-12-01,BK0602,Park Slope,Brooklyn,Alarm that won't stop,noise,5
+2026-12-01,BK0602,Park Slope,Brooklyn,Loud music/party (on the street),noise,3
+2026-12-01,BK0602,Park Slope,Brooklyn,Fire hydrant leaking,water,3
+2026-12-01,BX0904,Parkchester,Bronx,Banging/pounding (next door),noise,4
+2026-12-01,BX0904,Parkchester,Bronx,Elevator out,housing,4
+2026-12-01,BX1003,Pelham Bay-Country Club-City Island,Bronx,Blocked hydrant,parking,14
+2026-12-01,BX1003,Pelham Bay-Country Club-City Island,Bronx,Trash,trash,3
+2026-12-01,BX1003,Pelham Bay-Country Club-City Island,Bronx,Recycling - paper/metal/glass/rigid plastic,trash,3
+2026-12-01,BX1103,Pelham Gardens,Bronx,Commercial overnight parking,parking,3
+2026-12-01,QN0802,Pomonok-Electchester-Hillcrest,Queens,Car/truck horn,noise,17
+2026-12-01,QN0802,Pomonok-Electchester-Hillcrest,Queens,Chronic speeding,streets,8
+2026-12-01,QN0802,Pomonok-Electchester-Hillcrest,Queens,Alarm that won't stop,noise,7
+2026-12-01,QN0802,Pomonok-Electchester-Hillcrest,Queens,Banging/pounding (next door),noise,4
+2026-12-01,QN0802,Pomonok-Electchester-Hillcrest,Queens,Driveway fully blocked,parking,4
+2026-12-01,QN0802,Pomonok-Electchester-Hillcrest,Queens,Blocked hydrant,parking,4
+2026-12-01,QN0802,Pomonok-Electchester-Hillcrest,Queens,Posted parking sign violation,parking,3
+2026-12-01,SI0106,Port Richmond,Staten Island,Compost,trash,6
+2026-12-01,SI0106,Port Richmond,Staten Island,Abandoned car (with plates),parking,3
+2026-12-01,SI0106,Port Richmond,Staten Island,Recycling - paper/metal/glass/rigid plastic,trash,3
+2026-12-01,BK0801,Prospect Heights,Brooklyn,Posted parking sign violation,parking,35
+2026-12-01,BK0801,Prospect Heights,Brooklyn,Blocked bike lane,parking,5
+2026-12-01,BK0801,Prospect Heights,Brooklyn,Pothole,streets,4
+2026-12-01,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Banging/pounding (next door),noise,6
+2026-12-01,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Posted parking sign violation,parking,6
+2026-12-01,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Loud music/party (next door),noise,3
+2026-12-01,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Blocked hydrant,parking,3
+2026-12-01,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Abandoned car (with plates),parking,3
+2026-12-01,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Double parked blocking traffic,parking,3
+2026-12-01,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,Elevator out,housing,3
+2026-12-01,BK5591,Prospect Park,Brooklyn,Dead animal,critters,6
+2026-12-01,QN1303,Queens Village,Queens,Abandoned car (with plates),parking,5
+2026-12-01,QN1303,Queens Village,Queens,Cone: street,streets,3
+2026-12-01,QN1303,Queens Village,Queens,Commercial overnight parking,parking,3
+2026-12-01,QN1303,Queens Village,Queens,Driveway fully blocked,parking,3
+2026-12-01,QN0706,Queensboro Hill,Queens,Driveway fully blocked,parking,5
+2026-12-01,QN0706,Queensboro Hill,Queens,Abandoned car (with plates),parking,4
+2026-12-01,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,Blocked sidewalk,parking,3
+2026-12-01,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,Driveway fully blocked,parking,3
+2026-12-01,QN0601,Rego Park,Queens,Posted parking sign violation,parking,7
+2026-12-01,QN0601,Rego Park,Queens,Blocked hydrant,parking,6
+2026-12-01,QN0601,Rego Park,Queens,Driveway fully blocked,parking,5
+2026-12-01,QN0902,Richmond Hill,Queens,Blocked hydrant,parking,7
+2026-12-01,QN0902,Richmond Hill,Queens,License plate obscured,parking,3
+2026-12-01,QN0902,Richmond Hill,Queens,Driveway fully blocked,parking,3
+2026-12-01,QN0502,Ridgewood,Queens,Posted parking sign violation,parking,9
+2026-12-01,QN0502,Ridgewood,Queens,Loud music/party (at a business),noise,6
+2026-12-01,QN0502,Ridgewood,Queens,Poster or sign: street light,trash,5
+2026-12-01,QN0502,Ridgewood,Queens,Driveway partly blocked,parking,4
+2026-12-01,QN0502,Ridgewood,Queens,Blocked hydrant,parking,4
+2026-12-01,QN0502,Ridgewood,Queens,Blocked crosswalk,parking,4
+2026-12-01,QN0502,Ridgewood,Queens,Driveway fully blocked,parking,3
+2026-12-01,QN0502,Ridgewood,Queens,Loud music/party (next door),noise,3
+2026-12-01,QN0502,Ridgewood,Queens,Blocked sidewalk,parking,3
+2026-12-01,QN0502,Ridgewood,Queens,Poster or sign,trash,3
+2026-12-01,QN0502,Ridgewood,Queens,Banging/pounding (next door),noise,3
+2026-12-01,BX0803,Riverdale-Spuyten Duyvil,Bronx,Posted parking sign violation,parking,7
+2026-12-01,BX0803,Riverdale-Spuyten Duyvil,Bronx,Banging/pounding (next door),noise,5
+2026-12-01,BX0803,Riverdale-Spuyten Duyvil,Bronx,Abandoned car (with plates),parking,4
+2026-12-01,BX0803,Riverdale-Spuyten Duyvil,Bronx,Blocked hydrant,parking,4
+2026-12-01,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,Banging/pounding (next door),noise,3
+2026-12-01,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,Trash,trash,3
+2026-12-01,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,Recycling - paper/metal/glass/rigid plastic,trash,3
+2026-12-01,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,Compost,trash,3
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Posted parking sign violation,parking,10
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Blocked hydrant,parking,9
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Commercial overnight parking,parking,8
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Blocked crosswalk,parking,5
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Abandoned car (with plates),parking,5
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Driveway partly blocked,parking,4
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Blocked sidewalk,parking,4
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,Banging/pounding (next door),noise,3
+2026-12-01,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,License plate obscured,parking,3
+2026-12-01,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,Posted parking sign violation,parking,5
+2026-12-01,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,Graffiti,trash,5
+2026-12-01,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,Loud music/party (next door),noise,3
+2026-12-01,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,Blocked hydrant,parking,3
+2026-12-01,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,Blocked bike lane,parking,3
+2026-12-01,BX0901,Soundview-Bruckner-Bronx River,Bronx,Blocked hydrant,parking,17
+2026-12-01,BX0901,Soundview-Bruckner-Bronx River,Bronx,Double parked blocking traffic,parking,6
+2026-12-01,BX0901,Soundview-Bruckner-Bronx River,Bronx,Loud music/party (next door),noise,5
+2026-12-01,BX0901,Soundview-Bruckner-Bronx River,Bronx,Construction at odd hours,noise,5
+2026-12-01,BX0901,Soundview-Bruckner-Bronx River,Bronx,Cave-in,streets,5
+2026-12-01,BX0901,Soundview-Bruckner-Bronx River,Bronx,Driveway fully blocked,parking,3
+2026-12-01,BX0902,Soundview-Clason Point,Bronx,Posted parking sign violation,parking,3
+2026-12-01,BX0902,Soundview-Clason Point,Bronx,Loud talking (next door),noise,3
+2026-12-01,QN1202,South Jamaica,Queens,Abandoned car (with plates),parking,4
+2026-12-01,QN1202,South Jamaica,Queens,Driveway fully blocked,parking,3
+2026-12-01,QN1202,South Jamaica,Queens,Banging/pounding (next door),noise,3
+2026-12-01,QN1001,South Ozone Park,Queens,Abandoned car (with plates),parking,13
+2026-12-01,QN1001,South Ozone Park,Queens,Driveway fully blocked,parking,8
+2026-12-01,QN1001,South Ozone Park,Queens,Pothole,streets,8
+2026-12-01,QN1001,South Ozone Park,Queens,Posted parking sign violation,parking,5
+2026-12-01,QN1001,South Ozone Park,Queens,Driveway partly blocked,parking,5
+2026-12-01,QN1001,South Ozone Park,Queens,Blocked hydrant,parking,3
+2026-12-01,QN0903,South Richmond Hill,Queens,Driveway fully blocked,parking,3
+2026-12-01,QN0903,South Richmond Hill,Queens,Posted parking sign violation,parking,3
+2026-12-01,BK0103,South Williamsburg,Brooklyn,Banging/pounding (next door),noise,3
+2026-12-01,BK0504,Spring Creek-Starrett City,Brooklyn,Loud music/party (at a business),noise,3
+2026-12-01,QN1306,Springfield Gardens (South)-Brookville,Queens,Littering,trash,3
+2026-12-01,MN0601,Stuyvesant Town-Peter Cooper Village,Manhattan,Loud talking (next door),noise,4
+2026-12-01,QN0202,Sunnyside,Queens,Posted parking sign violation,parking,6
+2026-12-01,QN0202,Sunnyside,Queens,Blocked hydrant,parking,4
+2026-12-01,QN0202,Sunnyside,Queens,Driveway fully blocked,parking,4
+2026-12-01,BK0703,Sunset Park (Central),Brooklyn,Blocked hydrant,parking,7
+2026-12-01,BK0703,Sunset Park (Central),Brooklyn,Driveway fully blocked,parking,3
+2026-12-01,BK0703,Sunset Park (Central),Brooklyn,Posted parking sign violation,parking,3
+2026-12-01,BK0703,Sunset Park (Central),Brooklyn,Loud music/party (on the street),noise,3
+2026-12-01,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,Blocked hydrant,parking,6
+2026-12-01,BK0702,Sunset Park (West),Brooklyn,Abandoned car (with plates),parking,5
+2026-12-01,BK0702,Sunset Park (West),Brooklyn,Loud talking (on the street),noise,4
+2026-12-01,BK0702,Sunset Park (West),Brooklyn,Driveway fully blocked,parking,3
+2026-12-01,BX1002,Throgs Neck-Schuylerville,Bronx,Abandoned car (with plates),parking,9
+2026-12-01,BX1002,Throgs Neck-Schuylerville,Bronx,Banging/pounding (next door),noise,7
+2026-12-01,BX1002,Throgs Neck-Schuylerville,Bronx,Blocked hydrant,parking,6
+2026-12-01,BX1002,Throgs Neck-Schuylerville,Bronx,Driveway fully blocked,parking,5
+2026-12-01,BX1002,Throgs Neck-Schuylerville,Bronx,Derelict car,parking,5
+2026-12-01,BX1002,Throgs Neck-Schuylerville,Bronx,Dumped stuff to haul away,trash,3
+2026-12-01,BX1002,Throgs Neck-Schuylerville,Bronx,Loud talking (on the street),noise,3
+2026-12-01,BX1002,Throgs Neck-Schuylerville,Bronx,Loud music/party (on the street),noise,3
+2026-12-01,SI0203,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,Staten Island,Driveway fully blocked,parking,5
+2026-12-01,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,Banging/pounding (next door),noise,3
+2026-12-01,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,Loud talking (next door),noise,3
+2026-12-01,BX0602,Tremont,Bronx,Driveway fully blocked,parking,5
+2026-12-01,BX0602,Tremont,Bronx,Loud music/party (next door),noise,3
+2026-12-01,BX0701,University Heights (North)-Fordham,Bronx,Banging/pounding (next door),noise,17
+2026-12-01,BX0701,University Heights (North)-Fordham,Bronx,Bathtub/shower: chipped or rusted,housing,3
+2026-12-01,BX0701,University Heights (North)-Fordham,Bronx,Posted parking sign violation,parking,3
+2026-12-01,BX0501,University Heights (South)-Morris Heights,Bronx,Banging/pounding (next door),noise,8
+2026-12-01,BX0501,University Heights (South)-Morris Heights,Bronx,Loud music/party (next door),noise,4
+2026-12-01,BX0501,University Heights (South)-Morris Heights,Bronx,Loud music/party (on the street),noise,4
+2026-12-01,BX0501,University Heights (South)-Morris Heights,Bronx,Street light out,streets,3
+2026-12-01,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,Posted parking sign violation,parking,3
+2026-12-01,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,Banging/pounding (next door),noise,3
+2026-12-01,MN0803,Upper East Side-Yorkville,Manhattan,Loud music/party (next door),noise,8
+2026-12-01,MN0803,Upper East Side-Yorkville,Manhattan,Blocked hydrant,parking,3
+2026-12-01,MN0702,Upper West Side (Central),Manhattan,Blocked hydrant,parking,5
+2026-12-01,MN0702,Upper West Side (Central),Manhattan,Loud talking (on the street),noise,5
+2026-12-01,MN0702,Upper West Side (Central),Manhattan,Street light out,streets,3
+2026-12-01,MN0702,Upper West Side (Central),Manhattan,Loud talking (next door),noise,3
+2026-12-01,MN0701,Upper West Side-Lincoln Square,Manhattan,Posted parking sign violation,parking,4
+2026-12-01,MN0701,Upper West Side-Lincoln Square,Manhattan,Pothole,streets,3
+2026-12-01,MN0703,Upper West Side-Manhattan Valley,Manhattan,Passing by,noise,6
+2026-12-01,BX1203,Wakefield-Woodlawn,Bronx,Blocked - construction,streets,7
+2026-12-01,BX1203,Wakefield-Woodlawn,Bronx,Banging/pounding (next door),noise,6
+2026-12-01,BX1203,Wakefield-Woodlawn,Bronx,Blocked hydrant,parking,5
+2026-12-01,BX1203,Wakefield-Woodlawn,Bronx,Driveway fully blocked,parking,4
+2026-12-01,BX1203,Wakefield-Woodlawn,Bronx,Posted parking sign violation,parking,4
+2026-12-01,BX1203,Wakefield-Woodlawn,Bronx,Driveway partly blocked,parking,3
+2026-12-01,MN1202,Washington Heights (North),Manhattan,Banging/pounding (next door),noise,11
+2026-12-01,MN1202,Washington Heights (North),Manhattan,Loud music/party (next door),noise,3
+2026-12-01,MN1201,Washington Heights (South),Manhattan,Loud music/party (at a business),noise,12
+2026-12-01,MN1201,Washington Heights (South),Manhattan,Loud talking (on the street),noise,6
+2026-12-01,MN1201,Washington Heights (South),Manhattan,Banging/pounding (next door),noise,5
+2026-12-01,MN1201,Washington Heights (South),Manhattan,Car/truck music,noise,4
+2026-12-01,MN1201,Washington Heights (South),Manhattan,Posted parking sign violation,parking,4
+2026-12-01,MN1201,Washington Heights (South),Manhattan,Loud music/party (on the street),noise,3
+2026-12-01,MN1201,Washington Heights (South),Manhattan,Trash and bulky trash,trash,3
+2026-12-01,MN1201,Washington Heights (South),Manhattan,Bathtub/shower: chipped or rusted,housing,3
+2026-12-01,BX0601,West Farms,Bronx,Blocked hydrant,parking,3
+2026-12-01,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,Abandoned car (with plates),parking,4
+2026-12-01,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,Loud music/party (next door),noise,3
+2026-12-01,MN0203,West Village,Manhattan,Trash left by property owner,trash,3
+2026-12-01,MN0203,West Village,Manhattan,Graffiti,trash,3
+2026-12-01,BX1001,Westchester Square,Bronx,Driveway fully blocked,parking,5
+2026-12-01,SI0105,Westerleigh-Castleton Corners,Staten Island,Dirty tap water,water,18
+2026-12-01,QN0702,Whitestone-Beechhurst,Queens,Commercial overnight parking,parking,4
+2026-12-01,BX1201,Williamsbridge-Olinville,Bronx,Banging/pounding (next door),noise,8
+2026-12-01,BX1201,Williamsbridge-Olinville,Bronx,Street or sidewalk,critters,3
+2026-12-01,BX1201,Williamsbridge-Olinville,Bronx,Posted parking sign violation,parking,3
+2026-12-01,BX1201,Williamsbridge-Olinville,Bronx,Blocked hydrant,parking,3
+2026-12-01,BK0102,Williamsburg,Brooklyn,Elevator out,housing,6
+2026-12-01,BK0102,Williamsburg,Brooklyn,Posted parking sign violation,parking,5
+2026-12-01,BK0102,Williamsburg,Brooklyn,Driveway fully blocked,parking,4
+2026-12-01,BK0102,Williamsburg,Brooklyn,Loud music/party (next door),noise,3
+2026-12-01,BK0102,Williamsburg,Brooklyn,Loud talking (next door),noise,3
+2026-12-01,BK0102,Williamsburg,Brooklyn,Littering,trash,3
+2026-12-01,BK0701,Windsor Terrace-South Slope,Brooklyn,Blocked hydrant,parking,4
+2026-12-01,BK0701,Windsor Terrace-South Slope,Brooklyn,Blocked bike lane,parking,3
+2026-12-01,QN0905,Woodhaven,Queens,Blocked hydrant,parking,16
+2026-12-01,QN0905,Woodhaven,Queens,Driveway fully blocked,parking,8
+2026-12-01,QN0905,Woodhaven,Queens,Blocked sidewalk,parking,8
+2026-12-01,QN0905,Woodhaven,Queens,Posted parking sign violation,parking,6
+2026-12-01,QN0905,Woodhaven,Queens,Double parked blocking traffic,parking,3
+2026-12-01,QN0905,Woodhaven,Queens,License plate obscured,parking,3
+2026-12-01,QN0905,Woodhaven,Queens,Pothole,streets,3
+2026-12-01,QN0203,Woodside,Queens,Driveway fully blocked,parking,5
+2026-12-01,QN0203,Woodside,Queens,Blocked sidewalk,parking,4
+2026-12-01,QN0203,Woodside,Queens,Blocked hydrant,parking,4
+2026-12-01,QN0203,Woodside,Queens,Posted parking sign violation,parking,3

@@ -340,3 +340,19 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-01,Tuesday,Property violation,housing,31,20,1.51,top
 2026-12-01,Tuesday,Street tree inspection,trees,26,28,0.91,top
 2026-12-01,Tuesday,Obstructions,streets,25,57,0.44,top
+2026-12-02,Wednesday,Tree emergency,trees,170,29,5.91,spike
+2026-12-02,Wednesday,Property violation,housing,193,42,4.65,spike
+2026-12-02,Wednesday,Flooding,water,57,18,3.17,spike
+2026-12-02,Wednesday,Traffic signal,streets,26,8,3.06,spike
+2026-12-02,Wednesday,Sidewalk problem,streets,72,28,2.62,spike
+2026-12-02,Wednesday,Potholes and pavement,streets,261,126,2.07,spike
+2026-12-02,Wednesday,Illegal dumping,trash,1697,1424,1.19,top
+2026-12-02,Wednesday,Graffiti,trash,584,1479,0.39,top
+2026-12-02,Wednesday,Service not completed (follow-up),trash,562,332,1.69,top
+2026-12-02,Wednesday,Streetlight repair,streets,139,127,1.09,top
+2026-12-02,Wednesday,Landscape maintenance,trees,90,62,1.44,top
+2026-12-02,Wednesday,Dead animal,critters,67,91,0.74,top
+2026-12-02,Wednesday,Badly parked scooter or bike,parking,66,78,0.84,top
+2026-12-02,Wednesday,Obstructions,streets,48,48,0.99,top
+2026-12-02,Wednesday,Street tree inspection,trees,47,25,1.9,top
+2026-12-02,Wednesday,Program research,other,46,33,1.4,top

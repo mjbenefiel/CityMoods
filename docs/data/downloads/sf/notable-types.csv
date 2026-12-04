@@ -622,3 +622,29 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-01,Tuesday,Rec & Park (general),other,40,34,1.16,top
 2026-12-01,Tuesday,Street defect,streets,36,36,1.01,top
 2026-12-01,Tuesday,Streetlights,streets,34,26,1.31,top
+2026-12-02,Wednesday,Graffiti (public),trash,31,10,2.95,spike
+2026-12-02,Wednesday,Loose garbage,trash,308,293,1.05,top
+2026-12-02,Wednesday,Illegal parking,parking,196,174,1.13,top
+2026-12-02,Wednesday,Bagged or boxed garbage,trash,151,138,1.1,top
+2026-12-02,Wednesday,Furniture,trash,142,100,1.42,top
+2026-12-02,Wednesday,Blocked driveway,parking,104,94,1.11,top
+2026-12-02,Wednesday,Parking on the sidewalk,parking,97,90,1.08,top
+2026-12-02,Wednesday,Abandoned car,parking,87,62,1.39,top
+2026-12-02,Wednesday,Overflowing city trash can,trash,60,50,1.19,top
+2026-12-02,Wednesday,Blocked driveway (tow requested),parking,57,47,1.21,top
+2026-12-02,Wednesday,Mattress,trash,47,28,1.66,top
+2026-12-02,Wednesday,Lime scooter,parking,46,40,1.15,top
+2026-12-02,Wednesday,Graffiti on pole,trash,24,36,0.68,top
+2026-12-02,Wednesday,Sewage backup: from side sewer vent,water,17,32,0.53,top
+2026-12-02,Wednesday,Bsm complaint,other,17,17,1.0,top
+2026-12-02,Wednesday,Street cleaning,trash,803,688,1.17,top
+2026-12-02,Wednesday,Parking enforcement,parking,551,486,1.13,top
+2026-12-02,Wednesday,General request,other,105,111,0.95,top
+2026-12-02,Wednesday,Blocked street and sidewalk,parking,88,125,0.71,top
+2026-12-02,Wednesday,Graffiti (private property),trash,48,38,1.27,top
+2026-12-02,Wednesday,Rec & Park (general),other,43,34,1.26,top
+2026-12-02,Wednesday,Sewer,water,35,292,0.12,top
+2026-12-02,Wednesday,Tree maintenance,trees,35,64,0.55,top
+2026-12-02,Wednesday,Street defect,streets,34,48,0.72,top
+2026-12-02,Wednesday,Streetlights,streets,32,24,1.35,top
+2026-12-02,Wednesday,Noise,noise,31,30,1.05,top

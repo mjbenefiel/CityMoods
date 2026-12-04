@@ -336,3 +336,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-01,Tuesday,Traffic signal,streets,12,14,0.89,top
 2026-12-01,Tuesday,Abandoned vehicles,parking,11,15,0.75,top
 2026-12-01,Tuesday,Overflowing trash,trash,10,17,0.6,top
+2026-12-02,Wednesday,Illegal parking,parking,204,208,0.98,top
+2026-12-02,Wednesday,Litter and debris,trash,49,76,0.64,top
+2026-12-02,Wednesday,Missed trash pickup,trash,47,38,1.24,top
+2026-12-02,Wednesday,Street light outage,streets,34,24,1.42,top
+2026-12-02,Wednesday,Trash put out too early,trash,25,22,1.14,top
+2026-12-02,Wednesday,Improper trash storage,trash,24,14,1.75,top
+2026-12-02,Wednesday,Dead animal,critters,21,18,1.17,top
+2026-12-02,Wednesday,Pothole,streets,20,16,1.29,top
+2026-12-02,Wednesday,Rats,critters,19,24,0.81,top
+2026-12-02,Wednesday,Missing or knocked-down sign,streets,16,8,1.94,top
+2026-12-02,Wednesday,Illegal dumping or disposal,trash,15,18,0.81,top
+2026-12-02,Wednesday,Sidewalk repair,streets,15,17,0.87,top
+2026-12-02,Wednesday,Unsatisfactory living conditions,housing,12,4,2.67,top
+2026-12-02,Wednesday,New / modified sign,streets,12,6,1.85,top
+2026-12-02,Wednesday,Traffic signal,streets,11,10,1.16,top

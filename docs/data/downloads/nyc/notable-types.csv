@@ -722,3 +722,37 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-01,Tuesday,Potholes and street damage,streets,258,232,1.11,top
 2026-12-01,Tuesday,Construction or other noise,noise,235,262,0.9,top
 2026-12-01,Tuesday,Abandoned car,parking,224,235,0.95,top
+2026-12-02,Wednesday,Apartment only: no heat and no hot water,other,127,1,127.0,spike
+2026-12-02,Wednesday,Apartment only: no heat,other,438,4,116.8,spike
+2026-12-02,Wednesday,Entire building: no heat and no hot water,other,376,7,53.71,spike
+2026-12-02,Wednesday,Entire building: no hot water,other,93,2,41.33,spike
+2026-12-02,Wednesday,Ceiling: collapsing or falling,other,45,1,36.0,spike
+2026-12-02,Wednesday,Garbage/recycling storage: accumulation,other,36,1,36.0,spike
+2026-12-02,Wednesday,Heat/Hot Water,other,1894,45,42.09,spike
+2026-12-02,Wednesday,Electric,other,189,8,23.62,spike
+2026-12-02,Wednesday,Paint/Plaster,other,310,13,23.4,spike
+2026-12-02,Wednesday,Water Leak,other,194,9,21.56,spike
+2026-12-02,Wednesday,General,other,191,9,20.65,spike
+2026-12-02,Wednesday,Entire building: no heat,other,789,31,25.45,top
+2026-12-02,Wednesday,Banging/pounding (next door),noise,490,465,1.05,top
+2026-12-02,Wednesday,Blocked hydrant,parking,486,502,0.97,top
+2026-12-02,Wednesday,Posted parking sign violation,parking,412,564,0.73,top
+2026-12-02,Wednesday,Driveway fully blocked,parking,376,392,0.96,top
+2026-12-02,Wednesday,Blocked sidewalk,parking,300,312,0.96,top
+2026-12-02,Wednesday,Loud music/party (next door),noise,259,318,0.82,top
+2026-12-02,Wednesday,Abandoned car (with plates),parking,254,236,1.08,top
+2026-12-02,Wednesday,Commercial overnight parking,parking,154,120,1.28,top
+2026-12-02,Wednesday,Loud music/party (on the street),noise,153,200,0.77,top
+2026-12-02,Wednesday,Mold,other,149,8,17.53,top
+2026-12-02,Wednesday,Driveway partly blocked,parking,146,148,0.98,top
+2026-12-02,Wednesday,Street light out,streets,130,146,0.89,top
+2026-12-02,Wednesday,Illegal parking,parking,1820,1977,0.92,top
+2026-12-02,Wednesday,Noisy neighbors,noise,849,892,0.95,top
+2026-12-02,Wednesday,Blocked driveway,parking,522,541,0.97,top
+2026-12-02,Wednesday,Unsanitary Condition,other,516,30,17.49,top
+2026-12-02,Wednesday,Plumbing,housing,360,30,11.8,top
+2026-12-02,Wednesday,Abandoned car,parking,254,236,1.08,top
+2026-12-02,Wednesday,Door/Window,other,237,15,15.8,top
+2026-12-02,Wednesday,Street noise,noise,228,280,0.81,top
+2026-12-02,Wednesday,Construction or other noise,noise,227,236,0.96,top
+2026-12-02,Wednesday,Potholes and street damage,streets,217,204,1.07,top

@@ -356,3 +356,34 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-02,Wednesday,Obstructions,streets,48,48,0.99,top
 2026-12-02,Wednesday,Street tree inspection,trees,47,25,1.9,top
 2026-12-02,Wednesday,Program research,other,46,33,1.4,top
+2026-12-03,Thursday,Potholes and pavement,streets,316,108,2.91,spike
+2026-12-03,Thursday,Traffic signal,streets,29,13,2.19,spike
+2026-12-03,Thursday,Tree emergency,trees,71,43,1.65,spike
+2026-12-03,Thursday,Service not completed (follow-up),trash,458,283,1.62,spike
+2026-12-03,Thursday,Illegal dumping,trash,1433,1038,1.38,top
+2026-12-03,Thursday,Graffiti,trash,517,622,0.83,top
+2026-12-03,Thursday,Streetlight repair,streets,92,96,0.96,top
+2026-12-03,Thursday,Dead animal,critters,89,84,1.06,top
+2026-12-03,Thursday,Landscape maintenance,trees,77,73,1.05,top
+2026-12-03,Thursday,Obstructions,streets,48,44,1.09,top
+2026-12-03,Thursday,Badly parked scooter or bike,parking,45,34,1.33,top
+2026-12-03,Thursday,Program research,other,41,41,1.01,top
+2026-12-03,Thursday,Flooding,water,40,90,0.45,top
+2026-12-03,Thursday,Traffic safety,streets,35,36,0.98,top
+2026-12-03,Thursday,Parking,parking,31,21,1.48,top
+2026-12-03,Thursday,Sidewalk problem,streets,29,26,1.09,top
+2026-12-04,Friday,Tree emergency,trees,181,34,5.36,spike
+2026-12-04,Friday,Badly parked scooter or bike,parking,85,38,2.22,spike
+2026-12-04,Friday,Landscape maintenance,trees,160,72,2.21,spike
+2026-12-04,Friday,Potholes and pavement,streets,231,108,2.13,spike
+2026-12-04,Friday,Street sweeping,trash,33,16,2.1,spike
+2026-12-04,Friday,Street tree inspection,trees,37,18,2.08,spike
+2026-12-04,Friday,Illegal dumping,trash,960,856,1.12,top
+2026-12-04,Friday,Graffiti,trash,452,510,0.89,top
+2026-12-04,Friday,Service not completed (follow-up),trash,385,324,1.19,top
+2026-12-04,Friday,Streetlight repair,streets,129,92,1.39,top
+2026-12-04,Friday,Dead animal,critters,90,79,1.14,top
+2026-12-04,Friday,Obstructions,streets,73,47,1.56,top
+2026-12-04,Friday,Tree obstruction,trees,35,18,1.92,top
+2026-12-04,Friday,General street inspection,streets,33,16,2.03,top
+2026-12-04,Friday,Program research,other,29,31,0.94,top

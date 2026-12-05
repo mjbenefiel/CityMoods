@@ -648,3 +648,57 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-02,Wednesday,Street defect,streets,34,48,0.72,top
 2026-12-02,Wednesday,Streetlights,streets,32,24,1.35,top
 2026-12-02,Wednesday,Noise,noise,31,30,1.05,top
+2026-12-03,Thursday,Flooding: on street,water,41,14,3.04,spike
+2026-12-03,Thursday,Sewer,water,107,59,1.82,spike
+2026-12-03,Thursday,Loose garbage,trash,224,324,0.69,top
+2026-12-03,Thursday,Illegal parking,parking,190,172,1.11,top
+2026-12-03,Thursday,Blocked driveway,parking,97,84,1.16,top
+2026-12-03,Thursday,Bagged or boxed garbage,trash,90,140,0.64,top
+2026-12-03,Thursday,Parking on the sidewalk,parking,70,74,0.95,top
+2026-12-03,Thursday,Furniture,trash,70,99,0.71,top
+2026-12-03,Thursday,Blocked driveway (tow requested),parking,68,48,1.41,top
+2026-12-03,Thursday,Abandoned car,parking,61,58,1.05,top
+2026-12-03,Thursday,Lime scooter,parking,47,58,0.81,top
+2026-12-03,Thursday,Overflowing city trash can,trash,35,70,0.5,top
+2026-12-03,Thursday,Graffiti on pole,trash,28,32,0.88,top
+2026-12-03,Thursday,Sewage backup: from side sewer vent,water,25,14,1.79,top
+2026-12-03,Thursday,Mattress,trash,24,27,0.9,top
+2026-12-03,Thursday,Scooter with no license plate,parking,20,36,0.55,top
+2026-12-03,Thursday,Parking enforcement,parking,508,461,1.1,top
+2026-12-03,Thursday,Street cleaning,trash,497,743,0.67,top
+2026-12-03,Thursday,Blocked street and sidewalk,parking,101,171,0.59,top
+2026-12-03,Thursday,General request,other,100,105,0.95,top
+2026-12-03,Thursday,Graffiti (public),trash,80,108,0.74,top
+2026-12-03,Thursday,Tree maintenance,trees,41,38,1.07,top
+2026-12-03,Thursday,Litter receptacle maintenance,trash,33,28,1.16,top
+2026-12-03,Thursday,Noise,noise,31,26,1.22,top
+2026-12-03,Thursday,Street defect,streets,28,33,0.84,top
+2026-12-03,Thursday,Streetlights,streets,27,25,1.07,top
+2026-12-03,Thursday,Rec & Park (general),other,27,30,0.92,top
+2026-12-04,Friday,Loose garbage,trash,290,298,0.97,top
+2026-12-04,Friday,Illegal parking,parking,201,182,1.11,top
+2026-12-04,Friday,Bagged or boxed garbage,trash,148,136,1.09,top
+2026-12-04,Friday,Blocked driveway,parking,134,97,1.39,top
+2026-12-04,Friday,Parking on the sidewalk,parking,117,90,1.29,top
+2026-12-04,Friday,Furniture,trash,107,90,1.19,top
+2026-12-04,Friday,Abandoned car,parking,73,51,1.44,top
+2026-12-04,Friday,Blocked driveway (tow requested),parking,67,70,0.96,top
+2026-12-04,Friday,Overflowing city trash can,trash,65,62,1.05,top
+2026-12-04,Friday,Lime scooter,parking,45,60,0.76,top
+2026-12-04,Friday,Mattress,trash,40,35,1.13,top
+2026-12-04,Friday,Graffiti on pole,trash,24,44,0.55,top
+2026-12-04,Friday,Bsm complaint,other,23,13,1.74,top
+2026-12-04,Friday,Graffiti on building commercial,trash,22,25,0.88,top
+2026-12-04,Friday,Scooter with no license plate,parking,22,32,0.69,top
+2026-12-04,Friday,Street cleaning,trash,750,692,1.08,top
+2026-12-04,Friday,Parking enforcement,parking,614,513,1.2,top
+2026-12-04,Friday,General request,other,123,102,1.2,top
+2026-12-04,Friday,Graffiti (public),trash,106,110,0.97,top
+2026-12-04,Friday,Blocked street and sidewalk,parking,87,158,0.55,top
+2026-12-04,Friday,Graffiti (private property),trash,50,47,1.06,top
+2026-12-04,Friday,Rec & Park (general),other,32,38,0.84,top
+2026-12-04,Friday,Litter receptacle maintenance,trash,31,29,1.07,top
+2026-12-04,Friday,Tree maintenance,trees,31,41,0.76,top
+2026-12-04,Friday,Noise,noise,30,27,1.12,top
+2026-12-04,Friday,Muni service,streets,26,21,1.25,top
+2026-12-04,Friday,Sewer,water,26,92,0.28,top

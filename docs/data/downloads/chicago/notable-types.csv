@@ -369,3 +369,35 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-02,Wednesday,Street light out,streets,64,78,0.83,top
 2026-12-02,Wednesday,Traffic signal out,streets,63,72,0.88,top
 2026-12-02,Wednesday,Illegal dumping,trash,61,55,1.11,top
+2026-12-03,Thursday,Tree trim (no longer accepted),trees,360,114,3.16,spike
+2026-12-03,Thursday,Lead test kit,water,474,210,2.25,spike
+2026-12-03,Thursday,Graffiti,trash,500,236,2.12,spike
+2026-12-03,Thursday,Yard waste pickup,trash,105,56,1.88,spike
+2026-12-03,Thursday,Recycling pick up,trash,26,14,1.82,spike
+2026-12-03,Thursday,Public way inspection,streets,62,35,1.78,spike
+2026-12-03,Thursday,Busted garbage cart,trash,190,115,1.65,top
+2026-12-03,Thursday,Abandoned car,parking,165,126,1.31,top
+2026-12-03,Thursday,Rats,critters,139,114,1.22,top
+2026-12-03,Thursday,Street light out,streets,100,73,1.37,top
+2026-12-03,Thursday,Parking enforcement review,parking,85,57,1.49,top
+2026-12-03,Thursday,Traffic signal out,streets,75,69,1.09,top
+2026-12-03,Thursday,Pothole,streets,69,50,1.39,top
+2026-12-03,Thursday,Recycling cart,trash,65,46,1.42,top
+2026-12-03,Thursday,Building violation,housing,61,60,1.02,top
+2026-12-03,Thursday,Illegal dumping,trash,59,38,1.57,top
+2026-12-04,Friday,Water on street,water,36,13,2.77,spike
+2026-12-04,Friday,Graffiti,trash,397,274,1.45,top
+2026-12-04,Friday,Tree trim (no longer accepted),trees,281,200,1.41,top
+2026-12-04,Friday,Abandoned car,parking,145,127,1.14,top
+2026-12-04,Friday,Busted garbage cart,trash,131,128,1.03,top
+2026-12-04,Friday,Rats,critters,106,119,0.89,top
+2026-12-04,Friday,Street light out,streets,85,55,1.54,top
+2026-12-04,Friday,Traffic signal out,streets,73,80,0.92,top
+2026-12-04,Friday,Parking enforcement review,parking,63,58,1.1,top
+2026-12-04,Friday,Public way inspection,streets,61,42,1.45,top
+2026-12-04,Friday,Recycling cart,trash,59,52,1.14,top
+2026-12-04,Friday,Yard waste pickup,trash,57,64,0.88,top
+2026-12-04,Friday,Building violation,housing,52,52,1.0,top
+2026-12-04,Friday,Pothole,streets,48,55,0.87,top
+2026-12-04,Friday,Lead test kit,water,43,111,0.39,top
+2026-12-04,Friday,Illegal dumping,trash,41,35,1.17,top

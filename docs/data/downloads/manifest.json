@@ -282,12 +282,12 @@
  "files": [
   {
    "path": "data/downloads/nyc/citywide.csv",
-   "rows": 286,
+   "rows": 297,
    "url": "https://citymoods311.com/data/downloads/nyc/citywide.csv"
   },
   {
    "path": "data/downloads/nyc/notable-types.csv",
-   "rows": 791,
+   "rows": 828,
    "url": "https://citymoods311.com/data/downloads/nyc/notable-types.csv"
   },
   {
@@ -297,7 +297,7 @@
   },
   {
    "path": "data/downloads/nyc/neighborhoods-2026-12.csv",
-   "rows": 2658,
+   "rows": 3527,
    "url": "https://citymoods311.com/data/downloads/nyc/neighborhoods-2026-12.csv"
   },
   {
@@ -307,7 +307,7 @@
   },
   {
    "path": "data/downloads/nyc/neighborhood-types-2026-12.csv",
-   "rows": 1675,
+   "rows": 2275,
    "url": "https://citymoods311.com/data/downloads/nyc/neighborhood-types-2026-12.csv"
   },
   {
@@ -317,12 +317,12 @@
   },
   {
    "path": "data/downloads/chicago/citywide.csv",
-   "rows": 286,
+   "rows": 308,
    "url": "https://citymoods311.com/data/downloads/chicago/citywide.csv"
   },
   {
    "path": "data/downloads/chicago/notable-types.csv",
-   "rows": 402,
+   "rows": 417,
    "url": "https://citymoods311.com/data/downloads/chicago/notable-types.csv"
   },
   {
@@ -332,7 +332,7 @@
   },
   {
    "path": "data/downloads/chicago/neighborhoods-2026-12.csv",
-   "rows": 1093,
+   "rows": 1247,
    "url": "https://citymoods311.com/data/downloads/chicago/neighborhoods-2026-12.csv"
   },
   {
@@ -342,7 +342,7 @@
   },
   {
    "path": "data/downloads/chicago/neighborhood-types-2026-12.csv",
-   "rows": 1003,
+   "rows": 1090,
    "url": "https://citymoods311.com/data/downloads/chicago/neighborhood-types-2026-12.csv"
   },
   {
@@ -387,12 +387,12 @@
   },
   {
    "path": "data/downloads/sf/citywide.csv",
-   "rows": 297,
+   "rows": 308,
    "url": "https://citymoods311.com/data/downloads/sf/citywide.csv"
   },
   {
    "path": "data/downloads/sf/notable-types.csv",
-   "rows": 730,
+   "rows": 757,
    "url": "https://citymoods311.com/data/downloads/sf/notable-types.csv"
   },
   {
@@ -402,7 +402,7 @@
   },
   {
    "path": "data/downloads/sf/neighborhoods-2026-12.csv",
-   "rows": 677,
+   "rows": 800,
    "url": "https://citymoods311.com/data/downloads/sf/neighborhoods-2026-12.csv"
   },
   {
@@ -412,7 +412,7 @@
   },
   {
    "path": "data/downloads/sf/neighborhood-types-2026-12.csv",
-   "rows": 908,
+   "rows": 1080,
    "url": "https://citymoods311.com/data/downloads/sf/neighborhood-types-2026-12.csv"
   },
   {
@@ -422,12 +422,12 @@
   },
   {
    "path": "data/downloads/boston/citywide.csv",
-   "rows": 297,
+   "rows": 308,
    "url": "https://citymoods311.com/data/downloads/boston/citywide.csv"
   },
   {
    "path": "data/downloads/boston/notable-types.csv",
-   "rows": 382,
+   "rows": 396,
    "url": "https://citymoods311.com/data/downloads/boston/notable-types.csv"
   },
   {
@@ -437,7 +437,7 @@
   },
   {
    "path": "data/downloads/boston/neighborhoods-2026-12.csv",
-   "rows": 269,
+   "rows": 331,
    "url": "https://citymoods311.com/data/downloads/boston/neighborhoods-2026-12.csv"
   },
   {
@@ -447,7 +447,7 @@
   },
   {
    "path": "data/downloads/boston/neighborhood-types-2026-12.csv",
-   "rows": 243,
+   "rows": 286,
    "url": "https://citymoods311.com/data/downloads/boston/neighborhood-types-2026-12.csv"
   },
   {
@@ -457,7 +457,7 @@
   },
   {
    "path": "data/downloads/all-cities-citywide.csv",
-   "rows": 1452,
+   "rows": 1507,
    "url": "https://citymoods311.com/data/downloads/all-cities-citywide.csv"
   },
   {
@@ -467,7 +467,7 @@
   },
   {
    "path": "data/downloads/all-cities-neighborhoods-2026-12.csv",
-   "rows": 5783,
+   "rows": 6991,
    "url": "https://citymoods311.com/data/downloads/all-cities-neighborhoods-2026-12.csv"
   },
   {
@@ -477,7 +477,7 @@
   },
   {
    "path": "data/downloads/all-cities-neighborhood-types-2026-12.csv",
-   "rows": 5048,
+   "rows": 5950,
    "url": "https://citymoods311.com/data/downloads/all-cities-neighborhood-types-2026-12.csv"
   },
   {

@@ -1002,3 +1002,90 @@ date,neighborhood_id,neighborhood,area,request_type,mood,requests
 2026-12-04,24,West Town,West Side,Water on street,water,3
 2026-12-04,24,West Town,West Side,Stop sign repair,streets,3
 2026-12-04,24,West Town,West Side,Sign repair,streets,3
+2026-12-05,70,Ashburn,Southwest Side,Pothole,streets,4
+2026-12-05,70,Ashburn,Southwest Side,Busted garbage cart,trash,3
+2026-12-05,71,Auburn Gresham,Southwest Side,Nuisance animal,critters,3
+2026-12-05,71,Auburn Gresham,Southwest Side,Stray animal,critters,3
+2026-12-05,25,Austin,West Side,Illegal dumping,trash,3
+2026-12-05,45,Avalon Park,South Side,Busted garbage cart,trash,3
+2026-12-05,19,Belmont Cragin,North Side,Rats,critters,6
+2026-12-05,19,Belmont Cragin,North Side,Illegal dumping,trash,3
+2026-12-05,19,Belmont Cragin,North Side,Abandoned car,parking,3
+2026-12-05,19,Belmont Cragin,North Side,Tree debris cleanup,trees,3
+2026-12-05,72,Beverly,Southwest Side,Low water pressure,water,4
+2026-12-05,72,Beverly,Southwest Side,No water,water,4
+2026-12-05,60,Bridgeport,South Side,Street light out,streets,3
+2026-12-05,60,Bridgeport,South Side,Abandoned car,parking,3
+2026-12-05,58,Brighton Park,Southwest Side,Recycling cart,trash,5
+2026-12-05,66,Chicago Lawn,Southwest Side,Construction without a permit,housing,3
+2026-12-05,64,Clearing,Southwest Side,Coyote encounter,critters,4
+2026-12-05,64,Clearing,Southwest Side,Traffic signal out,streets,4
+2026-12-05,17,Dunning,North Side,Abandoned car,parking,3
+2026-12-05,17,Dunning,North Side,Graffiti,trash,3
+2026-12-05,77,Edgewater,North Side,Yard waste pickup,trash,4
+2026-12-05,77,Edgewater,North Side,Graffiti,trash,4
+2026-12-05,77,Edgewater,North Side,Rats,critters,3
+2026-12-05,77,Edgewater,North Side,Traffic signal out,streets,3
+2026-12-05,12,Forest Glen,North Side,Yard waste pickup,trash,4
+2026-12-05,56,Garfield Ridge,Southwest Side,Rats,critters,11
+2026-12-05,38,Grand Boulevard,South Side,Plumbing violation,housing,3
+2026-12-05,20,Hermosa,North Side,Graffiti,trash,3
+2026-12-05,23,Humboldt Park,West Side,Rats,critters,3
+2026-12-05,41,Hyde Park,South Side,Sanitation code violation,trash,3
+2026-12-05,16,Irving Park,North Side,Graffiti,trash,6
+2026-12-05,16,Irving Park,North Side,Yard waste pickup,trash,4
+2026-12-05,16,Irving Park,North Side,Rats,critters,3
+2026-12-05,6,Lake View,North Side,Yard waste pickup,trash,7
+2026-12-05,6,Lake View,North Side,Rats,critters,4
+2026-12-05,6,Lake View,North Side,Dead animal,critters,4
+2026-12-05,6,Lake View,North Side,Parking enforcement review,parking,3
+2026-12-05,7,Lincoln Park,North Side,Graffiti,trash,6
+2026-12-05,7,Lincoln Park,North Side,Parking enforcement review,parking,5
+2026-12-05,7,Lincoln Park,North Side,Rats,critters,4
+2026-12-05,7,Lincoln Park,North Side,Yard waste pickup,trash,4
+2026-12-05,7,Lincoln Park,North Side,Recycling cart,trash,3
+2026-12-05,4,Lincoln Square,North Side,Rats,critters,4
+2026-12-05,4,Lincoln Square,North Side,Yard waste pickup,trash,3
+2026-12-05,22,Logan Square,North Side,Parking enforcement review,parking,25
+2026-12-05,22,Logan Square,North Side,Yard waste pickup,trash,4
+2026-12-05,22,Logan Square,North Side,Graffiti,trash,3
+2026-12-05,22,Logan Square,North Side,Busted garbage cart,trash,3
+2026-12-05,22,Logan Square,North Side,Dead animal,critters,3
+2026-12-05,31,Lower West Side,West Side,Lead test kit,water,3
+2026-12-05,31,Lower West Side,West Side,Graffiti,trash,3
+2026-12-05,8,Near North Side,Downtown,Graffiti,trash,11
+2026-12-05,8,Near North Side,Downtown,One-way sign repair,streets,5
+2026-12-05,8,Near North Side,Downtown,Street light out,streets,4
+2026-12-05,8,Near North Side,Downtown,Badly parked e-scooter,parking,4
+2026-12-05,8,Near North Side,Downtown,Badly parked Divvy bike,parking,4
+2026-12-05,28,Near West Side,West Side,Graffiti,trash,4
+2026-12-05,61,New City,Southwest Side,Rats,critters,4
+2026-12-05,61,New City,Southwest Side,Abandoned car,parking,3
+2026-12-05,5,North Center,North Side,Rats,critters,3
+2026-12-05,15,Portage Park,North Side,Rats,critters,3
+2026-12-05,1,Rogers Park,North Side,Graffiti,trash,5
+2026-12-05,49,Roseland,South Side,Illegal dumping,trash,3
+2026-12-05,49,Roseland,South Side,Abandoned car,parking,3
+2026-12-05,49,Roseland,South Side,Stray animal,critters,3
+2026-12-05,46,South Chicago,South Side,Street light out,streets,3
+2026-12-05,30,South Lawndale,West Side,Open fire hydrant,water,5
+2026-12-05,30,South Lawndale,West Side,Abandoned car,parking,4
+2026-12-05,30,South Lawndale,West Side,Parking enforcement review,parking,3
+2026-12-05,43,South Shore,South Side,Plumbing violation,housing,5
+2026-12-05,43,South Shore,South Side,Building violation,housing,4
+2026-12-05,43,South Shore,South Side,Abandoned car,parking,3
+2026-12-05,32,The Loop,Downtown,Graffiti,trash,5
+2026-12-05,3,Uptown,North Side,Graffiti,trash,5
+2026-12-05,3,Uptown,North Side,Wire trash basket,trash,5
+2026-12-05,3,Uptown,North Side,Building violation,housing,4
+2026-12-05,3,Uptown,North Side,Yard waste pickup,trash,3
+2026-12-05,40,Washington Park,South Side,Street light pole damage,streets,3
+2026-12-05,67,West Englewood,Southwest Side,Clean vacant lot,trash,3
+2026-12-05,53,West Pullman,South Side,Stop sign repair,streets,5
+2026-12-05,53,West Pullman,South Side,Vicious animal,critters,3
+2026-12-05,2,West Ridge,North Side,Lead test kit,water,3
+2026-12-05,24,West Town,West Side,Yard waste pickup,trash,8
+2026-12-05,24,West Town,West Side,Parking enforcement review,parking,5
+2026-12-05,24,West Town,West Side,Graffiti,trash,4
+2026-12-05,24,West Town,West Side,Abandoned car,parking,3
+2026-12-05,42,Woodlawn,South Side,Pothole,streets,3

@@ -285,3 +285,25 @@ date,weekday,mood,mood_label,requests,usual,high_f,low_f,rain_in
 2026-12-04,Friday,other,Everything else,72,52,54,47,0.13
 2026-12-04,Friday,heat,No heat,0,0,54,47,0.13
 2026-12-04,Friday,noise,Noise,0,0,54,47,0.13
+2026-12-05,Saturday,all,All requests,1064,1153,54,48,0
+2026-12-05,Saturday,trash,Trash talk,304,389,54,48,0
+2026-12-05,Saturday,critters,Critters,200,187,54,48,0
+2026-12-05,Saturday,streets,Street fixes,183,190,54,48,0
+2026-12-05,Saturday,parking,Parking wars,155,166,54,48,0
+2026-12-05,Saturday,housing,Home repairs,77,68,54,48,0
+2026-12-05,Saturday,water,Water & sewers,77,50,54,48,0
+2026-12-05,Saturday,trees,Trees,35,62,54,48,0
+2026-12-05,Saturday,other,Everything else,33,42,54,48,0
+2026-12-05,Saturday,heat,No heat,0,0,54,48,0
+2026-12-05,Saturday,noise,Noise,0,0,54,48,0
+2026-12-06,Sunday,all,All requests,0,1194,48,37,0.58
+2026-12-06,Sunday,heat,No heat,0,0,48,37,0.58
+2026-12-06,Sunday,noise,Noise,0,0,48,37,0.58
+2026-12-06,Sunday,parking,Parking wars,0,167,48,37,0.58
+2026-12-06,Sunday,housing,Home repairs,0,55,48,37,0.58
+2026-12-06,Sunday,streets,Street fixes,0,194,48,37,0.58
+2026-12-06,Sunday,trash,Trash talk,0,452,48,37,0.58
+2026-12-06,Sunday,critters,Critters,0,191,48,37,0.58
+2026-12-06,Sunday,water,Water & sewers,0,48,48,37,0.58
+2026-12-06,Sunday,trees,Trees,0,50,48,37,0.58
+2026-12-06,Sunday,other,Everything else,0,38,48,37,0.58

@@ -1291,3 +1291,176 @@ date,neighborhood_id,neighborhood,area,request_type,mood,requests
 2026-12-07,western-addition,Western Addition,San Francisco,Furniture,trash,3
 2026-12-07,western-addition,Western Addition,San Francisco,Blocked driveway,parking,3
 2026-12-07,western-addition,Western Addition,San Francisco,Overflowing city trash can,trash,3
+2026-12-08,bayview-hunters-point,Bayview Hunters Point,San Francisco,Loose garbage,trash,27
+2026-12-08,bayview-hunters-point,Bayview Hunters Point,San Francisco,Illegal parking,parking,14
+2026-12-08,bayview-hunters-point,Bayview Hunters Point,San Francisco,Parking on the sidewalk,parking,12
+2026-12-08,bayview-hunters-point,Bayview Hunters Point,San Francisco,Abandoned car,parking,7
+2026-12-08,bayview-hunters-point,Bayview Hunters Point,San Francisco,Bagged or boxed garbage,trash,7
+2026-12-08,bayview-hunters-point,Bayview Hunters Point,San Francisco,Mattress,trash,3
+2026-12-08,bayview-hunters-point,Bayview Hunters Point,San Francisco,Oversized vehicle,parking,3
+2026-12-08,bayview-hunters-point,Bayview Hunters Point,San Francisco,Blocked driveway,parking,3
+2026-12-08,bernal-heights,Bernal Heights,San Francisco,Loose garbage,trash,11
+2026-12-08,bernal-heights,Bernal Heights,San Francisco,Illegal parking,parking,8
+2026-12-08,bernal-heights,Bernal Heights,San Francisco,Bagged or boxed garbage,trash,6
+2026-12-08,bernal-heights,Bernal Heights,San Francisco,Parking on the sidewalk,parking,6
+2026-12-08,bernal-heights,Bernal Heights,San Francisco,Abandoned car,parking,5
+2026-12-08,bernal-heights,Bernal Heights,San Francisco,Overflowing city trash can,trash,5
+2026-12-08,bernal-heights,Bernal Heights,San Francisco,Furniture,trash,4
+2026-12-08,bernal-heights,Bernal Heights,San Francisco,Pavement defect,streets,3
+2026-12-08,castro-upper-market,Castro/Upper Market,San Francisco,Loose garbage,trash,6
+2026-12-08,castro-upper-market,Castro/Upper Market,San Francisco,Bagged or boxed garbage,trash,5
+2026-12-08,castro-upper-market,Castro/Upper Market,San Francisco,Furniture,trash,4
+2026-12-08,castro-upper-market,Castro/Upper Market,San Francisco,Blocked driveway,parking,3
+2026-12-08,castro-upper-market,Castro/Upper Market,San Francisco,Illegal parking,parking,3
+2026-12-08,castro-upper-market,Castro/Upper Market,San Francisco,Light burnt out,streets,3
+2026-12-08,chinatown,Chinatown,San Francisco,Loose garbage,trash,12
+2026-12-08,chinatown,Chinatown,San Francisco,Bagged or boxed garbage,trash,5
+2026-12-08,chinatown,Chinatown,San Francisco,Overflowing city trash can,trash,3
+2026-12-08,chinatown,Chinatown,San Francisco,Lime scooter,parking,3
+2026-12-08,excelsior,Excelsior,San Francisco,Parking on the sidewalk,parking,6
+2026-12-08,excelsior,Excelsior,San Francisco,Blocked driveway,parking,5
+2026-12-08,excelsior,Excelsior,San Francisco,Loose garbage,trash,4
+2026-12-08,excelsior,Excelsior,San Francisco,Illegal parking,parking,4
+2026-12-08,excelsior,Excelsior,San Francisco,Bagged or boxed garbage,trash,4
+2026-12-08,excelsior,Excelsior,San Francisco,Blocked driveway (tow requested),parking,3
+2026-12-08,excelsior,Excelsior,San Francisco,Furniture,trash,3
+2026-12-08,financial-district-south-beach,Financial District/South Beach,San Francisco,Illegal parking,parking,12
+2026-12-08,financial-district-south-beach,Financial District/South Beach,San Francisco,Loose garbage,trash,10
+2026-12-08,financial-district-south-beach,Financial District/South Beach,San Francisco,Lime scooter,parking,10
+2026-12-08,financial-district-south-beach,Financial District/South Beach,San Francisco,Overflowing city trash can,trash,6
+2026-12-08,financial-district-south-beach,Financial District/South Beach,San Francisco,Furniture,trash,5
+2026-12-08,financial-district-south-beach,Financial District/South Beach,San Francisco,Scooter with no license plate,parking,3
+2026-12-08,golden-gate-park,Golden Gate Park,San Francisco,Graffiti on pole,trash,5
+2026-12-08,golden-gate-park,Golden Gate Park,San Francisco,Loose garbage,trash,3
+2026-12-08,haight-ashbury,Haight Ashbury,San Francisco,Illegal parking,parking,7
+2026-12-08,haight-ashbury,Haight Ashbury,San Francisco,Parking on the sidewalk,parking,6
+2026-12-08,haight-ashbury,Haight Ashbury,San Francisco,Abandoned car,parking,5
+2026-12-08,haight-ashbury,Haight Ashbury,San Francisco,Blocked driveway,parking,4
+2026-12-08,haight-ashbury,Haight Ashbury,San Francisco,Loose garbage,trash,4
+2026-12-08,haight-ashbury,Haight Ashbury,San Francisco,Graffiti on sidewalk structure,trash,3
+2026-12-08,haight-ashbury,Haight Ashbury,San Francisco,Bagged or boxed garbage,trash,3
+2026-12-08,hayes-valley,Hayes Valley,San Francisco,Loose garbage,trash,21
+2026-12-08,hayes-valley,Hayes Valley,San Francisco,Illegal parking,parking,11
+2026-12-08,hayes-valley,Hayes Valley,San Francisco,Glass,trash,6
+2026-12-08,hayes-valley,Hayes Valley,San Francisco,Bagged or boxed garbage,trash,6
+2026-12-08,hayes-valley,Hayes Valley,San Francisco,Graffiti on pole,trash,5
+2026-12-08,hayes-valley,Hayes Valley,San Francisco,Parking on the sidewalk,parking,5
+2026-12-08,hayes-valley,Hayes Valley,San Francisco,Furniture,trash,5
+2026-12-08,hayes-valley,Hayes Valley,San Francisco,Graffiti on building commercial,trash,3
+2026-12-08,inner-richmond,Inner Richmond,San Francisco,Illegal parking,parking,7
+2026-12-08,inner-richmond,Inner Richmond,San Francisco,Bagged or boxed garbage,trash,6
+2026-12-08,inner-richmond,Inner Richmond,San Francisco,Furniture,trash,5
+2026-12-08,inner-richmond,Inner Richmond,San Francisco,Loose garbage,trash,4
+2026-12-08,inner-richmond,Inner Richmond,San Francisco,Blocked driveway,parking,3
+2026-12-08,inner-sunset,Inner Sunset,San Francisco,Loose garbage,trash,6
+2026-12-08,inner-sunset,Inner Sunset,San Francisco,Illegal parking,parking,5
+2026-12-08,inner-sunset,Inner Sunset,San Francisco,Graffiti on pole,trash,5
+2026-12-08,inner-sunset,Inner Sunset,San Francisco,Blocked driveway,parking,4
+2026-12-08,inner-sunset,Inner Sunset,San Francisco,Overflowing city trash can,trash,3
+2026-12-08,inner-sunset,Inner Sunset,San Francisco,Graffiti on signal box,trash,3
+2026-12-08,japantown,Japantown,San Francisco,Sidewalk defect: lifted sidewalk tree roots,streets,6
+2026-12-08,japantown,Japantown,San Francisco,Blocking bicycle lane,parking,3
+2026-12-08,lakeshore,Lakeshore,San Francisco,Illegal parking,parking,3
+2026-12-08,lone-mountain-usf,Lone Mountain/USF,San Francisco,Loose garbage,trash,6
+2026-12-08,lone-mountain-usf,Lone Mountain/USF,San Francisco,Parking on the sidewalk,parking,6
+2026-12-08,lone-mountain-usf,Lone Mountain/USF,San Francisco,Blocked driveway,parking,4
+2026-12-08,lone-mountain-usf,Lone Mountain/USF,San Francisco,Affixed improperly,trash,3
+2026-12-08,lone-mountain-usf,Lone Mountain/USF,San Francisco,Graffiti on pole,trash,3
+2026-12-08,marina,Marina,San Francisco,Illegal parking,parking,8
+2026-12-08,marina,Marina,San Francisco,Blocked driveway (tow requested),parking,8
+2026-12-08,marina,Marina,San Francisco,Loose garbage,trash,7
+2026-12-08,marina,Marina,San Francisco,Blocked driveway,parking,5
+2026-12-08,marina,Marina,San Francisco,Abandoned car,parking,4
+2026-12-08,marina,Marina,San Francisco,Furniture,trash,4
+2026-12-08,marina,Marina,San Francisco,Graffiti on signal box,trash,3
+2026-12-08,mission,Mission,San Francisco,Loose garbage,trash,84
+2026-12-08,mission,Mission,San Francisco,Bagged or boxed garbage,trash,24
+2026-12-08,mission,Mission,San Francisco,Furniture,trash,18
+2026-12-08,mission,Mission,San Francisco,Illegal parking,parking,18
+2026-12-08,mission,Mission,San Francisco,Graffiti on building commercial,trash,11
+2026-12-08,mission,Mission,San Francisco,Parking on the sidewalk,parking,7
+2026-12-08,mission,Mission,San Francisco,Blocked driveway (tow requested),parking,7
+2026-12-08,mission,Mission,San Francisco,Blocked driveway,parking,6
+2026-12-08,mission,Mission,San Francisco,Graffiti (public),trash,6
+2026-12-08,mission,Mission,San Francisco,Mattress,trash,4
+2026-12-08,mission,Mission,San Francisco,Sewage backup: from other location,water,4
+2026-12-08,mission,Mission,San Francisco,Overflowing city trash can,trash,4
+2026-12-08,mission,Mission,San Francisco,Abandoned trash bin,trash,4
+2026-12-08,mission,Mission,San Francisco,Graffiti on sidewalk in front of property,trash,3
+2026-12-08,mission,Mission,San Francisco,Electronics,trash,3
+2026-12-08,mission,Mission,San Francisco,Graffiti on building other,trash,3
+2026-12-08,mission,Mission,San Francisco,Sidewalk defect: lifted sidewalk tree roots,streets,3
+2026-12-08,mission-bay,Mission Bay,San Francisco,Loose garbage,trash,7
+2026-12-08,mission-bay,Mission Bay,San Francisco,Lime scooter,parking,5
+2026-12-08,mission-bay,Mission Bay,San Francisco,Illegal parking,parking,4
+2026-12-08,nob-hill,Nob Hill,San Francisco,Loose garbage,trash,21
+2026-12-08,nob-hill,Nob Hill,San Francisco,Furniture,trash,6
+2026-12-08,nob-hill,Nob Hill,San Francisco,Illegal parking,parking,6
+2026-12-08,nob-hill,Nob Hill,San Francisco,Mattress,trash,5
+2026-12-08,nob-hill,Nob Hill,San Francisco,Lime scooter,parking,4
+2026-12-08,nob-hill,Nob Hill,San Francisco,Bagged or boxed garbage,trash,3
+2026-12-08,noe-valley,Noe Valley,San Francisco,Bagged or boxed garbage,trash,8
+2026-12-08,noe-valley,Noe Valley,San Francisco,Blocked driveway,parking,4
+2026-12-08,noe-valley,Noe Valley,San Francisco,Loose garbage,trash,4
+2026-12-08,noe-valley,Noe Valley,San Francisco,Furniture,trash,4
+2026-12-08,north-beach,North Beach,San Francisco,Lime scooter,parking,11
+2026-12-08,north-beach,North Beach,San Francisco,Loose garbage,trash,6
+2026-12-08,north-beach,North Beach,San Francisco,Bagged or boxed garbage,trash,5
+2026-12-08,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Illegal parking,parking,8
+2026-12-08,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Parking on the sidewalk,parking,6
+2026-12-08,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Blocked driveway,parking,6
+2026-12-08,outer-mission,Outer Mission,San Francisco,Illegal parking,parking,20
+2026-12-08,outer-mission,Outer Mission,San Francisco,Parking on the sidewalk,parking,11
+2026-12-08,outer-richmond,Outer Richmond,San Francisco,Illegal parking,parking,13
+2026-12-08,outer-richmond,Outer Richmond,San Francisco,Blocked driveway,parking,12
+2026-12-08,outer-richmond,Outer Richmond,San Francisco,Loose garbage,trash,7
+2026-12-08,outer-richmond,Outer Richmond,San Francisco,Furniture,trash,5
+2026-12-08,outer-richmond,Outer Richmond,San Francisco,Parking on the sidewalk,parking,5
+2026-12-08,outer-richmond,Outer Richmond,San Francisco,Bagged or boxed garbage,trash,3
+2026-12-08,pacific-heights,Pacific Heights,San Francisco,Illegal parking,parking,13
+2026-12-08,pacific-heights,Pacific Heights,San Francisco,Blocked driveway,parking,5
+2026-12-08,pacific-heights,Pacific Heights,San Francisco,Abandoned car,parking,5
+2026-12-08,portola,Portola,San Francisco,Bagged or boxed garbage,trash,6
+2026-12-08,portola,Portola,San Francisco,Loose garbage,trash,5
+2026-12-08,potrero-hill,Potrero Hill,San Francisco,Loose garbage,trash,5
+2026-12-08,presidio-heights,Presidio Heights,San Francisco,Illegal parking,parking,3
+2026-12-08,russian-hill,Russian Hill,San Francisco,Illegal parking,parking,6
+2026-12-08,russian-hill,Russian Hill,San Francisco,Blocked driveway,parking,4
+2026-12-08,russian-hill,Russian Hill,San Francisco,Bagged or boxed garbage,trash,3
+2026-12-08,russian-hill,Russian Hill,San Francisco,Lime scooter,parking,3
+2026-12-08,south-of-market,South of Market,San Francisco,Loose garbage,trash,40
+2026-12-08,south-of-market,South of Market,San Francisco,Illegal parking,parking,8
+2026-12-08,south-of-market,South of Market,San Francisco,Furniture,trash,6
+2026-12-08,south-of-market,South of Market,San Francisco,Graffiti on building commercial,trash,6
+2026-12-08,south-of-market,South of Market,San Francisco,Bagged or boxed garbage,trash,6
+2026-12-08,south-of-market,South of Market,San Francisco,Blocked driveway (tow requested),parking,4
+2026-12-08,south-of-market,South of Market,San Francisco,Abandoned trash bin,trash,4
+2026-12-08,south-of-market,South of Market,San Francisco,Landscaping: empty tree basin,trees,4
+2026-12-08,south-of-market,South of Market,San Francisco,Excessive noise,noise,3
+2026-12-08,south-of-market,South of Market,San Francisco,Mattress,trash,3
+2026-12-08,sunset-parkside,Sunset/Parkside,San Francisco,Illegal parking,parking,9
+2026-12-08,sunset-parkside,Sunset/Parkside,San Francisco,Abandoned car,parking,8
+2026-12-08,sunset-parkside,Sunset/Parkside,San Francisco,Blocked driveway,parking,8
+2026-12-08,sunset-parkside,Sunset/Parkside,San Francisco,Parking on the sidewalk,parking,6
+2026-12-08,sunset-parkside,Sunset/Parkside,San Francisco,Loose garbage,trash,5
+2026-12-08,sunset-parkside,Sunset/Parkside,San Francisco,Bagged or boxed garbage,trash,5
+2026-12-08,sunset-parkside,Sunset/Parkside,San Francisco,Furniture,trash,5
+2026-12-08,sunset-parkside,Sunset/Parkside,San Francisco,Blocked driveway (tow requested),parking,3
+2026-12-08,tenderloin,Tenderloin,San Francisco,Loose garbage,trash,21
+2026-12-08,tenderloin,Tenderloin,San Francisco,Bagged or boxed garbage,trash,19
+2026-12-08,tenderloin,Tenderloin,San Francisco,Furniture,trash,7
+2026-12-08,tenderloin,Tenderloin,San Francisco,Overflowing city trash can,trash,6
+2026-12-08,tenderloin,Tenderloin,San Francisco,Excessive noise,noise,5
+2026-12-08,tenderloin,Tenderloin,San Francisco,Mattress,trash,4
+2026-12-08,tenderloin,Tenderloin,San Francisco,Illegal parking,parking,3
+2026-12-08,tenderloin,Tenderloin,San Francisco,Trash at a transit shelter,trash,3
+2026-12-08,visitacion-valley,Visitacion Valley,San Francisco,Parking on the sidewalk,parking,6
+2026-12-08,visitacion-valley,Visitacion Valley,San Francisco,Bagged or boxed garbage,trash,5
+2026-12-08,visitacion-valley,Visitacion Valley,San Francisco,Blocked driveway,parking,3
+2026-12-08,visitacion-valley,Visitacion Valley,San Francisco,Loose garbage,trash,3
+2026-12-08,visitacion-valley,Visitacion Valley,San Francisco,Furniture,trash,3
+2026-12-08,west-of-twin-peaks,West of Twin Peaks,San Francisco,Illegal parking,parking,4
+2026-12-08,west-of-twin-peaks,West of Twin Peaks,San Francisco,Damaging property: lifted sidewalk tree roots,trees,3
+2026-12-08,western-addition,Western Addition,San Francisco,Loose garbage,trash,8
+2026-12-08,western-addition,Western Addition,San Francisco,Bagged or boxed garbage,trash,6
+2026-12-08,western-addition,Western Addition,San Francisco,Construction private property,noise,4

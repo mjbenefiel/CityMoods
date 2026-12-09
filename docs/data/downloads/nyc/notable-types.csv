@@ -896,3 +896,37 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-06,Sunday,Dirty street or sidewalk,trash,160,142,1.13,top
 2026-12-06,Sunday,Noisy vehicle,noise,155,152,1.02,top
 2026-12-06,Sunday,Construction or other noise,noise,145,159,0.91,top
+2026-12-07,Monday,Janitor/super: no janitor available,other,33,3,10.15,spike
+2026-12-07,Monday,Garbage/recycling storage: accumulation,other,79,9,8.54,spike
+2026-12-07,Monday,Branch or limb has fallen down: blocking street,trees,29,4,7.73,spike
+2026-12-07,Monday,Entire tree has fallen down: blocking street,trees,30,4,7.06,spike
+2026-12-07,Monday,Door: lock broken or missing,other,48,8,5.82,spike
+2026-12-07,Monday,Branch cracked and will fall: hanging from other branches,trees,48,9,5.49,spike
+2026-12-07,Monday,Safety,other,75,14,5.17,spike
+2026-12-07,Monday,Damaged tree,trees,337,76,4.45,spike
+2026-12-07,Monday,Unsanitary Condition,other,626,144,4.35,spike
+2026-12-07,Monday,Water Leak,other,287,68,4.25,spike
+2026-12-07,Monday,Plumbing,housing,376,92,4.1,spike
+2026-12-07,Monday,Blocked hydrant,parking,509,524,0.97,top
+2026-12-07,Monday,Entire building: no heat,other,482,155,3.11,top
+2026-12-07,Monday,Banging/pounding (next door),noise,468,434,1.08,top
+2026-12-07,Monday,Posted parking sign violation,parking,423,668,0.63,top
+2026-12-07,Monday,Driveway fully blocked,parking,366,406,0.9,top
+2026-12-07,Monday,Abandoned car (with plates),parking,263,253,1.04,top
+2026-12-07,Monday,Blocked sidewalk,parking,259,298,0.87,top
+2026-12-07,Monday,Entire building: no heat and no hot water,other,253,70,3.61,top
+2026-12-07,Monday,Apartment only: no heat,other,235,90,2.62,top
+2026-12-07,Monday,Loud music/party (next door),noise,225,269,0.84,top
+2026-12-07,Monday,Mold,other,189,44,4.34,top
+2026-12-07,Monday,Driveway partly blocked,parking,188,168,1.12,top
+2026-12-07,Monday,Street light out,streets,181,170,1.06,top
+2026-12-07,Monday,Entire building: no hot water,other,137,29,4.72,top
+2026-12-07,Monday,Blocked crosswalk,parking,135,125,1.08,top
+2026-12-07,Monday,Illegal parking,parking,1802,2122,0.85,top
+2026-12-07,Monday,Heat/Hot Water,other,1298,388,3.35,top
+2026-12-07,Monday,Noisy neighbors,noise,785,792,0.99,top
+2026-12-07,Monday,Blocked driveway,parking,554,575,0.96,top
+2026-12-07,Monday,Paint/Plaster,other,335,86,3.91,top
+2026-12-07,Monday,Traffic signal problem,streets,269,143,1.88,top
+2026-12-07,Monday,Door/Window,other,269,70,3.86,top
+2026-12-07,Monday,Abandoned car,parking,263,253,1.04,top

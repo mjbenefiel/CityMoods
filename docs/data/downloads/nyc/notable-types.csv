@@ -930,3 +930,36 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-07,Monday,Traffic signal problem,streets,269,143,1.88,top
 2026-12-07,Monday,Door/Window,other,269,70,3.86,top
 2026-12-07,Monday,Abandoned car,parking,263,253,1.04,top
+2026-12-08,Tuesday,Apartment only: no hot water,other,71,16,4.3,spike
+2026-12-08,Tuesday,Entire building: no hot water,other,108,26,4.15,spike
+2026-12-08,Tuesday,Apartment only: no heat,other,464,112,4.12,spike
+2026-12-08,Tuesday,Pests,other,33,8,3.88,spike
+2026-12-08,Tuesday,Apartment only: no heat and no hot water,other,112,30,3.76,spike
+2026-12-08,Tuesday,Water supply: no water,housing,38,10,3.71,spike
+2026-12-08,Tuesday,Heat/Hot Water,other,1858,519,3.58,spike
+2026-12-08,Tuesday,General,other,218,68,3.18,spike
+2026-12-08,Tuesday,Electric,other,169,56,3.05,spike
+2026-12-08,Tuesday,Flooring/Stairs,other,140,46,3.03,spike
+2026-12-08,Tuesday,Unsanitary Condition,other,609,208,2.93,spike
+2026-12-08,Tuesday,Entire building: no heat,other,784,224,3.49,top
+2026-12-08,Tuesday,Blocked hydrant,parking,506,528,0.96,top
+2026-12-08,Tuesday,Posted parking sign violation,parking,480,620,0.77,top
+2026-12-08,Tuesday,Banging/pounding (next door),noise,437,455,0.96,top
+2026-12-08,Tuesday,Driveway fully blocked,parking,384,398,0.96,top
+2026-12-08,Tuesday,Entire building: no heat and no hot water,other,319,110,2.91,top
+2026-12-08,Tuesday,Blocked sidewalk,parking,278,297,0.94,top
+2026-12-08,Tuesday,Loud music/party (next door),noise,233,259,0.9,top
+2026-12-08,Tuesday,Abandoned car (with plates),parking,225,229,0.98,top
+2026-12-08,Tuesday,Mold,other,172,58,2.94,top
+2026-12-08,Tuesday,Street light out,streets,170,184,0.92,top
+2026-12-08,Tuesday,Driveway partly blocked,parking,165,162,1.02,top
+2026-12-08,Tuesday,Roaches,other,136,53,2.55,top
+2026-12-08,Tuesday,Blocked crosswalk,parking,135,128,1.05,top
+2026-12-08,Tuesday,Illegal parking,parking,1825,2097,0.87,top
+2026-12-08,Tuesday,Noisy neighbors,noise,770,804,0.96,top
+2026-12-08,Tuesday,Blocked driveway,parking,549,560,0.98,top
+2026-12-08,Tuesday,Plumbing,housing,341,129,2.65,top
+2026-12-08,Tuesday,Paint/Plaster,other,328,115,2.85,top
+2026-12-08,Tuesday,Construction or other noise,noise,241,260,0.93,top
+2026-12-08,Tuesday,Abandoned car,parking,225,229,0.98,top
+2026-12-08,Tuesday,Street noise,noise,209,222,0.94,top

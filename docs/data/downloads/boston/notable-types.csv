@@ -491,3 +491,15 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-12,Saturday,Missing or knocked-down sign,streets,9,6,1.38,top
 2026-12-12,Saturday,Traffic signal,streets,9,8,1.16,top
 2026-12-12,Saturday,Illegal dumping or disposal,trash,8,16,0.5,top
+2026-12-13,Sunday,Illegal parking,parking,166,148,1.12,top
+2026-12-13,Sunday,Litter and debris,trash,45,52,0.86,top
+2026-12-13,Sunday,Improper trash storage,trash,18,10,1.71,top
+2026-12-13,Sunday,Trash put out too early,trash,15,26,0.58,top
+2026-12-13,Sunday,Dead animal,critters,15,14,1.05,top
+2026-12-13,Sunday,Illegally blocked sidewalk,streets,15,6,2.31,top
+2026-12-13,Sunday,Rats,critters,11,18,0.62,top
+2026-12-13,Sunday,Street light outage,streets,11,15,0.73,top
+2026-12-13,Sunday,Wild animal,critters,9,10,0.88,top
+2026-12-13,Sunday,Domestic animal,critters,9,9,1.0,top
+2026-12-13,Sunday,Overflowing trash,trash,9,13,0.71,top
+2026-12-13,Sunday,Graffiti,trash,8,15,0.54,top

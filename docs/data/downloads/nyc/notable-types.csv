@@ -1135,3 +1135,37 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-13,Sunday,Dirty street or sidewalk,trash,175,148,1.19,top
 2026-12-13,Sunday,Construction or other noise,noise,168,153,1.1,top
 2026-12-13,Sunday,Plumbing,housing,160,96,1.67,top
+2026-12-14,Monday,Without license plate,parking,107,1,107.0,spike
+2026-12-14,Monday,Vehicle idling odor,other,51,11,4.53,spike
+2026-12-14,Monday,Flooded street,water,79,18,4.27,spike
+2026-12-14,Monday,Heavy flow: at wall or ceiling,other,236,64,3.72,spike
+2026-12-14,Monday,Water supply: no water,housing,66,20,3.3,spike
+2026-12-14,Monday,Slow leak: at wall or ceiling,other,166,62,2.66,spike
+2026-12-14,Monday,Water Leak,other,452,149,3.03,spike
+2026-12-14,Monday,Air Quality,other,64,29,2.21,spike
+2026-12-14,Monday,Sewer problem,water,262,120,2.18,spike
+2026-12-14,Monday,Electric,other,153,81,1.88,spike
+2026-12-14,Monday,Safety,other,69,39,1.78,spike
+2026-12-14,Monday,Blocked hydrant,parking,491,516,0.95,top
+2026-12-14,Monday,Posted parking sign violation,parking,473,587,0.81,top
+2026-12-14,Monday,Banging/pounding (next door),noise,439,446,0.98,top
+2026-12-14,Monday,Driveway fully blocked,parking,384,401,0.96,top
+2026-12-14,Monday,Entire building: no heat,other,285,274,1.04,top
+2026-12-14,Monday,Blocked sidewalk,parking,281,288,0.97,top
+2026-12-14,Monday,Loud music/party (next door),noise,274,258,1.06,top
+2026-12-14,Monday,Abandoned car (with plates),parking,245,255,0.96,top
+2026-12-14,Monday,Apartment only: no heat,other,216,148,1.46,top
+2026-12-14,Monday,Entire building: no heat and no hot water,other,216,133,1.62,top
+2026-12-14,Monday,Mold,other,195,104,1.87,top
+2026-12-14,Monday,Driveway partly blocked,parking,163,174,0.94,top
+2026-12-14,Monday,Street light out,streets,150,164,0.92,top
+2026-12-14,Monday,Illegal parking,parking,1797,2023,0.89,top
+2026-12-14,Monday,Heat/Hot Water,other,973,710,1.37,top
+2026-12-14,Monday,Noisy neighbors,noise,815,797,1.02,top
+2026-12-14,Monday,Unsanitary Condition,other,576,336,1.72,top
+2026-12-14,Monday,Blocked driveway,parking,547,576,0.95,top
+2026-12-14,Monday,Abandoned car,parking,352,256,1.38,top
+2026-12-14,Monday,Plumbing,housing,314,202,1.56,top
+2026-12-14,Monday,Paint/Plaster,other,312,185,1.69,top
+2026-12-14,Monday,Traffic signal problem,streets,240,186,1.29,top
+2026-12-14,Monday,Dirty street or sidewalk,trash,225,201,1.12,top

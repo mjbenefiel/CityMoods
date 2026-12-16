@@ -1099,3 +1099,39 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-12,Saturday,Plumbing,housing,180,110,1.64,top
 2026-12-12,Saturday,Dirty street or sidewalk,trash,137,134,1.03,top
 2026-12-12,Saturday,Paint/Plaster,other,127,72,1.77,top
+2026-12-13,Sunday,Cooking gas: shut-off,other,28,8,3.61,spike
+2026-12-13,Sunday,Ceiling: hole or cracked,other,28,9,3.2,spike
+2026-12-13,Sunday,Mice,other,72,30,2.38,spike
+2026-12-13,Sunday,Alarm that won't stop,noise,49,21,2.36,spike
+2026-12-13,Sunday,Roaches,other,66,32,2.08,spike
+2026-12-13,Sunday,Garbage/recycling storage: accumulation,other,35,17,2.06,spike
+2026-12-13,Sunday,Flooring/Stairs,other,58,20,2.83,spike
+2026-12-13,Sunday,General,other,93,41,2.28,spike
+2026-12-13,Sunday,Paint/Plaster,other,136,62,2.18,spike
+2026-12-13,Sunday,Unsanitary Condition,other,283,143,1.98,spike
+2026-12-13,Sunday,Door/Window,other,112,58,1.92,spike
+2026-12-13,Sunday,Loud music/party (next door),noise,738,720,1.02,top
+2026-12-13,Sunday,Blocked hydrant,parking,640,646,0.99,top
+2026-12-13,Sunday,Banging/pounding (next door),noise,525,569,0.92,top
+2026-12-13,Sunday,Entire building: no heat,other,450,276,1.63,top
+2026-12-13,Sunday,Driveway fully blocked,parking,396,404,0.98,top
+2026-12-13,Sunday,Posted parking sign violation,parking,376,566,0.66,top
+2026-12-13,Sunday,Loud music/party (on the street),noise,329,400,0.82,top
+2026-12-13,Sunday,Blocked sidewalk,parking,266,268,0.99,top
+2026-12-13,Sunday,Loud music/party (at a business),noise,250,229,1.09,top
+2026-12-13,Sunday,Entire building: no heat and no hot water,other,201,146,1.38,top
+2026-12-13,Sunday,Apartment only: no heat,other,200,130,1.54,top
+2026-12-13,Sunday,Driveway partly blocked,parking,148,134,1.1,top
+2026-12-13,Sunday,Commercial overnight parking,parking,130,136,0.96,top
+2026-12-13,Sunday,Abandoned car (with plates),parking,129,168,0.77,top
+2026-12-13,Sunday,Blocked crosswalk,parking,126,126,1.0,top
+2026-12-13,Sunday,Illegal parking,parking,1827,2042,0.89,top
+2026-12-13,Sunday,Noisy neighbors,noise,1396,1399,1.0,top
+2026-12-13,Sunday,Heat/Hot Water,other,1062,669,1.59,top
+2026-12-13,Sunday,Blocked driveway,parking,544,538,1.01,top
+2026-12-13,Sunday,Street noise,noise,449,498,0.9,top
+2026-12-13,Sunday,Noisy business,noise,288,273,1.05,top
+2026-12-13,Sunday,Abandoned car,parking,209,168,1.25,top
+2026-12-13,Sunday,Dirty street or sidewalk,trash,175,148,1.19,top
+2026-12-13,Sunday,Construction or other noise,noise,168,153,1.1,top
+2026-12-13,Sunday,Plumbing,housing,160,96,1.67,top

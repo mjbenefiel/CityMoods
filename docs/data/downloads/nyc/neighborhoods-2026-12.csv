@@ -10040,3 +10040,692 @@ date,neighborhood_id,neighborhood,borough,neighborhood_total,mood,requests
 2026-12-12,QN0203,Woodside,Queens,33,parking,17
 2026-12-12,QN0203,Woodside,Queens,33,noise,9
 2026-12-12,QN0203,Woodside,Queens,33,other,6
+2026-12-13,BX1104,Allerton,Bronx,59,other,33
+2026-12-13,BX1104,Allerton,Bronx,59,noise,14
+2026-12-13,BX1104,Allerton,Bronx,59,parking,6
+2026-12-13,BX1104,Allerton,Bronx,59,housing,3
+2026-12-13,SI0304,Annadale-Huguenot-Prince's Bay-Woodrow,Staten Island,14,parking,5
+2026-12-13,SI0303,Arden Heights-Rossville,Staten Island,21,parking,19
+2026-12-13,QN0103,Astoria (Central),Queens,142,parking,58
+2026-12-13,QN0103,Astoria (Central),Queens,142,other,55
+2026-12-13,QN0103,Astoria (Central),Queens,142,noise,21
+2026-12-13,QN0103,Astoria (Central),Queens,142,housing,3
+2026-12-13,QN0104,Astoria (East)-Woodside (North),Queens,57,parking,30
+2026-12-13,QN0104,Astoria (East)-Woodside (North),Queens,57,other,14
+2026-12-13,QN0104,Astoria (East)-Woodside (North),Queens,57,noise,11
+2026-12-13,QN0101,Astoria (North)-Ditmars-Steinway,Queens,50,parking,26
+2026-12-13,QN0101,Astoria (North)-Ditmars-Steinway,Queens,50,noise,9
+2026-12-13,QN0101,Astoria (North)-Ditmars-Steinway,Queens,50,other,8
+2026-12-13,QN0101,Astoria (North)-Ditmars-Steinway,Queens,50,streets,5
+2026-12-13,QN1101,Auburndale,Queens,21,parking,9
+2026-12-13,QN1101,Auburndale,Queens,21,other,5
+2026-12-13,QN1203,Baisley Park,Queens,34,parking,18
+2026-12-13,QN1203,Baisley Park,Queens,34,housing,5
+2026-12-13,QN1203,Baisley Park,Queens,34,noise,4
+2026-12-13,QN1203,Baisley Park,Queens,34,other,3
+2026-12-13,BK1102,Bath Beach,Brooklyn,31,parking,24
+2026-12-13,BK1001,Bay Ridge,Brooklyn,119,parking,60
+2026-12-13,BK1001,Bay Ridge,Brooklyn,119,other,29
+2026-12-13,BK1001,Bay Ridge,Brooklyn,119,noise,10
+2026-12-13,BK1001,Bay Ridge,Brooklyn,119,housing,6
+2026-12-13,BK1001,Bay Ridge,Brooklyn,119,trash,5
+2026-12-13,BK1001,Bay Ridge,Brooklyn,119,streets,4
+2026-12-13,BK1001,Bay Ridge,Brooklyn,119,water,3
+2026-12-13,QN0703,Bay Terrace-Clearview,Queens,9,parking,5
+2026-12-13,QN1102,Bayside,Queens,22,parking,12
+2026-12-13,QN1102,Bayside,Queens,22,noise,3
+2026-12-13,QN1102,Bayside,Queens,22,streets,3
+2026-12-13,BX0702,Bedford Park,Bronx,101,other,57
+2026-12-13,BX0702,Bedford Park,Bronx,101,noise,24
+2026-12-13,BX0702,Bedford Park,Bronx,101,parking,10
+2026-12-13,BX0702,Bedford Park,Bronx,101,housing,8
+2026-12-13,BK0302,Bedford-Stuyvesant (East),Brooklyn,70,noise,32
+2026-12-13,BK0302,Bedford-Stuyvesant (East),Brooklyn,70,other,16
+2026-12-13,BK0302,Bedford-Stuyvesant (East),Brooklyn,70,parking,12
+2026-12-13,BK0302,Bedford-Stuyvesant (East),Brooklyn,70,trash,3
+2026-12-13,BK0301,Bedford-Stuyvesant (West),Brooklyn,83,other,27
+2026-12-13,BK0301,Bedford-Stuyvesant (West),Brooklyn,83,parking,21
+2026-12-13,BK0301,Bedford-Stuyvesant (West),Brooklyn,83,noise,14
+2026-12-13,BK0301,Bedford-Stuyvesant (West),Brooklyn,83,housing,7
+2026-12-13,BK0301,Bedford-Stuyvesant (West),Brooklyn,83,trash,4
+2026-12-13,BK0301,Bedford-Stuyvesant (West),Brooklyn,83,streets,4
+2026-12-13,QN1302,Bellerose,Queens,16,parking,10
+2026-12-13,QN1302,Bellerose,Queens,16,noise,5
+2026-12-13,BX0603,Belmont,Bronx,63,other,41
+2026-12-13,BX0603,Belmont,Bronx,63,noise,14
+2026-12-13,BX0603,Belmont,Bronx,63,housing,3
+2026-12-13,BX0603,Belmont,Bronx,63,parking,3
+2026-12-13,BK1101,Bensonhurst,Brooklyn,175,parking,89
+2026-12-13,BK1101,Bensonhurst,Brooklyn,175,noise,36
+2026-12-13,BK1101,Bensonhurst,Brooklyn,175,other,35
+2026-12-13,BK1101,Bensonhurst,Brooklyn,175,trash,8
+2026-12-13,BK1202,Borough Park,Brooklyn,47,parking,16
+2026-12-13,BK1202,Borough Park,Brooklyn,47,other,10
+2026-12-13,BK1202,Borough Park,Brooklyn,47,noise,5
+2026-12-13,BK1202,Borough Park,Brooklyn,47,housing,5
+2026-12-13,BK1202,Borough Park,Brooklyn,47,streets,5
+2026-12-13,BK1202,Borough Park,Brooklyn,47,critters,4
+2026-12-13,QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,16,other,9
+2026-12-13,QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,16,noise,3
+2026-12-13,BK1303,Brighton Beach,Brooklyn,12,other,6
+2026-12-13,BK1303,Brighton Beach,Brooklyn,12,parking,3
+2026-12-13,BK0201,Brooklyn Heights,Brooklyn,27,noise,13
+2026-12-13,BK0201,Brooklyn Heights,Brooklyn,27,parking,10
+2026-12-13,BK0201,Brooklyn Heights,Brooklyn,27,trash,3
+2026-12-13,BK1602,Brownsville,Brooklyn,38,noise,18
+2026-12-13,BK1602,Brownsville,Brooklyn,38,other,10
+2026-12-13,BK1602,Brownsville,Brooklyn,38,parking,7
+2026-12-13,BK0402,Bushwick (East),Brooklyn,71,noise,22
+2026-12-13,BK0402,Bushwick (East),Brooklyn,71,other,17
+2026-12-13,BK0402,Bushwick (East),Brooklyn,71,parking,14
+2026-12-13,BK0402,Bushwick (East),Brooklyn,71,trash,11
+2026-12-13,BK0401,Bushwick (West),Brooklyn,73,noise,29
+2026-12-13,BK0401,Bushwick (West),Brooklyn,73,parking,21
+2026-12-13,BK0401,Bushwick (West),Brooklyn,73,other,12
+2026-12-13,BK0401,Bushwick (West),Brooklyn,73,trash,4
+2026-12-13,BK0401,Bushwick (West),Brooklyn,73,housing,3
+2026-12-13,QN0271,Calvary & Mount Zion Cemeteries,Queens,6,parking,6
+2026-12-13,QN1304,Cambria Heights,Queens,16,parking,6
+2026-12-13,QN1304,Cambria Heights,Queens,16,other,3
+2026-12-13,QN1304,Cambria Heights,Queens,16,trash,3
+2026-12-13,BK1803,Canarsie,Brooklyn,25,parking,9
+2026-12-13,BK1803,Canarsie,Brooklyn,25,noise,8
+2026-12-13,BK1803,Canarsie,Brooklyn,25,other,4
+2026-12-13,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,72,parking,28
+2026-12-13,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,72,noise,17
+2026-12-13,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,72,other,17
+2026-12-13,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,72,critters,3
+2026-12-13,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,72,housing,3
+2026-12-13,BX0903,Castle Hill-Unionport,Bronx,23,noise,13
+2026-12-13,BX0903,Castle Hill-Unionport,Bronx,23,parking,5
+2026-12-13,BX0903,Castle Hill-Unionport,Bronx,23,other,3
+2026-12-13,MN6491,Central Park,Manhattan,6,streets,3
+2026-12-13,MN0401,Chelsea-Hudson Yards,Manhattan,66,other,27
+2026-12-13,MN0401,Chelsea-Hudson Yards,Manhattan,66,noise,17
+2026-12-13,MN0401,Chelsea-Hudson Yards,Manhattan,66,parking,7
+2026-12-13,MN0401,Chelsea-Hudson Yards,Manhattan,66,streets,5
+2026-12-13,MN0401,Chelsea-Hudson Yards,Manhattan,66,water,5
+2026-12-13,MN0401,Chelsea-Hudson Yards,Manhattan,66,trash,3
+2026-12-13,MN0301,Chinatown-Two Bridges,Manhattan,30,noise,11
+2026-12-13,MN0301,Chinatown-Two Bridges,Manhattan,30,other,11
+2026-12-13,MN0301,Chinatown-Two Bridges,Manhattan,30,parking,5
+2026-12-13,BX0302,Claremont Village-Claremont (East),Bronx,19,noise,10
+2026-12-13,BX0302,Claremont Village-Claremont (East),Bronx,19,other,6
+2026-12-13,BX0302,Claremont Village-Claremont (East),Bronx,19,parking,3
+2026-12-13,BK0204,Clinton Hill,Brooklyn,33,parking,21
+2026-12-13,BK0204,Clinton Hill,Brooklyn,33,noise,6
+2026-12-13,BX1004,Co-op City,Bronx,8,streets,4
+2026-12-13,QN0701,College Point,Queens,28,parking,17
+2026-12-13,QN0701,College Point,Queens,28,other,5
+2026-12-13,QN0701,College Point,Queens,28,noise,3
+2026-12-13,BX0401,Concourse-Concourse Village,Bronx,92,noise,42
+2026-12-13,BX0401,Concourse-Concourse Village,Bronx,92,other,40
+2026-12-13,BX0401,Concourse-Concourse Village,Bronx,92,housing,4
+2026-12-13,BX0401,Concourse-Concourse Village,Bronx,92,trash,3
+2026-12-13,BX0401,Concourse-Concourse Village,Bronx,92,parking,3
+2026-12-13,BK1302,Coney Island-Sea Gate,Brooklyn,53,other,21
+2026-12-13,BK1302,Coney Island-Sea Gate,Brooklyn,53,parking,18
+2026-12-13,BK1302,Coney Island-Sea Gate,Brooklyn,53,noise,9
+2026-12-13,BK1302,Coney Island-Sea Gate,Brooklyn,53,housing,3
+2026-12-13,QN0402,Corona,Queens,41,parking,27
+2026-12-13,QN0402,Corona,Queens,41,other,5
+2026-12-13,QN0402,Corona,Queens,41,noise,5
+2026-12-13,BX0303,Crotona Park East,Bronx,67,other,34
+2026-12-13,BX0303,Crotona Park East,Bronx,67,noise,18
+2026-12-13,BX0303,Crotona Park East,Bronx,67,housing,7
+2026-12-13,BX0303,Crotona Park East,Bronx,67,parking,4
+2026-12-13,BX0303,Crotona Park East,Bronx,67,trash,3
+2026-12-13,BK0802,Crown Heights (North),Brooklyn,103,other,53
+2026-12-13,BK0802,Crown Heights (North),Brooklyn,103,noise,21
+2026-12-13,BK0802,Crown Heights (North),Brooklyn,103,parking,16
+2026-12-13,BK0802,Crown Heights (North),Brooklyn,103,housing,5
+2026-12-13,BK0802,Crown Heights (North),Brooklyn,103,trash,3
+2026-12-13,BK0802,Crown Heights (North),Brooklyn,103,water,3
+2026-12-13,BK0901,Crown Heights (South),Brooklyn,48,other,18
+2026-12-13,BK0901,Crown Heights (South),Brooklyn,48,noise,15
+2026-12-13,BK0901,Crown Heights (South),Brooklyn,48,trash,6
+2026-12-13,BK0901,Crown Heights (South),Brooklyn,48,housing,5
+2026-12-13,BK0501,Cypress Hills,Brooklyn,41,parking,19
+2026-12-13,BK0501,Cypress Hills,Brooklyn,41,noise,10
+2026-12-13,BK0501,Cypress Hills,Brooklyn,41,other,4
+2026-12-13,BK0501,Cypress Hills,Brooklyn,41,streets,4
+2026-12-13,BK0501,Cypress Hills,Brooklyn,41,trash,3
+2026-12-13,QN1103,Douglaston-Little Neck,Queens,11,parking,6
+2026-12-13,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,41,parking,18
+2026-12-13,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,41,noise,17
+2026-12-13,BK1002,Dyker Heights,Brooklyn,37,parking,25
+2026-12-13,BK1002,Dyker Heights,Brooklyn,37,noise,4
+2026-12-13,BK1002,Dyker Heights,Brooklyn,37,other,4
+2026-12-13,QN0302,East Elmhurst,Queens,39,parking,20
+2026-12-13,QN0302,East Elmhurst,Queens,39,other,12
+2026-12-13,QN0302,East Elmhurst,Queens,39,noise,7
+2026-12-13,BK1701,East Flatbush-Erasmus,Brooklyn,107,other,45
+2026-12-13,BK1701,East Flatbush-Erasmus,Brooklyn,107,noise,28
+2026-12-13,BK1701,East Flatbush-Erasmus,Brooklyn,107,parking,22
+2026-12-13,BK1701,East Flatbush-Erasmus,Brooklyn,107,housing,6
+2026-12-13,BK1701,East Flatbush-Erasmus,Brooklyn,107,critters,3
+2026-12-13,BK1702,East Flatbush-Farragut,Brooklyn,36,noise,12
+2026-12-13,BK1702,East Flatbush-Farragut,Brooklyn,36,parking,8
+2026-12-13,BK1702,East Flatbush-Farragut,Brooklyn,36,other,7
+2026-12-13,BK1702,East Flatbush-Farragut,Brooklyn,36,trash,3
+2026-12-13,BK1704,East Flatbush-Remsen Village,Brooklyn,42,other,17
+2026-12-13,BK1704,East Flatbush-Remsen Village,Brooklyn,42,parking,13
+2026-12-13,BK1704,East Flatbush-Remsen Village,Brooklyn,42,noise,6
+2026-12-13,BK1704,East Flatbush-Remsen Village,Brooklyn,42,streets,5
+2026-12-13,BK1703,East Flatbush-Rugby,Brooklyn,31,other,12
+2026-12-13,BK1703,East Flatbush-Rugby,Brooklyn,31,parking,9
+2026-12-13,BK1703,East Flatbush-Rugby,Brooklyn,31,noise,5
+2026-12-13,QN0705,East Flushing,Queens,54,housing,12
+2026-12-13,QN0705,East Flushing,Queens,54,trash,11
+2026-12-13,QN0705,East Flushing,Queens,54,parking,10
+2026-12-13,QN0705,East Flushing,Queens,54,noise,9
+2026-12-13,QN0705,East Flushing,Queens,54,streets,9
+2026-12-13,MN1102,East Harlem (North),Manhattan,73,other,35
+2026-12-13,MN1102,East Harlem (North),Manhattan,73,noise,24
+2026-12-13,MN1102,East Harlem (North),Manhattan,73,parking,5
+2026-12-13,MN1102,East Harlem (North),Manhattan,73,streets,3
+2026-12-13,MN1102,East Harlem (North),Manhattan,73,critters,3
+2026-12-13,MN1101,East Harlem (South),Manhattan,51,other,22
+2026-12-13,MN1101,East Harlem (South),Manhattan,51,noise,18
+2026-12-13,MN1101,East Harlem (South),Manhattan,51,trash,5
+2026-12-13,MN1101,East Harlem (South),Manhattan,51,critters,3
+2026-12-13,MN1101,East Harlem (South),Manhattan,51,parking,3
+2026-12-13,MN0604,East Midtown-Turtle Bay,Manhattan,26,other,10
+2026-12-13,MN0604,East Midtown-Turtle Bay,Manhattan,26,noise,7
+2026-12-13,MN0604,East Midtown-Turtle Bay,Manhattan,26,parking,5
+2026-12-13,BK0502,East New York (North),Brooklyn,33,other,12
+2026-12-13,BK0502,East New York (North),Brooklyn,33,parking,7
+2026-12-13,BK0502,East New York (North),Brooklyn,33,trash,5
+2026-12-13,BK0502,East New York (North),Brooklyn,33,noise,4
+2026-12-13,BK0505,East New York-City Line,Brooklyn,24,parking,8
+2026-12-13,BK0505,East New York-City Line,Brooklyn,24,other,5
+2026-12-13,BK0505,East New York-City Line,Brooklyn,24,housing,4
+2026-12-13,BK0505,East New York-City Line,Brooklyn,24,noise,3
+2026-12-13,BK0503,East New York-New Lots,Brooklyn,39,other,23
+2026-12-13,BK0503,East New York-New Lots,Brooklyn,39,parking,8
+2026-12-13,BK0503,East New York-New Lots,Brooklyn,39,noise,5
+2026-12-13,MN0303,East Village,Manhattan,101,other,43
+2026-12-13,MN0303,East Village,Manhattan,101,noise,33
+2026-12-13,MN0303,East Village,Manhattan,101,parking,9
+2026-12-13,MN0303,East Village,Manhattan,101,housing,5
+2026-12-13,MN0303,East Village,Manhattan,101,trash,5
+2026-12-13,MN0303,East Village,Manhattan,101,critters,4
+2026-12-13,BK0104,East Williamsburg,Brooklyn,78,noise,41
+2026-12-13,BK0104,East Williamsburg,Brooklyn,78,other,14
+2026-12-13,BK0104,East Williamsburg,Brooklyn,78,parking,10
+2026-12-13,BK0104,East Williamsburg,Brooklyn,78,trash,8
+2026-12-13,BK0104,East Williamsburg,Brooklyn,78,critters,3
+2026-12-13,BX1202,Eastchester-Edenwald-Baychester,Bronx,40,parking,15
+2026-12-13,BX1202,Eastchester-Edenwald-Baychester,Bronx,40,other,12
+2026-12-13,BX1202,Eastchester-Edenwald-Baychester,Bronx,40,noise,8
+2026-12-13,BX1202,Eastchester-Edenwald-Baychester,Bronx,40,housing,4
+2026-12-13,QN0401,Elmhurst,Queens,69,parking,32
+2026-12-13,QN0401,Elmhurst,Queens,69,other,19
+2026-12-13,QN0401,Elmhurst,Queens,69,noise,12
+2026-12-13,QN0401,Elmhurst,Queens,69,housing,3
+2026-12-13,QN1401,Far Rockaway-Bayswater,Queens,37,other,11
+2026-12-13,QN1401,Far Rockaway-Bayswater,Queens,37,noise,11
+2026-12-13,QN1401,Far Rockaway-Bayswater,Queens,37,parking,5
+2026-12-13,QN1401,Far Rockaway-Bayswater,Queens,37,housing,3
+2026-12-13,MN0101,Financial District-Battery Park City,Manhattan,45,noise,17
+2026-12-13,MN0101,Financial District-Battery Park City,Manhattan,45,other,16
+2026-12-13,MN0101,Financial District-Battery Park City,Manhattan,45,parking,6
+2026-12-13,MN0101,Financial District-Battery Park City,Manhattan,45,housing,3
+2026-12-13,BK1401,Flatbush,Brooklyn,102,noise,38
+2026-12-13,BK1401,Flatbush,Brooklyn,102,parking,32
+2026-12-13,BK1401,Flatbush,Brooklyn,102,other,22
+2026-12-13,BK1401,Flatbush,Brooklyn,102,trash,4
+2026-12-13,BK1401,Flatbush,Brooklyn,102,housing,3
+2026-12-13,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,44,other,18
+2026-12-13,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,44,parking,16
+2026-12-13,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,44,noise,5
+2026-12-13,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,44,trash,4
+2026-12-13,BK1801,Flatlands,Brooklyn,43,parking,21
+2026-12-13,BK1801,Flatlands,Brooklyn,43,noise,13
+2026-12-13,BK1801,Flatlands,Brooklyn,43,other,3
+2026-12-13,QN8191,Flushing Meadows-Corona Park,Queens,10,noise,4
+2026-12-13,QN8191,Flushing Meadows-Corona Park,Queens,10,other,4
+2026-12-13,QN0707,Flushing-Willets Point,Queens,36,noise,15
+2026-12-13,QN0707,Flushing-Willets Point,Queens,36,other,9
+2026-12-13,QN0707,Flushing-Willets Point,Queens,36,parking,7
+2026-12-13,QN0707,Flushing-Willets Point,Queens,36,streets,4
+2026-12-13,BX0503,Fordham Heights,Bronx,57,other,26
+2026-12-13,BX0503,Fordham Heights,Bronx,57,noise,20
+2026-12-13,BX0503,Fordham Heights,Bronx,57,housing,3
+2026-12-13,QN0602,Forest Hills,Queens,65,other,23
+2026-12-13,QN0602,Forest Hills,Queens,65,parking,22
+2026-12-13,QN0602,Forest Hills,Queens,65,noise,15
+2026-12-13,QN0602,Forest Hills,Queens,65,streets,3
+2026-12-13,BK0203,Fort Greene,Brooklyn,54,parking,24
+2026-12-13,BK0203,Fort Greene,Brooklyn,54,other,12
+2026-12-13,BK0203,Fort Greene,Brooklyn,54,noise,11
+2026-12-13,QN0803,Fresh Meadows-Utopia,Queens,9,noise,4
+2026-12-13,QN1301,Glen Oaks-Floral Park-New Hyde Park,Queens,12,parking,3
+2026-12-13,QN1301,Glen Oaks-Floral Park-New Hyde Park,Queens,12,water,3
+2026-12-13,QN0503,Glendale,Queens,37,parking,22
+2026-12-13,QN0503,Glendale,Queens,37,noise,8
+2026-12-13,QN0503,Glendale,Queens,37,other,3
+2026-12-13,MN0602,Gramercy,Manhattan,49,other,28
+2026-12-13,MN0602,Gramercy,Manhattan,49,noise,13
+2026-12-13,MN0602,Gramercy,Manhattan,49,streets,3
+2026-12-13,MN0602,Gramercy,Manhattan,49,trash,3
+2026-12-13,SI0201,Grasmere-Arrochar-South Beach-Dongan Hills,Staten Island,24,parking,11
+2026-12-13,SI0201,Grasmere-Arrochar-South Beach-Dongan Hills,Staten Island,24,noise,8
+2026-12-13,BK1501,Gravesend (East)-Homecrest,Brooklyn,72,parking,35
+2026-12-13,BK1501,Gravesend (East)-Homecrest,Brooklyn,72,noise,21
+2026-12-13,BK1501,Gravesend (East)-Homecrest,Brooklyn,72,other,6
+2026-12-13,BK1501,Gravesend (East)-Homecrest,Brooklyn,72,trash,4
+2026-12-13,BK1501,Gravesend (East)-Homecrest,Brooklyn,72,streets,3
+2026-12-13,BK1301,Gravesend (South),Brooklyn,34,parking,21
+2026-12-13,BK1301,Gravesend (South),Brooklyn,34,noise,6
+2026-12-13,BK1301,Gravesend (South),Brooklyn,34,other,3
+2026-12-13,BK1103,Gravesend (West),Brooklyn,38,parking,16
+2026-12-13,BK1103,Gravesend (West),Brooklyn,38,noise,6
+2026-12-13,BK1103,Gravesend (West),Brooklyn,38,trash,5
+2026-12-13,BK1103,Gravesend (West),Brooklyn,38,other,4
+2026-12-13,BK1103,Gravesend (West),Brooklyn,38,critters,3
+2026-12-13,SI0302,Great Kills-Eltingville,Staten Island,20,parking,7
+2026-12-13,SI0302,Great Kills-Eltingville,Staten Island,20,trash,5
+2026-12-13,BK0101,Greenpoint,Brooklyn,84,parking,45
+2026-12-13,BK0101,Greenpoint,Brooklyn,84,noise,15
+2026-12-13,BK0101,Greenpoint,Brooklyn,84,other,11
+2026-12-13,BK0101,Greenpoint,Brooklyn,84,trash,5
+2026-12-13,BK0101,Greenpoint,Brooklyn,84,critters,3
+2026-12-13,BK0101,Greenpoint,Brooklyn,84,streets,3
+2026-12-13,MN0202,Greenwich Village,Manhattan,31,other,15
+2026-12-13,MN0202,Greenwich Village,Manhattan,31,noise,8
+2026-12-13,MN0202,Greenwich Village,Manhattan,31,trash,3
+2026-12-13,MN0903,Hamilton Heights-Sugar Hill,Manhattan,102,other,53
+2026-12-13,MN0903,Hamilton Heights-Sugar Hill,Manhattan,102,noise,31
+2026-12-13,MN0903,Hamilton Heights-Sugar Hill,Manhattan,102,parking,7
+2026-12-13,MN0903,Hamilton Heights-Sugar Hill,Manhattan,102,trash,5
+2026-12-13,MN1002,Harlem (North),Manhattan,102,other,43
+2026-12-13,MN1002,Harlem (North),Manhattan,102,noise,30
+2026-12-13,MN1002,Harlem (North),Manhattan,102,parking,14
+2026-12-13,MN1002,Harlem (North),Manhattan,102,trash,6
+2026-12-13,MN1002,Harlem (North),Manhattan,102,housing,5
+2026-12-13,MN1001,Harlem (South),Manhattan,123,other,60
+2026-12-13,MN1001,Harlem (South),Manhattan,123,noise,24
+2026-12-13,MN1001,Harlem (South),Manhattan,123,parking,19
+2026-12-13,MN1001,Harlem (South),Manhattan,123,housing,8
+2026-12-13,MN1001,Harlem (South),Manhattan,123,streets,5
+2026-12-13,MN1001,Harlem (South),Manhattan,123,trash,5
+2026-12-13,MN0402,Hell's Kitchen,Manhattan,82,other,25
+2026-12-13,MN0402,Hell's Kitchen,Manhattan,82,noise,22
+2026-12-13,MN0402,Hell's Kitchen,Manhattan,82,parking,19
+2026-12-13,MN0402,Hell's Kitchen,Manhattan,82,streets,7
+2026-12-13,MN0402,Hell's Kitchen,Manhattan,82,trash,6
+2026-12-13,MN0402,Hell's Kitchen,Manhattan,82,housing,3
+2026-12-13,BX0402,Highbridge,Bronx,64,other,34
+2026-12-13,BX0402,Highbridge,Bronx,64,noise,20
+2026-12-13,BX0402,Highbridge,Bronx,64,parking,4
+2026-12-13,BX0402,Highbridge,Bronx,64,housing,4
+2026-12-13,MN1291,Highbridge Park,Manhattan,8,noise,6
+2026-12-13,QN1206,Hollis,Queens,22,parking,10
+2026-12-13,QN1206,Hollis,Queens,22,other,5
+2026-12-13,QN1206,Hollis,Queens,22,trash,3
+2026-12-13,QN1003,Howard Beach-Lindenwood,Queens,14,parking,10
+2026-12-13,BX0201,Hunts Point,Bronx,21,other,9
+2026-12-13,BX0201,Hunts Point,Bronx,21,noise,8
+2026-12-13,MN1203,Inwood,Manhattan,100,noise,76
+2026-12-13,MN1203,Inwood,Manhattan,100,other,12
+2026-12-13,MN1203,Inwood,Manhattan,100,parking,5
+2026-12-13,QN0301,Jackson Heights,Queens,117,other,35
+2026-12-13,QN0301,Jackson Heights,Queens,117,noise,34
+2026-12-13,QN0301,Jackson Heights,Queens,117,parking,34
+2026-12-13,QN0301,Jackson Heights,Queens,117,trash,8
+2026-12-13,QN0301,Jackson Heights,Queens,117,streets,3
+2026-12-13,QN1201,Jamaica,Queens,68,noise,29
+2026-12-13,QN1201,Jamaica,Queens,68,parking,14
+2026-12-13,QN1201,Jamaica,Queens,68,other,14
+2026-12-13,QN1201,Jamaica,Queens,68,streets,4
+2026-12-13,QN1201,Jamaica,Queens,68,trash,3
+2026-12-13,QN0804,Jamaica Estates-Holliswood,Queens,10,parking,5
+2026-12-13,QN0805,Jamaica Hills-Briarwood,Queens,37,parking,15
+2026-12-13,QN0805,Jamaica Hills-Briarwood,Queens,37,noise,11
+2026-12-13,QN0805,Jamaica Hills-Briarwood,Queens,37,other,6
+2026-12-13,QN0805,Jamaica Hills-Briarwood,Queens,37,housing,3
+2026-12-13,QN8381,John F. Kennedy International Airport,Queens,18,other,18
+2026-12-13,BK1203,Kensington,Brooklyn,45,parking,15
+2026-12-13,BK1203,Kensington,Brooklyn,45,other,9
+2026-12-13,BK1203,Kensington,Brooklyn,45,trash,8
+2026-12-13,BK1203,Kensington,Brooklyn,45,noise,7
+2026-12-13,BK1203,Kensington,Brooklyn,45,housing,3
+2026-12-13,QN0901,Kew Gardens,Queens,24,noise,10
+2026-12-13,QN0901,Kew Gardens,Queens,24,parking,4
+2026-12-13,QN0901,Kew Gardens,Queens,24,other,3
+2026-12-13,QN0901,Kew Gardens,Queens,24,trash,3
+2026-12-13,QN0801,Kew Gardens Hills,Queens,22,noise,6
+2026-12-13,QN0801,Kew Gardens Hills,Queens,22,parking,4
+2026-12-13,QN0801,Kew Gardens Hills,Queens,22,trash,4
+2026-12-13,QN0801,Kew Gardens Hills,Queens,22,other,3
+2026-12-13,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,75,parking,34
+2026-12-13,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,75,noise,21
+2026-12-13,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,75,other,14
+2026-12-13,BX0802,Kingsbridge-Marble Hill,Bronx,32,parking,14
+2026-12-13,BX0802,Kingsbridge-Marble Hill,Bronx,32,other,11
+2026-12-13,BX0802,Kingsbridge-Marble Hill,Bronx,32,noise,5
+2026-12-13,QN8081,LaGuardia Airport,Queens,6,other,6
+2026-12-13,QN0201,Long Island City-Hunters Point,Queens,55,parking,29
+2026-12-13,QN0201,Long Island City-Hunters Point,Queens,55,noise,12
+2026-12-13,QN0201,Long Island City-Hunters Point,Queens,55,other,5
+2026-12-13,QN0201,Long Island City-Hunters Point,Queens,55,housing,4
+2026-12-13,BX0202,Longwood,Bronx,38,other,20
+2026-12-13,BX0202,Longwood,Bronx,38,noise,15
+2026-12-13,MN0302,Lower East Side,Manhattan,81,noise,31
+2026-12-13,MN0302,Lower East Side,Manhattan,81,streets,28
+2026-12-13,MN0302,Lower East Side,Manhattan,81,other,11
+2026-12-13,MN0302,Lower East Side,Manhattan,81,parking,6
+2026-12-13,BK1502,Madison,Brooklyn,37,parking,17
+2026-12-13,BK1502,Madison,Brooklyn,37,other,10
+2026-12-13,BK1502,Madison,Brooklyn,37,noise,6
+2026-12-13,MN0902,Manhattanville-West Harlem,Manhattan,47,other,22
+2026-12-13,MN0902,Manhattanville-West Harlem,Manhattan,47,noise,12
+2026-12-13,MN0902,Manhattanville-West Harlem,Manhattan,47,parking,6
+2026-12-13,MN0902,Manhattanville-West Harlem,Manhattan,47,trash,4
+2026-12-13,MN0902,Manhattanville-West Harlem,Manhattan,47,housing,3
+2026-12-13,BK1204,Mapleton-Midwood (West),Brooklyn,29,parking,17
+2026-12-13,BK1204,Mapleton-Midwood (West),Brooklyn,29,trash,4
+2026-12-13,BK1204,Mapleton-Midwood (West),Brooklyn,29,other,3
+2026-12-13,BK1204,Mapleton-Midwood (West),Brooklyn,29,noise,3
+2026-12-13,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,23,parking,12
+2026-12-13,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,23,other,6
+2026-12-13,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,23,noise,3
+2026-12-13,SI0107,Mariner's Harbor-Arlington-Graniteville,Staten Island,16,water,5
+2026-12-13,SI0107,Mariner's Harbor-Arlington-Graniteville,Staten Island,16,other,4
+2026-12-13,QN0501,Maspeth,Queens,48,parking,36
+2026-12-13,QN0501,Maspeth,Queens,48,noise,5
+2026-12-13,BX0102,Melrose,Bronx,47,other,20
+2026-12-13,BX0102,Melrose,Bronx,47,parking,10
+2026-12-13,BX0102,Melrose,Bronx,47,noise,10
+2026-12-13,QN0504,Middle Village,Queens,19,parking,9
+2026-12-13,QN0504,Middle Village,Queens,19,water,3
+2026-12-13,MN0501,Midtown South-Flatiron-Union Square,Manhattan,70,other,46
+2026-12-13,MN0501,Midtown South-Flatiron-Union Square,Manhattan,70,trash,9
+2026-12-13,MN0501,Midtown South-Flatiron-Union Square,Manhattan,70,noise,7
+2026-12-13,MN0501,Midtown South-Flatiron-Union Square,Manhattan,70,parking,6
+2026-12-13,MN0502,Midtown-Times Square,Manhattan,102,other,43
+2026-12-13,MN0502,Midtown-Times Square,Manhattan,102,noise,24
+2026-12-13,MN0502,Midtown-Times Square,Manhattan,102,parking,24
+2026-12-13,MN0502,Midtown-Times Square,Manhattan,102,trash,4
+2026-12-13,MN0502,Midtown-Times Square,Manhattan,102,streets,4
+2026-12-13,BK1403,Midwood,Brooklyn,63,other,27
+2026-12-13,BK1403,Midwood,Brooklyn,63,parking,17
+2026-12-13,BK1403,Midwood,Brooklyn,63,housing,9
+2026-12-13,BK1403,Midwood,Brooklyn,63,noise,5
+2026-12-13,MN0901,Morningside Heights,Manhattan,25,other,15
+2026-12-13,MN0901,Morningside Heights,Manhattan,25,parking,3
+2026-12-13,BX1102,Morris Park,Bronx,27,parking,18
+2026-12-13,BX1102,Morris Park,Bronx,27,other,4
+2026-12-13,BX1102,Morris Park,Bronx,27,noise,4
+2026-12-13,BX0301,Morrisania,Bronx,48,other,29
+2026-12-13,BX0301,Morrisania,Bronx,48,noise,12
+2026-12-13,BX0301,Morrisania,Bronx,48,parking,5
+2026-12-13,BX0101,Mott Haven-Port Morris,Bronx,60,other,25
+2026-12-13,BX0101,Mott Haven-Port Morris,Bronx,60,noise,19
+2026-12-13,BX0101,Mott Haven-Port Morris,Bronx,60,parking,5
+2026-12-13,BX0101,Mott Haven-Port Morris,Bronx,60,housing,5
+2026-12-13,BX0101,Mott Haven-Port Morris,Bronx,60,trash,3
+2026-12-13,BX0403,Mount Eden-Claremont (West),Bronx,57,other,25
+2026-12-13,BX0403,Mount Eden-Claremont (West),Bronx,57,parking,14
+2026-12-13,BX0403,Mount Eden-Claremont (West),Bronx,57,noise,6
+2026-12-13,BX0403,Mount Eden-Claremont (West),Bronx,57,housing,6
+2026-12-13,BX0403,Mount Eden-Claremont (West),Bronx,57,trash,4
+2026-12-13,BX0502,Mount Hope,Bronx,147,noise,66
+2026-12-13,BX0502,Mount Hope,Bronx,147,other,57
+2026-12-13,BX0502,Mount Hope,Bronx,147,parking,15
+2026-12-13,BX0502,Mount Hope,Bronx,147,housing,6
+2026-12-13,QN0704,Murray Hill-Broadway Flushing,Queens,41,parking,14
+2026-12-13,QN0704,Murray Hill-Broadway Flushing,Queens,41,other,13
+2026-12-13,QN0704,Murray Hill-Broadway Flushing,Queens,41,noise,8
+2026-12-13,MN0603,Murray Hill-Kips Bay,Manhattan,44,other,20
+2026-12-13,MN0603,Murray Hill-Kips Bay,Manhattan,44,noise,18
+2026-12-13,SI0202,New Dorp-Midland Beach,Staten Island,20,noise,6
+2026-12-13,SI0202,New Dorp-Midland Beach,Staten Island,20,parking,4
+2026-12-13,SI0202,New Dorp-Midland Beach,Staten Island,20,trash,4
+2026-12-13,SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,12,trash,4
+2026-12-13,SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,12,streets,3
+2026-12-13,SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,12,parking,3
+2026-12-13,QN0303,North Corona,Queens,26,parking,14
+2026-12-13,QN0303,North Corona,Queens,26,noise,5
+2026-12-13,QN0303,North Corona,Queens,26,other,4
+2026-12-13,BX0703,Norwood,Bronx,59,other,32
+2026-12-13,BX0703,Norwood,Bronx,59,noise,15
+2026-12-13,BX0703,Norwood,Bronx,59,parking,8
+2026-12-13,BX0703,Norwood,Bronx,59,housing,3
+2026-12-13,QN1104,Oakland Gardens-Hollis Hills,Queens,23,noise,15
+2026-12-13,QN1104,Oakland Gardens-Hollis Hills,Queens,23,parking,6
+2026-12-13,SI0301,Oakwood-Richmondtown,Staten Island,8,noise,5
+2026-12-13,BK1601,Ocean Hill,Brooklyn,39,noise,16
+2026-12-13,BK1601,Ocean Hill,Brooklyn,39,other,14
+2026-12-13,BK1601,Ocean Hill,Brooklyn,39,parking,9
+2026-12-13,QN0102,Old Astoria-Hallets Point,Queens,17,noise,9
+2026-12-13,QN0102,Old Astoria-Hallets Point,Queens,17,parking,6
+2026-12-13,QN1002,Ozone Park,Queens,19,parking,10
+2026-12-13,QN1002,Ozone Park,Queens,19,noise,5
+2026-12-13,QN0904,Ozone Park (North),Queens,21,parking,13
+2026-12-13,QN0904,Ozone Park (North),Queens,21,noise,3
+2026-12-13,BK0602,Park Slope,Brooklyn,60,other,20
+2026-12-13,BK0602,Park Slope,Brooklyn,60,parking,12
+2026-12-13,BK0602,Park Slope,Brooklyn,60,trash,10
+2026-12-13,BK0602,Park Slope,Brooklyn,60,noise,9
+2026-12-13,BK0602,Park Slope,Brooklyn,60,housing,5
+2026-12-13,BX0904,Parkchester,Bronx,14,other,6
+2026-12-13,BX0904,Parkchester,Bronx,14,housing,3
+2026-12-13,BX0904,Parkchester,Bronx,14,noise,3
+2026-12-13,BX1003,Pelham Bay-Country Club-City Island,Bronx,42,parking,19
+2026-12-13,BX1003,Pelham Bay-Country Club-City Island,Bronx,42,other,14
+2026-12-13,BX1003,Pelham Bay-Country Club-City Island,Bronx,42,noise,4
+2026-12-13,BX1103,Pelham Gardens,Bronx,24,parking,16
+2026-12-13,BX1103,Pelham Gardens,Bronx,24,noise,3
+2026-12-13,BX1103,Pelham Gardens,Bronx,24,trash,3
+2026-12-13,BX1101,Pelham Parkway-Van Nest,Bronx,68,other,50
+2026-12-13,BX1101,Pelham Parkway-Van Nest,Bronx,68,parking,7
+2026-12-13,BX1101,Pelham Parkway-Van Nest,Bronx,68,noise,5
+2026-12-13,QN0802,Pomonok-Electchester-Hillcrest,Queens,70,noise,42
+2026-12-13,QN0802,Pomonok-Electchester-Hillcrest,Queens,70,parking,9
+2026-12-13,QN0802,Pomonok-Electchester-Hillcrest,Queens,70,trash,5
+2026-12-13,QN0802,Pomonok-Electchester-Hillcrest,Queens,70,trees,5
+2026-12-13,QN0802,Pomonok-Electchester-Hillcrest,Queens,70,water,4
+2026-12-13,QN0802,Pomonok-Electchester-Hillcrest,Queens,70,housing,3
+2026-12-13,BK0801,Prospect Heights,Brooklyn,35,noise,13
+2026-12-13,BK0801,Prospect Heights,Brooklyn,35,other,9
+2026-12-13,BK0801,Prospect Heights,Brooklyn,35,parking,6
+2026-12-13,BK0801,Prospect Heights,Brooklyn,35,housing,4
+2026-12-13,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,72,other,44
+2026-12-13,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,72,parking,11
+2026-12-13,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,72,noise,10
+2026-12-13,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,72,housing,5
+2026-12-13,QN1303,Queens Village,Queens,34,other,6
+2026-12-13,QN1303,Queens Village,Queens,34,streets,6
+2026-12-13,QN1303,Queens Village,Queens,34,parking,6
+2026-12-13,QN1303,Queens Village,Queens,34,trees,5
+2026-12-13,QN1303,Queens Village,Queens,34,noise,4
+2026-12-13,QN1303,Queens Village,Queens,34,trash,4
+2026-12-13,QN1303,Queens Village,Queens,34,water,3
+2026-12-13,QN0706,Queensboro Hill,Queens,22,parking,8
+2026-12-13,QN0706,Queensboro Hill,Queens,22,housing,6
+2026-12-13,QN0706,Queensboro Hill,Queens,22,trash,3
+2026-12-13,QN0706,Queensboro Hill,Queens,22,streets,3
+2026-12-13,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,28,noise,10
+2026-12-13,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,28,parking,10
+2026-12-13,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,28,other,4
+2026-12-13,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,28,trash,3
+2026-12-13,MN1191,Randall's Island,Manhattan,3,noise,3
+2026-12-13,QN0601,Rego Park,Queens,49,parking,25
+2026-12-13,QN0601,Rego Park,Queens,49,other,11
+2026-12-13,QN0601,Rego Park,Queens,49,noise,9
+2026-12-13,QN0902,Richmond Hill,Queens,31,parking,16
+2026-12-13,QN0902,Richmond Hill,Queens,31,noise,6
+2026-12-13,QN0902,Richmond Hill,Queens,31,other,5
+2026-12-13,QN0502,Ridgewood,Queens,70,parking,22
+2026-12-13,QN0502,Ridgewood,Queens,70,other,21
+2026-12-13,QN0502,Ridgewood,Queens,70,noise,19
+2026-12-13,BX0803,Riverdale-Spuyten Duyvil,Bronx,43,parking,19
+2026-12-13,BX0803,Riverdale-Spuyten Duyvil,Bronx,43,other,10
+2026-12-13,BX0803,Riverdale-Spuyten Duyvil,Bronx,43,noise,7
+2026-12-13,BX0803,Riverdale-Spuyten Duyvil,Bronx,43,housing,3
+2026-12-13,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,25,parking,7
+2026-12-13,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,25,other,6
+2026-12-13,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,25,noise,6
+2026-12-13,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,25,trash,3
+2026-12-13,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,22,other,10
+2026-12-13,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,22,noise,4
+2026-12-13,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,22,parking,4
+2026-12-13,QN1307,Rosedale,Queens,12,parking,6
+2026-12-13,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,78,parking,31
+2026-12-13,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,78,other,22
+2026-12-13,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,78,noise,19
+2026-12-13,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,78,water,3
+2026-12-13,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,59,noise,19
+2026-12-13,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,59,other,19
+2026-12-13,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,59,streets,10
+2026-12-13,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,59,parking,5
+2026-12-13,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,59,trash,5
+2026-12-13,BX0901,Soundview-Bruckner-Bronx River,Bronx,80,parking,31
+2026-12-13,BX0901,Soundview-Bruckner-Bronx River,Bronx,80,noise,24
+2026-12-13,BX0901,Soundview-Bruckner-Bronx River,Bronx,80,other,16
+2026-12-13,BX0901,Soundview-Bruckner-Bronx River,Bronx,80,streets,3
+2026-12-13,BX0902,Soundview-Clason Point,Bronx,18,noise,9
+2026-12-13,BX0902,Soundview-Clason Point,Bronx,18,parking,4
+2026-12-13,BX0902,Soundview-Clason Point,Bronx,18,other,3
+2026-12-13,QN1202,South Jamaica,Queens,55,noise,18
+2026-12-13,QN1202,South Jamaica,Queens,55,parking,17
+2026-12-13,QN1202,South Jamaica,Queens,55,other,7
+2026-12-13,QN1202,South Jamaica,Queens,55,streets,6
+2026-12-13,QN1202,South Jamaica,Queens,55,water,3
+2026-12-13,QN1001,South Ozone Park,Queens,214,noise,83
+2026-12-13,QN1001,South Ozone Park,Queens,214,housing,62
+2026-12-13,QN1001,South Ozone Park,Queens,214,parking,46
+2026-12-13,QN1001,South Ozone Park,Queens,214,other,13
+2026-12-13,QN1001,South Ozone Park,Queens,214,trash,5
+2026-12-13,QN1001,South Ozone Park,Queens,214,critters,3
+2026-12-13,QN0903,South Richmond Hill,Queens,25,parking,23
+2026-12-13,BK0103,South Williamsburg,Brooklyn,16,other,6
+2026-12-13,BK0103,South Williamsburg,Brooklyn,16,noise,4
+2026-12-13,BK0103,South Williamsburg,Brooklyn,16,trash,3
+2026-12-13,BK0504,Spring Creek-Starrett City,Brooklyn,47,parking,42
+2026-12-13,BK0504,Spring Creek-Starrett City,Brooklyn,47,other,3
+2026-12-13,QN1306,Springfield Gardens (South)-Brookville,Queens,11,parking,8
+2026-12-13,QN1205,St. Albans,Queens,39,other,11
+2026-12-13,QN1205,St. Albans,Queens,39,noise,10
+2026-12-13,QN1205,St. Albans,Queens,39,parking,9
+2026-12-13,QN1205,St. Albans,Queens,39,trash,4
+2026-12-13,SI0101,St. George-New Brighton,Staten Island,19,other,7
+2026-12-13,SI0101,St. George-New Brighton,Staten Island,19,noise,7
+2026-12-13,SI0101,St. George-New Brighton,Staten Island,19,parking,3
+2026-12-13,MN0601,Stuyvesant Town-Peter Cooper Village,Manhattan,6,noise,4
+2026-12-13,QN0202,Sunnyside,Queens,69,other,25
+2026-12-13,QN0202,Sunnyside,Queens,69,noise,18
+2026-12-13,QN0202,Sunnyside,Queens,69,parking,16
+2026-12-13,QN0202,Sunnyside,Queens,69,streets,5
+2026-12-13,QN0202,Sunnyside,Queens,69,housing,3
+2026-12-13,BK0703,Sunset Park (Central),Brooklyn,34,parking,14
+2026-12-13,BK0703,Sunset Park (Central),Brooklyn,34,noise,9
+2026-12-13,BK0703,Sunset Park (Central),Brooklyn,34,trash,4
+2026-12-13,BK0703,Sunset Park (Central),Brooklyn,34,other,3
+2026-12-13,BK0703,Sunset Park (Central),Brooklyn,34,trees,3
+2026-12-13,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,15,parking,5
+2026-12-13,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,15,other,5
+2026-12-13,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,15,noise,4
+2026-12-13,BK0702,Sunset Park (West),Brooklyn,38,parking,15
+2026-12-13,BK0702,Sunset Park (West),Brooklyn,38,other,8
+2026-12-13,BK0702,Sunset Park (West),Brooklyn,38,noise,5
+2026-12-13,BK0702,Sunset Park (West),Brooklyn,38,streets,5
+2026-12-13,BX1002,Throgs Neck-Schuylerville,Bronx,58,parking,18
+2026-12-13,BX1002,Throgs Neck-Schuylerville,Bronx,58,noise,16
+2026-12-13,BX1002,Throgs Neck-Schuylerville,Bronx,58,other,10
+2026-12-13,BX1002,Throgs Neck-Schuylerville,Bronx,58,trash,6
+2026-12-13,BX1002,Throgs Neck-Schuylerville,Bronx,58,housing,5
+2026-12-13,BX1002,Throgs Neck-Schuylerville,Bronx,58,streets,3
+2026-12-13,SI0203,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,Staten Island,17,parking,12
+2026-12-13,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,6,noise,4
+2026-12-13,SI0305,Tottenville-Charleston,Staten Island,8,noise,5
+2026-12-13,BX0602,Tremont,Bronx,40,other,24
+2026-12-13,BX0602,Tremont,Bronx,40,parking,7
+2026-12-13,BX0602,Tremont,Bronx,40,noise,6
+2026-12-13,MN0102,Tribeca-Civic Center,Manhattan,30,other,17
+2026-12-13,MN0102,Tribeca-Civic Center,Manhattan,30,parking,5
+2026-12-13,MN0102,Tribeca-Civic Center,Manhattan,30,noise,3
+2026-12-13,BX0701,University Heights (North)-Fordham,Bronx,45,noise,20
+2026-12-13,BX0701,University Heights (North)-Fordham,Bronx,45,other,16
+2026-12-13,BX0701,University Heights (North)-Fordham,Bronx,45,parking,5
+2026-12-13,BX0501,University Heights (South)-Morris Heights,Bronx,73,noise,31
+2026-12-13,BX0501,University Heights (South)-Morris Heights,Bronx,73,other,20
+2026-12-13,BX0501,University Heights (South)-Morris Heights,Bronx,73,parking,17
+2026-12-13,BX0501,University Heights (South)-Morris Heights,Bronx,73,housing,4
+2026-12-13,MN0802,Upper East Side-Carnegie Hill,Manhattan,60,parking,22
+2026-12-13,MN0802,Upper East Side-Carnegie Hill,Manhattan,60,other,15
+2026-12-13,MN0802,Upper East Side-Carnegie Hill,Manhattan,60,noise,9
+2026-12-13,MN0802,Upper East Side-Carnegie Hill,Manhattan,60,trash,6
+2026-12-13,MN0802,Upper East Side-Carnegie Hill,Manhattan,60,housing,4
+2026-12-13,MN0802,Upper East Side-Carnegie Hill,Manhattan,60,streets,4
+2026-12-13,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,60,other,24
+2026-12-13,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,60,noise,15
+2026-12-13,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,60,parking,13
+2026-12-13,MN0803,Upper East Side-Yorkville,Manhattan,53,other,20
+2026-12-13,MN0803,Upper East Side-Yorkville,Manhattan,53,noise,16
+2026-12-13,MN0803,Upper East Side-Yorkville,Manhattan,53,parking,7
+2026-12-13,MN0803,Upper East Side-Yorkville,Manhattan,53,trash,4
+2026-12-13,MN0702,Upper West Side (Central),Manhattan,90,noise,38
+2026-12-13,MN0702,Upper West Side (Central),Manhattan,90,other,22
+2026-12-13,MN0702,Upper West Side (Central),Manhattan,90,parking,16
+2026-12-13,MN0702,Upper West Side (Central),Manhattan,90,housing,6
+2026-12-13,MN0702,Upper West Side (Central),Manhattan,90,water,3
+2026-12-13,MN0701,Upper West Side-Lincoln Square,Manhattan,27,other,8
+2026-12-13,MN0701,Upper West Side-Lincoln Square,Manhattan,27,noise,6
+2026-12-13,MN0701,Upper West Side-Lincoln Square,Manhattan,27,parking,6
+2026-12-13,MN0701,Upper West Side-Lincoln Square,Manhattan,27,trash,3
+2026-12-13,MN0703,Upper West Side-Manhattan Valley,Manhattan,39,noise,16
+2026-12-13,MN0703,Upper West Side-Manhattan Valley,Manhattan,39,other,12
+2026-12-13,MN0703,Upper West Side-Manhattan Valley,Manhattan,39,parking,5
+2026-12-13,BX1203,Wakefield-Woodlawn,Bronx,48,parking,22
+2026-12-13,BX1203,Wakefield-Woodlawn,Bronx,48,other,16
+2026-12-13,BX1203,Wakefield-Woodlawn,Bronx,48,noise,4
+2026-12-13,MN1202,Washington Heights (North),Manhattan,134,other,55
+2026-12-13,MN1202,Washington Heights (North),Manhattan,134,noise,48
+2026-12-13,MN1202,Washington Heights (North),Manhattan,134,parking,13
+2026-12-13,MN1202,Washington Heights (North),Manhattan,134,housing,6
+2026-12-13,MN1202,Washington Heights (North),Manhattan,134,streets,4
+2026-12-13,MN1202,Washington Heights (North),Manhattan,134,trash,3
+2026-12-13,MN1202,Washington Heights (North),Manhattan,134,critters,3
+2026-12-13,MN1201,Washington Heights (South),Manhattan,95,other,47
+2026-12-13,MN1201,Washington Heights (South),Manhattan,95,noise,36
+2026-12-13,MN1201,Washington Heights (South),Manhattan,95,parking,7
+2026-12-13,BX0601,West Farms,Bronx,21,other,13
+2026-12-13,BX0601,West Farms,Bronx,21,parking,4
+2026-12-13,BX0601,West Farms,Bronx,21,noise,3
+2026-12-13,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,11,noise,3
+2026-12-13,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,11,trash,3
+2026-12-13,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,11,parking,3
+2026-12-13,MN0203,West Village,Manhattan,57,noise,23
+2026-12-13,MN0203,West Village,Manhattan,57,other,23
+2026-12-13,MN0203,West Village,Manhattan,57,streets,4
+2026-12-13,MN0203,West Village,Manhattan,57,critters,3
+2026-12-13,MN0203,West Village,Manhattan,57,trash,3
+2026-12-13,BX1001,Westchester Square,Bronx,24,noise,13
+2026-12-13,BX1001,Westchester Square,Bronx,24,other,5
+2026-12-13,BX1001,Westchester Square,Bronx,24,parking,4
+2026-12-13,SI0105,Westerleigh-Castleton Corners,Staten Island,22,trash,13
+2026-12-13,SI0105,Westerleigh-Castleton Corners,Staten Island,22,other,4
+2026-12-13,SI0105,Westerleigh-Castleton Corners,Staten Island,22,parking,3
+2026-12-13,QN0702,Whitestone-Beechhurst,Queens,22,parking,12
+2026-12-13,QN0702,Whitestone-Beechhurst,Queens,22,other,5
+2026-12-13,BX1201,Williamsbridge-Olinville,Bronx,83,other,39
+2026-12-13,BX1201,Williamsbridge-Olinville,Bronx,83,parking,19
+2026-12-13,BX1201,Williamsbridge-Olinville,Bronx,83,noise,18
+2026-12-13,BX1201,Williamsbridge-Olinville,Bronx,83,housing,5
+2026-12-13,BK0102,Williamsburg,Brooklyn,69,noise,30
+2026-12-13,BK0102,Williamsburg,Brooklyn,69,other,20
+2026-12-13,BK0102,Williamsburg,Brooklyn,69,parking,8
+2026-12-13,BK0102,Williamsburg,Brooklyn,69,streets,4
+2026-12-13,BK0102,Williamsburg,Brooklyn,69,housing,4
+2026-12-13,BK0701,Windsor Terrace-South Slope,Brooklyn,15,parking,4
+2026-12-13,BK0701,Windsor Terrace-South Slope,Brooklyn,15,other,4
+2026-12-13,QN0905,Woodhaven,Queens,60,parking,43
+2026-12-13,QN0905,Woodhaven,Queens,60,noise,8
+2026-12-13,QN0905,Woodhaven,Queens,60,water,5
+2026-12-13,QN0905,Woodhaven,Queens,60,other,3
+2026-12-13,QN0203,Woodside,Queens,39,parking,15
+2026-12-13,QN0203,Woodside,Queens,39,other,12
+2026-12-13,QN0203,Woodside,Queens,39,noise,5

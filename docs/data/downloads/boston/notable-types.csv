@@ -518,3 +518,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-14,Monday,Traffic signal,streets,12,12,0.96,top
 2026-12-14,Monday,Unsatisfactory living conditions,housing,12,15,0.8,top
 2026-12-14,Monday,Trash put out too early,trash,12,14,0.87,top
+2026-12-15,Tuesday,Missing or knocked-down sign,streets,25,10,2.44,spike
+2026-12-15,Tuesday,Abandoned vehicles,parking,26,12,2.21,spike
+2026-12-15,Tuesday,Rats,critters,34,16,2.06,spike
+2026-12-15,Tuesday,Illegal parking,parking,214,202,1.06,top
+2026-12-15,Tuesday,Litter and debris,trash,75,77,0.97,top
+2026-12-15,Tuesday,Missed trash pickup,trash,37,58,0.64,top
+2026-12-15,Tuesday,Illegal dumping or disposal,trash,25,25,1.0,top
+2026-12-15,Tuesday,Improper trash storage,trash,24,17,1.43,top
+2026-12-15,Tuesday,Pothole,streets,22,10,2.15,top
+2026-12-15,Tuesday,Sidewalk repair,streets,19,14,1.31,top
+2026-12-15,Tuesday,Street light outage,streets,15,26,0.57,top
+2026-12-15,Tuesday,Dead animal,critters,14,13,1.1,top
+2026-12-15,Tuesday,Unsatisfactory living conditions,housing,14,11,1.27,top
+2026-12-15,Tuesday,Traffic signal,streets,14,16,0.89,top
+2026-12-15,Tuesday,Trash put out too early,trash,14,16,0.89,top

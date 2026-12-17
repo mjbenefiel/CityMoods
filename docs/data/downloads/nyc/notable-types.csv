@@ -1169,3 +1169,35 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-14,Monday,Paint/Plaster,other,312,185,1.69,top
 2026-12-14,Monday,Traffic signal problem,streets,240,186,1.29,top
 2026-12-14,Monday,Dirty street or sidewalk,trash,225,201,1.12,top
+2026-12-15,Tuesday,Without license plate,parking,94,4,26.86,spike
+2026-12-15,Tuesday,No water,water,58,8,7.73,spike
+2026-12-15,Tuesday,Traffic signal completely out,streets,59,8,7.38,spike
+2026-12-15,Tuesday,Traffic signal acting up,streets,148,35,4.26,spike
+2026-12-15,Tuesday,Heavy flow: at wall or ceiling,other,180,51,3.55,spike
+2026-12-15,Tuesday,Flooded street,water,47,14,3.42,spike
+2026-12-15,Tuesday,Water Leak,other,355,123,2.89,spike
+2026-12-15,Tuesday,Traffic signal problem,streets,337,119,2.83,spike
+2026-12-15,Tuesday,Sewer problem,water,180,86,2.1,spike
+2026-12-15,Tuesday,Paint/Plaster,other,339,201,1.69,spike
+2026-12-15,Tuesday,Blocked hydrant,parking,521,516,1.01,top
+2026-12-15,Tuesday,Posted parking sign violation,parking,464,562,0.83,top
+2026-12-15,Tuesday,Banging/pounding (next door),noise,427,451,0.95,top
+2026-12-15,Tuesday,Driveway fully blocked,parking,396,390,1.02,top
+2026-12-15,Tuesday,Blocked sidewalk,parking,274,291,0.94,top
+2026-12-15,Tuesday,Loud music/party (next door),noise,231,242,0.96,top
+2026-12-15,Tuesday,Abandoned car (with plates),parking,193,232,0.83,top
+2026-12-15,Tuesday,Entire building: no heat,other,163,420,0.39,top
+2026-12-15,Tuesday,Apartment only: no heat,other,162,228,0.71,top
+2026-12-15,Tuesday,Mold,other,159,110,1.45,top
+2026-12-15,Tuesday,Driveway partly blocked,parking,158,158,1.0,top
+2026-12-15,Tuesday,Entire building: no heat and no hot water,other,140,189,0.74,top
+2026-12-15,Tuesday,Slow leak: at wall or ceiling,other,130,52,2.48,top
+2026-12-15,Tuesday,Illegal parking,parking,1776,1994,0.89,top
+2026-12-15,Tuesday,Noisy neighbors,noise,757,784,0.97,top
+2026-12-15,Tuesday,Heat/Hot Water,other,709,982,0.72,top
+2026-12-15,Tuesday,Blocked driveway,parking,554,548,1.01,top
+2026-12-15,Tuesday,Unsanitary Condition,other,523,374,1.4,top
+2026-12-15,Tuesday,Plumbing,housing,325,216,1.5,top
+2026-12-15,Tuesday,Abandoned car,parking,287,235,1.22,top
+2026-12-15,Tuesday,Construction or other noise,noise,233,258,0.9,top
+2026-12-15,Tuesday,Door/Window,other,223,151,1.47,top

@@ -1201,3 +1201,36 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-15,Tuesday,Abandoned car,parking,287,235,1.22,top
 2026-12-15,Tuesday,Construction or other noise,noise,233,258,0.9,top
 2026-12-15,Tuesday,Door/Window,other,223,151,1.47,top
+2026-12-16,Wednesday,Without license plate,parking,68,17,3.94,spike
+2026-12-16,Wednesday,Flooded street,water,31,8,3.88,spike
+2026-12-16,Wednesday,Traffic signal completely out,streets,27,7,3.72,spike
+2026-12-16,Wednesday,Congestion/gridlock,streets,50,16,3.23,spike
+2026-12-16,Wednesday,Apartment only: no heat,other,559,212,2.64,spike
+2026-12-16,Wednesday,Entire building: no heat,other,1053,411,2.56,spike
+2026-12-16,Wednesday,Heat/Hot Water,other,2259,939,2.41,spike
+2026-12-16,Wednesday,Graffiti,trash,86,40,2.14,spike
+2026-12-16,Wednesday,Flooring/Stairs,other,132,68,1.95,spike
+2026-12-16,Wednesday,Damaged tree,trees,101,52,1.94,spike
+2026-12-16,Wednesday,Water Leak,other,209,116,1.81,spike
+2026-12-16,Wednesday,Posted parking sign violation,parking,661,479,1.38,top
+2026-12-16,Wednesday,Blocked hydrant,parking,505,497,1.02,top
+2026-12-16,Wednesday,Banging/pounding (next door),noise,469,455,1.03,top
+2026-12-16,Wednesday,Entire building: no heat and no hot water,other,368,172,2.15,top
+2026-12-16,Wednesday,Driveway fully blocked,parking,364,376,0.97,top
+2026-12-16,Wednesday,Blocked sidewalk,parking,271,308,0.88,top
+2026-12-16,Wednesday,Abandoned car (with plates),parking,271,246,1.1,top
+2026-12-16,Wednesday,Loud music/party (next door),noise,237,291,0.81,top
+2026-12-16,Wednesday,Street light out,streets,223,150,1.49,top
+2026-12-16,Wednesday,Mold,other,171,98,1.75,top
+2026-12-16,Wednesday,Driveway partly blocked,parking,159,147,1.08,top
+2026-12-16,Wednesday,Blocked bike lane,parking,145,72,2.03,top
+2026-12-16,Wednesday,Mice,other,129,76,1.69,top
+2026-12-16,Wednesday,Illegal parking,parking,2106,1895,1.11,top
+2026-12-16,Wednesday,Noisy neighbors,noise,800,846,0.95,top
+2026-12-16,Wednesday,Unsanitary Condition,other,552,332,1.66,top
+2026-12-16,Wednesday,Blocked driveway,parking,523,523,1.0,top
+2026-12-16,Wednesday,Abandoned car,parking,339,264,1.29,top
+2026-12-16,Wednesday,Paint/Plaster,other,318,176,1.8,top
+2026-12-16,Wednesday,Plumbing,housing,298,214,1.39,top
+2026-12-16,Wednesday,Construction or other noise,noise,269,234,1.15,top
+2026-12-16,Wednesday,Door/Window,other,233,143,1.63,top

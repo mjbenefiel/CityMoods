@@ -417,6 +417,17 @@ nyc,New York,2026-12-15,Tuesday,water,Water & sewers,335,258,63,53,0.14
 nyc,New York,2026-12-15,Tuesday,trees,Trees,139,141,63,53,0.14
 nyc,New York,2026-12-15,Tuesday,critters,Critters,137,146,63,53,0.14
 nyc,New York,2026-12-15,Tuesday,heat,No heat,13,1075,63,53,0.14
+nyc,New York,2026-12-16,Wednesday,all,All requests,11907,11656,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,other,Everything else,5184,3090,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,parking,Parking wars,2979,2770,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,noise,Noise,1392,1556,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,streets,Street fixes,869,881,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,trash,Trash talk,550,598,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,housing,Home repairs,400,1263,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,water,Water & sewers,219,271,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,trees,Trees,175,118,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,critters,Critters,133,135,53,36,0.24
+nyc,New York,2026-12-16,Wednesday,heat,No heat,6,974,53,36,0.24
 chicago,Chicago,2026-11-09,Monday,all,All requests,2731,2394,58,37,0
 chicago,Chicago,2026-11-09,Monday,trash,Trash talk,1089,790,58,37,0
 chicago,Chicago,2026-11-09,Monday,streets,Street fixes,398,392,58,37,0
@@ -835,6 +846,17 @@ chicago,Chicago,2026-12-16,Wednesday,housing,Home repairs,102,121,33,18,0
 chicago,Chicago,2026-12-16,Wednesday,other,Everything else,56,46,33,18,0
 chicago,Chicago,2026-12-16,Wednesday,heat,No heat,0,0,33,18,0
 chicago,Chicago,2026-12-16,Wednesday,noise,Noise,0,0,33,18,0
+chicago,Chicago,2026-12-17,Thursday,all,All requests,2028,2141,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,trash,Trash talk,764,670,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,streets,Street fixes,314,340,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,parking,Parking wars,216,234,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,critters,Critters,216,225,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,water,Water & sewers,197,228,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,trees,Trees,171,298,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,housing,Home repairs,103,99,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,other,Everything else,47,48,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,heat,No heat,0,0,33,29,0.03
+chicago,Chicago,2026-12-17,Thursday,noise,Noise,0,0,33,29,0.03
 la,Los Angeles,2026-11-09,Monday,all,All requests,4572,4013,90,61,0
 la,Los Angeles,2026-11-09,Monday,trash,Trash talk,3129,2618,90,61,0
 la,Los Angeles,2026-11-09,Monday,streets,Street fixes,514,472,90,61,0
@@ -1253,6 +1275,17 @@ la,Los Angeles,2026-12-16,Wednesday,water,Water & sewers,33,45,77,47,0
 la,Los Angeles,2026-12-16,Wednesday,housing,Home repairs,18,71,77,47,0
 la,Los Angeles,2026-12-16,Wednesday,noise,Noise,3,4,77,47,0
 la,Los Angeles,2026-12-16,Wednesday,heat,No heat,0,0,77,47,0
+la,Los Angeles,2026-12-17,Thursday,all,All requests,3310,3133,77,48,0
+la,Los Angeles,2026-12-17,Thursday,trash,Trash talk,2203,1982,77,48,0
+la,Los Angeles,2026-12-17,Thursday,streets,Street fixes,441,450,77,48,0
+la,Los Angeles,2026-12-17,Thursday,other,Everything else,325,240,77,48,0
+la,Los Angeles,2026-12-17,Thursday,trees,Trees,121,185,77,48,0
+la,Los Angeles,2026-12-17,Thursday,critters,Critters,104,92,77,48,0
+la,Los Angeles,2026-12-17,Thursday,parking,Parking wars,66,57,77,48,0
+la,Los Angeles,2026-12-17,Thursday,water,Water & sewers,29,104,77,48,0
+la,Los Angeles,2026-12-17,Thursday,housing,Home repairs,16,20,77,48,0
+la,Los Angeles,2026-12-17,Thursday,noise,Noise,5,2,77,48,0
+la,Los Angeles,2026-12-17,Thursday,heat,No heat,0,0,77,48,0
 sf,San Francisco,2026-11-09,Monday,all,All requests,2972,2807,70,52,0
 sf,San Francisco,2026-11-09,Monday,trash,Trash talk,1387,1234,70,52,0
 sf,San Francisco,2026-11-09,Monday,other,Everything else,737,630,70,52,0
@@ -2089,3 +2122,14 @@ boston,Boston,2026-12-15,Tuesday,trees,Trees,23,17,65,58,0.39
 boston,Boston,2026-12-15,Tuesday,heat,No heat,2,8,65,58,0.39
 boston,Boston,2026-12-15,Tuesday,noise,Noise,0,0,65,58,0.39
 boston,Boston,2026-12-15,Tuesday,water,Water & sewers,0,0,65,58,0.39
+boston,Boston,2026-12-16,Wednesday,all,All requests,672,706,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,parking,Parking wars,283,214,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,trash,Trash talk,139,199,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,streets,Street fixes,123,129,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,critters,Critters,61,66,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,other,Everything else,37,54,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,housing,Home repairs,15,20,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,trees,Trees,13,18,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,heat,No heat,1,6,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,noise,Noise,0,0,59,33,0.33
+boston,Boston,2026-12-16,Wednesday,water,Water & sewers,0,0,59,33,0.33

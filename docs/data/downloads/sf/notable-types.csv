@@ -1022,3 +1022,30 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-16,Wednesday,Muni service,streets,29,21,1.38,top
 2026-12-16,Wednesday,Noise,noise,28,28,1.01,top
 2026-12-16,Wednesday,Street defect,streets,26,43,0.6,top
+2026-12-17,Thursday,Graffiti on building commercial,trash,38,19,2.03,spike
+2026-12-17,Thursday,Bagged or boxed garbage,trash,193,105,1.83,spike
+2026-12-17,Thursday,Graffiti (private property),trash,89,43,2.06,spike
+2026-12-17,Thursday,Loose garbage,trash,348,299,1.16,top
+2026-12-17,Thursday,Illegal parking,parking,221,168,1.32,top
+2026-12-17,Thursday,Furniture,trash,109,91,1.19,top
+2026-12-17,Thursday,Parking on the sidewalk,parking,93,76,1.22,top
+2026-12-17,Thursday,Blocked driveway,parking,93,83,1.12,top
+2026-12-17,Thursday,Abandoned car,parking,86,53,1.62,top
+2026-12-17,Thursday,Blocked driveway (tow requested),parking,67,54,1.24,top
+2026-12-17,Thursday,Overflowing city trash can,trash,58,50,1.17,top
+2026-12-17,Thursday,Graffiti on pole,trash,55,40,1.39,top
+2026-12-17,Thursday,Lime scooter,parking,35,47,0.75,top
+2026-12-17,Thursday,Mattress,trash,31,25,1.24,top
+2026-12-17,Thursday,Fridge or appliance,trash,24,14,1.66,top
+2026-12-17,Thursday,Bsm complaint,other,22,12,1.91,top
+2026-12-17,Thursday,Street cleaning,trash,833,637,1.31,top
+2026-12-17,Thursday,Parking enforcement,parking,588,456,1.29,top
+2026-12-17,Thursday,Graffiti (public),trash,163,127,1.28,top
+2026-12-17,Thursday,General request,other,102,90,1.14,top
+2026-12-17,Thursday,Blocked street and sidewalk,parking,82,118,0.69,top
+2026-12-17,Thursday,Tree maintenance,trees,43,34,1.27,top
+2026-12-17,Thursday,Sewer,water,42,74,0.57,top
+2026-12-17,Thursday,Sidewalk and curb,streets,38,22,1.71,top
+2026-12-17,Thursday,Litter receptacle maintenance,trash,32,26,1.22,top
+2026-12-17,Thursday,Rec & Park (general),other,30,28,1.07,top
+2026-12-17,Thursday,Street defect,streets,27,30,0.91,top

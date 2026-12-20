@@ -14092,6 +14092,810 @@ nyc,New York,2026-12-17,QN0203,Woodside,Queens,53,parking,22
 nyc,New York,2026-12-17,QN0203,Woodside,Queens,53,other,21
 nyc,New York,2026-12-17,QN0203,Woodside,Queens,53,trash,4
 nyc,New York,2026-12-17,QN0203,Woodside,Queens,53,streets,3
+nyc,New York,2026-12-18,BX1104,Allerton,Bronx,87,other,69
+nyc,New York,2026-12-18,BX1104,Allerton,Bronx,87,housing,7
+nyc,New York,2026-12-18,BX1104,Allerton,Bronx,87,parking,4
+nyc,New York,2026-12-18,SI0304,Annadale-Huguenot-Prince's Bay-Woodrow,Staten Island,17,trash,7
+nyc,New York,2026-12-18,SI0304,Annadale-Huguenot-Prince's Bay-Woodrow,Staten Island,17,parking,3
+nyc,New York,2026-12-18,SI0303,Arden Heights-Rossville,Staten Island,16,trash,5
+nyc,New York,2026-12-18,SI0303,Arden Heights-Rossville,Staten Island,16,parking,3
+nyc,New York,2026-12-18,SI0303,Arden Heights-Rossville,Staten Island,16,water,3
+nyc,New York,2026-12-18,QN0103,Astoria (Central),Queens,104,parking,51
+nyc,New York,2026-12-18,QN0103,Astoria (Central),Queens,104,other,27
+nyc,New York,2026-12-18,QN0103,Astoria (Central),Queens,104,noise,14
+nyc,New York,2026-12-18,QN0103,Astoria (Central),Queens,104,trash,5
+nyc,New York,2026-12-18,QN0103,Astoria (Central),Queens,104,streets,3
+nyc,New York,2026-12-18,QN0104,Astoria (East)-Woodside (North),Queens,50,parking,17
+nyc,New York,2026-12-18,QN0104,Astoria (East)-Woodside (North),Queens,50,other,9
+nyc,New York,2026-12-18,QN0104,Astoria (East)-Woodside (North),Queens,50,noise,7
+nyc,New York,2026-12-18,QN0104,Astoria (East)-Woodside (North),Queens,50,streets,6
+nyc,New York,2026-12-18,QN0104,Astoria (East)-Woodside (North),Queens,50,water,5
+nyc,New York,2026-12-18,QN0104,Astoria (East)-Woodside (North),Queens,50,trash,3
+nyc,New York,2026-12-18,QN0101,Astoria (North)-Ditmars-Steinway,Queens,45,parking,20
+nyc,New York,2026-12-18,QN0101,Astoria (North)-Ditmars-Steinway,Queens,45,noise,14
+nyc,New York,2026-12-18,QN0101,Astoria (North)-Ditmars-Steinway,Queens,45,other,4
+nyc,New York,2026-12-18,QN0101,Astoria (North)-Ditmars-Steinway,Queens,45,trash,3
+nyc,New York,2026-12-18,QN1101,Auburndale,Queens,31,parking,15
+nyc,New York,2026-12-18,QN1101,Auburndale,Queens,31,noise,5
+nyc,New York,2026-12-18,QN1101,Auburndale,Queens,31,other,3
+nyc,New York,2026-12-18,QN1203,Baisley Park,Queens,38,parking,15
+nyc,New York,2026-12-18,QN1203,Baisley Park,Queens,38,trash,10
+nyc,New York,2026-12-18,QN1203,Baisley Park,Queens,38,streets,4
+nyc,New York,2026-12-18,QN1203,Baisley Park,Queens,38,noise,3
+nyc,New York,2026-12-18,BK1102,Bath Beach,Brooklyn,25,parking,17
+nyc,New York,2026-12-18,BK1102,Bath Beach,Brooklyn,25,other,3
+nyc,New York,2026-12-18,BK1001,Bay Ridge,Brooklyn,159,parking,80
+nyc,New York,2026-12-18,BK1001,Bay Ridge,Brooklyn,159,other,30
+nyc,New York,2026-12-18,BK1001,Bay Ridge,Brooklyn,159,noise,18
+nyc,New York,2026-12-18,BK1001,Bay Ridge,Brooklyn,159,trash,8
+nyc,New York,2026-12-18,BK1001,Bay Ridge,Brooklyn,159,water,7
+nyc,New York,2026-12-18,BK1001,Bay Ridge,Brooklyn,159,streets,7
+nyc,New York,2026-12-18,BK1001,Bay Ridge,Brooklyn,159,housing,7
+nyc,New York,2026-12-18,QN0703,Bay Terrace-Clearview,Queens,8,parking,3
+nyc,New York,2026-12-18,QN1102,Bayside,Queens,27,parking,15
+nyc,New York,2026-12-18,QN1102,Bayside,Queens,27,trash,3
+nyc,New York,2026-12-18,QN1102,Bayside,Queens,27,water,3
+nyc,New York,2026-12-18,BX0702,Bedford Park,Bronx,113,other,80
+nyc,New York,2026-12-18,BX0702,Bedford Park,Bronx,113,housing,9
+nyc,New York,2026-12-18,BX0702,Bedford Park,Bronx,113,parking,9
+nyc,New York,2026-12-18,BX0702,Bedford Park,Bronx,113,noise,8
+nyc,New York,2026-12-18,BX0702,Bedford Park,Bronx,113,trash,7
+nyc,New York,2026-12-18,BK0302,Bedford-Stuyvesant (East),Brooklyn,98,other,43
+nyc,New York,2026-12-18,BK0302,Bedford-Stuyvesant (East),Brooklyn,98,parking,21
+nyc,New York,2026-12-18,BK0302,Bedford-Stuyvesant (East),Brooklyn,98,housing,11
+nyc,New York,2026-12-18,BK0302,Bedford-Stuyvesant (East),Brooklyn,98,noise,9
+nyc,New York,2026-12-18,BK0302,Bedford-Stuyvesant (East),Brooklyn,98,trash,6
+nyc,New York,2026-12-18,BK0302,Bedford-Stuyvesant (East),Brooklyn,98,streets,5
+nyc,New York,2026-12-18,BK0301,Bedford-Stuyvesant (West),Brooklyn,142,other,84
+nyc,New York,2026-12-18,BK0301,Bedford-Stuyvesant (West),Brooklyn,142,parking,18
+nyc,New York,2026-12-18,BK0301,Bedford-Stuyvesant (West),Brooklyn,142,noise,15
+nyc,New York,2026-12-18,BK0301,Bedford-Stuyvesant (West),Brooklyn,142,streets,8
+nyc,New York,2026-12-18,BK0301,Bedford-Stuyvesant (West),Brooklyn,142,trash,8
+nyc,New York,2026-12-18,BK0301,Bedford-Stuyvesant (West),Brooklyn,142,housing,6
+nyc,New York,2026-12-18,QN1302,Bellerose,Queens,14,parking,5
+nyc,New York,2026-12-18,QN1302,Bellerose,Queens,14,housing,3
+nyc,New York,2026-12-18,BX0603,Belmont,Bronx,54,other,22
+nyc,New York,2026-12-18,BX0603,Belmont,Bronx,54,noise,16
+nyc,New York,2026-12-18,BX0603,Belmont,Bronx,54,parking,7
+nyc,New York,2026-12-18,BX0603,Belmont,Bronx,54,streets,5
+nyc,New York,2026-12-18,BX0603,Belmont,Bronx,54,trash,3
+nyc,New York,2026-12-18,BK1101,Bensonhurst,Brooklyn,154,parking,65
+nyc,New York,2026-12-18,BK1101,Bensonhurst,Brooklyn,154,noise,52
+nyc,New York,2026-12-18,BK1101,Bensonhurst,Brooklyn,154,other,19
+nyc,New York,2026-12-18,BK1101,Bensonhurst,Brooklyn,154,housing,9
+nyc,New York,2026-12-18,BK1101,Bensonhurst,Brooklyn,154,streets,4
+nyc,New York,2026-12-18,BK1101,Bensonhurst,Brooklyn,154,water,3
+nyc,New York,2026-12-18,BK1202,Borough Park,Brooklyn,66,other,18
+nyc,New York,2026-12-18,BK1202,Borough Park,Brooklyn,66,water,12
+nyc,New York,2026-12-18,BK1202,Borough Park,Brooklyn,66,parking,12
+nyc,New York,2026-12-18,BK1202,Borough Park,Brooklyn,66,streets,11
+nyc,New York,2026-12-18,BK1202,Borough Park,Brooklyn,66,critters,5
+nyc,New York,2026-12-18,BK1202,Borough Park,Brooklyn,66,housing,3
+nyc,New York,2026-12-18,QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,13,trash,4
+nyc,New York,2026-12-18,QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,13,streets,3
+nyc,New York,2026-12-18,BK1303,Brighton Beach,Brooklyn,35,other,21
+nyc,New York,2026-12-18,BK1303,Brighton Beach,Brooklyn,35,parking,10
+nyc,New York,2026-12-18,BK0201,Brooklyn Heights,Brooklyn,23,other,10
+nyc,New York,2026-12-18,BK0201,Brooklyn Heights,Brooklyn,23,parking,6
+nyc,New York,2026-12-18,BK1602,Brownsville,Brooklyn,39,noise,14
+nyc,New York,2026-12-18,BK1602,Brownsville,Brooklyn,39,other,13
+nyc,New York,2026-12-18,BK1602,Brownsville,Brooklyn,39,trash,6
+nyc,New York,2026-12-18,BK1602,Brownsville,Brooklyn,39,parking,3
+nyc,New York,2026-12-18,BK0402,Bushwick (East),Brooklyn,61,other,24
+nyc,New York,2026-12-18,BK0402,Bushwick (East),Brooklyn,61,parking,12
+nyc,New York,2026-12-18,BK0402,Bushwick (East),Brooklyn,61,noise,12
+nyc,New York,2026-12-18,BK0402,Bushwick (East),Brooklyn,61,housing,8
+nyc,New York,2026-12-18,BK0402,Bushwick (East),Brooklyn,61,streets,3
+nyc,New York,2026-12-18,BK0401,Bushwick (West),Brooklyn,64,other,27
+nyc,New York,2026-12-18,BK0401,Bushwick (West),Brooklyn,64,noise,13
+nyc,New York,2026-12-18,BK0401,Bushwick (West),Brooklyn,64,parking,11
+nyc,New York,2026-12-18,BK0401,Bushwick (West),Brooklyn,64,streets,4
+nyc,New York,2026-12-18,BK0401,Bushwick (West),Brooklyn,64,housing,3
+nyc,New York,2026-12-18,BK0401,Bushwick (West),Brooklyn,64,trash,3
+nyc,New York,2026-12-18,QN1304,Cambria Heights,Queens,9,parking,4
+nyc,New York,2026-12-18,BK1803,Canarsie,Brooklyn,38,parking,15
+nyc,New York,2026-12-18,BK1803,Canarsie,Brooklyn,38,other,8
+nyc,New York,2026-12-18,BK1803,Canarsie,Brooklyn,38,trash,6
+nyc,New York,2026-12-18,BK1803,Canarsie,Brooklyn,38,noise,3
+nyc,New York,2026-12-18,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,136,parking,92
+nyc,New York,2026-12-18,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,136,other,18
+nyc,New York,2026-12-18,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,136,housing,7
+nyc,New York,2026-12-18,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,136,noise,6
+nyc,New York,2026-12-18,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,136,streets,6
+nyc,New York,2026-12-18,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,136,water,3
+nyc,New York,2026-12-18,BX0903,Castle Hill-Unionport,Bronx,40,parking,16
+nyc,New York,2026-12-18,BX0903,Castle Hill-Unionport,Bronx,40,other,15
+nyc,New York,2026-12-18,BX0903,Castle Hill-Unionport,Bronx,40,noise,4
+nyc,New York,2026-12-18,MN6491,Central Park,Manhattan,6,other,3
+nyc,New York,2026-12-18,MN0401,Chelsea-Hudson Yards,Manhattan,63,other,24
+nyc,New York,2026-12-18,MN0401,Chelsea-Hudson Yards,Manhattan,63,noise,14
+nyc,New York,2026-12-18,MN0401,Chelsea-Hudson Yards,Manhattan,63,parking,9
+nyc,New York,2026-12-18,MN0401,Chelsea-Hudson Yards,Manhattan,63,streets,7
+nyc,New York,2026-12-18,MN0401,Chelsea-Hudson Yards,Manhattan,63,water,3
+nyc,New York,2026-12-18,MN0401,Chelsea-Hudson Yards,Manhattan,63,trash,3
+nyc,New York,2026-12-18,MN0401,Chelsea-Hudson Yards,Manhattan,63,housing,3
+nyc,New York,2026-12-18,MN0301,Chinatown-Two Bridges,Manhattan,29,noise,12
+nyc,New York,2026-12-18,MN0301,Chinatown-Two Bridges,Manhattan,29,other,11
+nyc,New York,2026-12-18,BX0302,Claremont Village-Claremont (East),Bronx,48,other,21
+nyc,New York,2026-12-18,BX0302,Claremont Village-Claremont (East),Bronx,48,noise,16
+nyc,New York,2026-12-18,BX0302,Claremont Village-Claremont (East),Bronx,48,housing,7
+nyc,New York,2026-12-18,BK0204,Clinton Hill,Brooklyn,47,parking,21
+nyc,New York,2026-12-18,BK0204,Clinton Hill,Brooklyn,47,other,13
+nyc,New York,2026-12-18,BK0204,Clinton Hill,Brooklyn,47,noise,4
+nyc,New York,2026-12-18,BK0204,Clinton Hill,Brooklyn,47,streets,4
+nyc,New York,2026-12-18,BK0204,Clinton Hill,Brooklyn,47,trash,3
+nyc,New York,2026-12-18,QN0701,College Point,Queens,36,parking,20
+nyc,New York,2026-12-18,QN0701,College Point,Queens,36,other,9
+nyc,New York,2026-12-18,BX0401,Concourse-Concourse Village,Bronx,94,other,63
+nyc,New York,2026-12-18,BX0401,Concourse-Concourse Village,Bronx,94,noise,11
+nyc,New York,2026-12-18,BX0401,Concourse-Concourse Village,Bronx,94,parking,9
+nyc,New York,2026-12-18,BX0401,Concourse-Concourse Village,Bronx,94,water,3
+nyc,New York,2026-12-18,BX0401,Concourse-Concourse Village,Bronx,94,trash,3
+nyc,New York,2026-12-18,BX0401,Concourse-Concourse Village,Bronx,94,housing,3
+nyc,New York,2026-12-18,BK1302,Coney Island-Sea Gate,Brooklyn,30,other,16
+nyc,New York,2026-12-18,BK1302,Coney Island-Sea Gate,Brooklyn,30,parking,5
+nyc,New York,2026-12-18,BK1302,Coney Island-Sea Gate,Brooklyn,30,noise,5
+nyc,New York,2026-12-18,QN0402,Corona,Queens,50,parking,24
+nyc,New York,2026-12-18,QN0402,Corona,Queens,50,other,9
+nyc,New York,2026-12-18,QN0402,Corona,Queens,50,noise,5
+nyc,New York,2026-12-18,QN0402,Corona,Queens,50,streets,5
+nyc,New York,2026-12-18,QN0402,Corona,Queens,50,water,4
+nyc,New York,2026-12-18,BX0303,Crotona Park East,Bronx,59,other,26
+nyc,New York,2026-12-18,BX0303,Crotona Park East,Bronx,59,noise,13
+nyc,New York,2026-12-18,BX0303,Crotona Park East,Bronx,59,parking,9
+nyc,New York,2026-12-18,BX0303,Crotona Park East,Bronx,59,housing,4
+nyc,New York,2026-12-18,BX0303,Crotona Park East,Bronx,59,trash,4
+nyc,New York,2026-12-18,BK0802,Crown Heights (North),Brooklyn,159,other,103
+nyc,New York,2026-12-18,BK0802,Crown Heights (North),Brooklyn,159,noise,26
+nyc,New York,2026-12-18,BK0802,Crown Heights (North),Brooklyn,159,parking,11
+nyc,New York,2026-12-18,BK0802,Crown Heights (North),Brooklyn,159,trash,7
+nyc,New York,2026-12-18,BK0802,Crown Heights (North),Brooklyn,159,housing,6
+nyc,New York,2026-12-18,BK0802,Crown Heights (North),Brooklyn,159,streets,3
+nyc,New York,2026-12-18,BK0901,Crown Heights (South),Brooklyn,60,other,20
+nyc,New York,2026-12-18,BK0901,Crown Heights (South),Brooklyn,60,parking,14
+nyc,New York,2026-12-18,BK0901,Crown Heights (South),Brooklyn,60,noise,10
+nyc,New York,2026-12-18,BK0901,Crown Heights (South),Brooklyn,60,housing,7
+nyc,New York,2026-12-18,BK0901,Crown Heights (South),Brooklyn,60,streets,5
+nyc,New York,2026-12-18,BK0501,Cypress Hills,Brooklyn,77,parking,37
+nyc,New York,2026-12-18,BK0501,Cypress Hills,Brooklyn,77,noise,17
+nyc,New York,2026-12-18,BK0501,Cypress Hills,Brooklyn,77,other,11
+nyc,New York,2026-12-18,BK0501,Cypress Hills,Brooklyn,77,trash,4
+nyc,New York,2026-12-18,BK0501,Cypress Hills,Brooklyn,77,housing,4
+nyc,New York,2026-12-18,BK0501,Cypress Hills,Brooklyn,77,streets,3
+nyc,New York,2026-12-18,QN1103,Douglaston-Little Neck,Queens,24,parking,10
+nyc,New York,2026-12-18,QN1103,Douglaston-Little Neck,Queens,24,other,8
+nyc,New York,2026-12-18,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,84,parking,44
+nyc,New York,2026-12-18,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,84,other,17
+nyc,New York,2026-12-18,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,84,critters,7
+nyc,New York,2026-12-18,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,84,noise,6
+nyc,New York,2026-12-18,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,84,trash,6
+nyc,New York,2026-12-18,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,84,streets,4
+nyc,New York,2026-12-18,BK1002,Dyker Heights,Brooklyn,32,parking,18
+nyc,New York,2026-12-18,BK1002,Dyker Heights,Brooklyn,32,noise,5
+nyc,New York,2026-12-18,BK1002,Dyker Heights,Brooklyn,32,trees,4
+nyc,New York,2026-12-18,QN0302,East Elmhurst,Queens,29,parking,21
+nyc,New York,2026-12-18,QN0302,East Elmhurst,Queens,29,trash,3
+nyc,New York,2026-12-18,QN0302,East Elmhurst,Queens,29,other,3
+nyc,New York,2026-12-18,BK1701,East Flatbush-Erasmus,Brooklyn,74,other,27
+nyc,New York,2026-12-18,BK1701,East Flatbush-Erasmus,Brooklyn,74,noise,22
+nyc,New York,2026-12-18,BK1701,East Flatbush-Erasmus,Brooklyn,74,parking,11
+nyc,New York,2026-12-18,BK1701,East Flatbush-Erasmus,Brooklyn,74,streets,6
+nyc,New York,2026-12-18,BK1701,East Flatbush-Erasmus,Brooklyn,74,housing,3
+nyc,New York,2026-12-18,BK1701,East Flatbush-Erasmus,Brooklyn,74,trash,3
+nyc,New York,2026-12-18,BK1702,East Flatbush-Farragut,Brooklyn,28,other,10
+nyc,New York,2026-12-18,BK1702,East Flatbush-Farragut,Brooklyn,28,noise,6
+nyc,New York,2026-12-18,BK1702,East Flatbush-Farragut,Brooklyn,28,trash,6
+nyc,New York,2026-12-18,BK1702,East Flatbush-Farragut,Brooklyn,28,parking,5
+nyc,New York,2026-12-18,BK1704,East Flatbush-Remsen Village,Brooklyn,41,other,20
+nyc,New York,2026-12-18,BK1704,East Flatbush-Remsen Village,Brooklyn,41,parking,9
+nyc,New York,2026-12-18,BK1704,East Flatbush-Remsen Village,Brooklyn,41,noise,5
+nyc,New York,2026-12-18,BK1704,East Flatbush-Remsen Village,Brooklyn,41,water,3
+nyc,New York,2026-12-18,BK1703,East Flatbush-Rugby,Brooklyn,52,other,29
+nyc,New York,2026-12-18,BK1703,East Flatbush-Rugby,Brooklyn,52,parking,12
+nyc,New York,2026-12-18,BK1703,East Flatbush-Rugby,Brooklyn,52,noise,3
+nyc,New York,2026-12-18,BK1703,East Flatbush-Rugby,Brooklyn,52,housing,3
+nyc,New York,2026-12-18,QN0705,East Flushing,Queens,31,parking,13
+nyc,New York,2026-12-18,QN0705,East Flushing,Queens,31,streets,6
+nyc,New York,2026-12-18,QN0705,East Flushing,Queens,31,other,5
+nyc,New York,2026-12-18,QN0705,East Flushing,Queens,31,noise,4
+nyc,New York,2026-12-18,MN1102,East Harlem (North),Manhattan,95,other,52
+nyc,New York,2026-12-18,MN1102,East Harlem (North),Manhattan,95,noise,17
+nyc,New York,2026-12-18,MN1102,East Harlem (North),Manhattan,95,trash,9
+nyc,New York,2026-12-18,MN1102,East Harlem (North),Manhattan,95,housing,6
+nyc,New York,2026-12-18,MN1102,East Harlem (North),Manhattan,95,parking,6
+nyc,New York,2026-12-18,MN1101,East Harlem (South),Manhattan,59,other,26
+nyc,New York,2026-12-18,MN1101,East Harlem (South),Manhattan,59,noise,14
+nyc,New York,2026-12-18,MN1101,East Harlem (South),Manhattan,59,trash,6
+nyc,New York,2026-12-18,MN1101,East Harlem (South),Manhattan,59,housing,5
+nyc,New York,2026-12-18,MN1101,East Harlem (South),Manhattan,59,parking,4
+nyc,New York,2026-12-18,MN0604,East Midtown-Turtle Bay,Manhattan,53,other,22
+nyc,New York,2026-12-18,MN0604,East Midtown-Turtle Bay,Manhattan,53,noise,11
+nyc,New York,2026-12-18,MN0604,East Midtown-Turtle Bay,Manhattan,53,housing,9
+nyc,New York,2026-12-18,MN0604,East Midtown-Turtle Bay,Manhattan,53,parking,4
+nyc,New York,2026-12-18,MN0604,East Midtown-Turtle Bay,Manhattan,53,streets,4
+nyc,New York,2026-12-18,BK0502,East New York (North),Brooklyn,42,other,21
+nyc,New York,2026-12-18,BK0502,East New York (North),Brooklyn,42,parking,10
+nyc,New York,2026-12-18,BK0502,East New York (North),Brooklyn,42,trash,5
+nyc,New York,2026-12-18,BK0502,East New York (North),Brooklyn,42,housing,3
+nyc,New York,2026-12-18,BK0505,East New York-City Line,Brooklyn,60,other,38
+nyc,New York,2026-12-18,BK0505,East New York-City Line,Brooklyn,60,parking,8
+nyc,New York,2026-12-18,BK0505,East New York-City Line,Brooklyn,60,water,5
+nyc,New York,2026-12-18,BK0505,East New York-City Line,Brooklyn,60,trash,3
+nyc,New York,2026-12-18,BK0503,East New York-New Lots,Brooklyn,55,other,26
+nyc,New York,2026-12-18,BK0503,East New York-New Lots,Brooklyn,55,parking,11
+nyc,New York,2026-12-18,BK0503,East New York-New Lots,Brooklyn,55,noise,8
+nyc,New York,2026-12-18,BK0503,East New York-New Lots,Brooklyn,55,housing,4
+nyc,New York,2026-12-18,BK0503,East New York-New Lots,Brooklyn,55,trash,3
+nyc,New York,2026-12-18,MN0303,East Village,Manhattan,96,other,42
+nyc,New York,2026-12-18,MN0303,East Village,Manhattan,96,parking,23
+nyc,New York,2026-12-18,MN0303,East Village,Manhattan,96,noise,17
+nyc,New York,2026-12-18,MN0303,East Village,Manhattan,96,trash,4
+nyc,New York,2026-12-18,MN0303,East Village,Manhattan,96,housing,3
+nyc,New York,2026-12-18,MN0303,East Village,Manhattan,96,streets,3
+nyc,New York,2026-12-18,BK0104,East Williamsburg,Brooklyn,59,parking,18
+nyc,New York,2026-12-18,BK0104,East Williamsburg,Brooklyn,59,other,15
+nyc,New York,2026-12-18,BK0104,East Williamsburg,Brooklyn,59,noise,15
+nyc,New York,2026-12-18,BK0104,East Williamsburg,Brooklyn,59,water,3
+nyc,New York,2026-12-18,BK0104,East Williamsburg,Brooklyn,59,streets,3
+nyc,New York,2026-12-18,BK0104,East Williamsburg,Brooklyn,59,trash,3
+nyc,New York,2026-12-18,BX1202,Eastchester-Edenwald-Baychester,Bronx,47,parking,17
+nyc,New York,2026-12-18,BX1202,Eastchester-Edenwald-Baychester,Bronx,47,other,12
+nyc,New York,2026-12-18,BX1202,Eastchester-Edenwald-Baychester,Bronx,47,noise,7
+nyc,New York,2026-12-18,BX1202,Eastchester-Edenwald-Baychester,Bronx,47,housing,4
+nyc,New York,2026-12-18,BX1202,Eastchester-Edenwald-Baychester,Bronx,47,trash,3
+nyc,New York,2026-12-18,QN0401,Elmhurst,Queens,94,other,45
+nyc,New York,2026-12-18,QN0401,Elmhurst,Queens,94,parking,16
+nyc,New York,2026-12-18,QN0401,Elmhurst,Queens,94,noise,14
+nyc,New York,2026-12-18,QN0401,Elmhurst,Queens,94,housing,11
+nyc,New York,2026-12-18,QN0401,Elmhurst,Queens,94,streets,4
+nyc,New York,2026-12-18,QN1401,Far Rockaway-Bayswater,Queens,54,other,33
+nyc,New York,2026-12-18,QN1401,Far Rockaway-Bayswater,Queens,54,parking,10
+nyc,New York,2026-12-18,QN1401,Far Rockaway-Bayswater,Queens,54,housing,3
+nyc,New York,2026-12-18,QN1401,Far Rockaway-Bayswater,Queens,54,noise,3
+nyc,New York,2026-12-18,MN0101,Financial District-Battery Park City,Manhattan,71,other,30
+nyc,New York,2026-12-18,MN0101,Financial District-Battery Park City,Manhattan,71,parking,24
+nyc,New York,2026-12-18,MN0101,Financial District-Battery Park City,Manhattan,71,noise,12
+nyc,New York,2026-12-18,MN0101,Financial District-Battery Park City,Manhattan,71,housing,3
+nyc,New York,2026-12-18,BK1401,Flatbush,Brooklyn,170,other,102
+nyc,New York,2026-12-18,BK1401,Flatbush,Brooklyn,170,noise,25
+nyc,New York,2026-12-18,BK1401,Flatbush,Brooklyn,170,parking,21
+nyc,New York,2026-12-18,BK1401,Flatbush,Brooklyn,170,housing,14
+nyc,New York,2026-12-18,BK1401,Flatbush,Brooklyn,170,streets,4
+nyc,New York,2026-12-18,BK1401,Flatbush,Brooklyn,170,trash,3
+nyc,New York,2026-12-18,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,73,other,22
+nyc,New York,2026-12-18,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,73,parking,21
+nyc,New York,2026-12-18,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,73,noise,7
+nyc,New York,2026-12-18,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,73,water,7
+nyc,New York,2026-12-18,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,73,trash,6
+nyc,New York,2026-12-18,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,73,critters,3
+nyc,New York,2026-12-18,BK1801,Flatlands,Brooklyn,47,parking,21
+nyc,New York,2026-12-18,BK1801,Flatlands,Brooklyn,47,other,11
+nyc,New York,2026-12-18,BK1801,Flatlands,Brooklyn,47,noise,10
+nyc,New York,2026-12-18,BK1801,Flatlands,Brooklyn,47,streets,3
+nyc,New York,2026-12-18,QN0707,Flushing-Willets Point,Queens,33,other,11
+nyc,New York,2026-12-18,QN0707,Flushing-Willets Point,Queens,33,parking,11
+nyc,New York,2026-12-18,QN0707,Flushing-Willets Point,Queens,33,housing,4
+nyc,New York,2026-12-18,BX0503,Fordham Heights,Bronx,63,other,50
+nyc,New York,2026-12-18,BX0503,Fordham Heights,Bronx,63,housing,4
+nyc,New York,2026-12-18,BX0503,Fordham Heights,Bronx,63,parking,4
+nyc,New York,2026-12-18,QN0602,Forest Hills,Queens,77,other,24
+nyc,New York,2026-12-18,QN0602,Forest Hills,Queens,77,parking,24
+nyc,New York,2026-12-18,QN0602,Forest Hills,Queens,77,noise,13
+nyc,New York,2026-12-18,QN0602,Forest Hills,Queens,77,streets,5
+nyc,New York,2026-12-18,QN0602,Forest Hills,Queens,77,water,4
+nyc,New York,2026-12-18,QN0602,Forest Hills,Queens,77,trash,4
+nyc,New York,2026-12-18,QN0602,Forest Hills,Queens,77,housing,3
+nyc,New York,2026-12-18,BK0203,Fort Greene,Brooklyn,53,noise,21
+nyc,New York,2026-12-18,BK0203,Fort Greene,Brooklyn,53,parking,17
+nyc,New York,2026-12-18,BK0203,Fort Greene,Brooklyn,53,other,11
+nyc,New York,2026-12-18,BK0203,Fort Greene,Brooklyn,53,streets,3
+nyc,New York,2026-12-18,QN0803,Fresh Meadows-Utopia,Queens,10,parking,4
+nyc,New York,2026-12-18,QN0803,Fresh Meadows-Utopia,Queens,10,trash,3
+nyc,New York,2026-12-18,QN1301,Glen Oaks-Floral Park-New Hyde Park,Queens,21,parking,12
+nyc,New York,2026-12-18,QN1301,Glen Oaks-Floral Park-New Hyde Park,Queens,21,trees,3
+nyc,New York,2026-12-18,QN0503,Glendale,Queens,57,parking,25
+nyc,New York,2026-12-18,QN0503,Glendale,Queens,57,other,11
+nyc,New York,2026-12-18,QN0503,Glendale,Queens,57,housing,6
+nyc,New York,2026-12-18,QN0503,Glendale,Queens,57,trash,6
+nyc,New York,2026-12-18,QN0503,Glendale,Queens,57,streets,4
+nyc,New York,2026-12-18,QN0503,Glendale,Queens,57,noise,3
+nyc,New York,2026-12-18,MN0602,Gramercy,Manhattan,43,other,29
+nyc,New York,2026-12-18,MN0602,Gramercy,Manhattan,43,housing,5
+nyc,New York,2026-12-18,MN0602,Gramercy,Manhattan,43,streets,3
+nyc,New York,2026-12-18,SI0201,Grasmere-Arrochar-South Beach-Dongan Hills,Staten Island,23,parking,9
+nyc,New York,2026-12-18,SI0201,Grasmere-Arrochar-South Beach-Dongan Hills,Staten Island,23,noise,5
+nyc,New York,2026-12-18,SI0201,Grasmere-Arrochar-South Beach-Dongan Hills,Staten Island,23,streets,4
+nyc,New York,2026-12-18,BK1501,Gravesend (East)-Homecrest,Brooklyn,59,parking,32
+nyc,New York,2026-12-18,BK1501,Gravesend (East)-Homecrest,Brooklyn,59,other,11
+nyc,New York,2026-12-18,BK1501,Gravesend (East)-Homecrest,Brooklyn,59,noise,10
+nyc,New York,2026-12-18,BK1301,Gravesend (South),Brooklyn,16,other,7
+nyc,New York,2026-12-18,BK1301,Gravesend (South),Brooklyn,16,parking,4
+nyc,New York,2026-12-18,BK1103,Gravesend (West),Brooklyn,72,parking,32
+nyc,New York,2026-12-18,BK1103,Gravesend (West),Brooklyn,72,other,19
+nyc,New York,2026-12-18,BK1103,Gravesend (West),Brooklyn,72,noise,8
+nyc,New York,2026-12-18,BK1103,Gravesend (West),Brooklyn,72,trash,4
+nyc,New York,2026-12-18,BK1103,Gravesend (West),Brooklyn,72,streets,3
+nyc,New York,2026-12-18,BK1103,Gravesend (West),Brooklyn,72,housing,3
+nyc,New York,2026-12-18,SI0302,Great Kills-Eltingville,Staten Island,17,parking,6
+nyc,New York,2026-12-18,SI0302,Great Kills-Eltingville,Staten Island,17,streets,4
+nyc,New York,2026-12-18,SI0302,Great Kills-Eltingville,Staten Island,17,water,3
+nyc,New York,2026-12-18,BK0101,Greenpoint,Brooklyn,95,parking,43
+nyc,New York,2026-12-18,BK0101,Greenpoint,Brooklyn,95,other,15
+nyc,New York,2026-12-18,BK0101,Greenpoint,Brooklyn,95,noise,14
+nyc,New York,2026-12-18,BK0101,Greenpoint,Brooklyn,95,streets,11
+nyc,New York,2026-12-18,BK0101,Greenpoint,Brooklyn,95,trash,4
+nyc,New York,2026-12-18,BK0101,Greenpoint,Brooklyn,95,critters,4
+nyc,New York,2026-12-18,MN0202,Greenwich Village,Manhattan,37,other,18
+nyc,New York,2026-12-18,MN0202,Greenwich Village,Manhattan,37,trash,7
+nyc,New York,2026-12-18,MN0202,Greenwich Village,Manhattan,37,noise,5
+nyc,New York,2026-12-18,MN0202,Greenwich Village,Manhattan,37,parking,3
+nyc,New York,2026-12-18,MN0903,Hamilton Heights-Sugar Hill,Manhattan,106,other,50
+nyc,New York,2026-12-18,MN0903,Hamilton Heights-Sugar Hill,Manhattan,106,noise,37
+nyc,New York,2026-12-18,MN0903,Hamilton Heights-Sugar Hill,Manhattan,106,parking,6
+nyc,New York,2026-12-18,MN0903,Hamilton Heights-Sugar Hill,Manhattan,106,housing,5
+nyc,New York,2026-12-18,MN0903,Hamilton Heights-Sugar Hill,Manhattan,106,trash,4
+nyc,New York,2026-12-18,MN1002,Harlem (North),Manhattan,151,other,110
+nyc,New York,2026-12-18,MN1002,Harlem (North),Manhattan,151,noise,22
+nyc,New York,2026-12-18,MN1002,Harlem (North),Manhattan,151,housing,10
+nyc,New York,2026-12-18,MN1002,Harlem (North),Manhattan,151,parking,4
+nyc,New York,2026-12-18,MN1001,Harlem (South),Manhattan,127,other,51
+nyc,New York,2026-12-18,MN1001,Harlem (South),Manhattan,127,parking,32
+nyc,New York,2026-12-18,MN1001,Harlem (South),Manhattan,127,noise,29
+nyc,New York,2026-12-18,MN1001,Harlem (South),Manhattan,127,housing,8
+nyc,New York,2026-12-18,MN1001,Harlem (South),Manhattan,127,streets,3
+nyc,New York,2026-12-18,MN0402,Hell's Kitchen,Manhattan,77,other,40
+nyc,New York,2026-12-18,MN0402,Hell's Kitchen,Manhattan,77,noise,13
+nyc,New York,2026-12-18,MN0402,Hell's Kitchen,Manhattan,77,parking,11
+nyc,New York,2026-12-18,MN0402,Hell's Kitchen,Manhattan,77,housing,7
+nyc,New York,2026-12-18,MN0402,Hell's Kitchen,Manhattan,77,streets,3
+nyc,New York,2026-12-18,BX0402,Highbridge,Bronx,86,other,43
+nyc,New York,2026-12-18,BX0402,Highbridge,Bronx,86,noise,20
+nyc,New York,2026-12-18,BX0402,Highbridge,Bronx,86,parking,9
+nyc,New York,2026-12-18,BX0402,Highbridge,Bronx,86,housing,7
+nyc,New York,2026-12-18,BX0402,Highbridge,Bronx,86,trash,5
+nyc,New York,2026-12-18,QN1206,Hollis,Queens,21,parking,8
+nyc,New York,2026-12-18,QN1206,Hollis,Queens,21,other,5
+nyc,New York,2026-12-18,QN1206,Hollis,Queens,21,streets,4
+nyc,New York,2026-12-18,QN1003,Howard Beach-Lindenwood,Queens,26,parking,11
+nyc,New York,2026-12-18,QN1003,Howard Beach-Lindenwood,Queens,26,streets,5
+nyc,New York,2026-12-18,QN1003,Howard Beach-Lindenwood,Queens,26,water,3
+nyc,New York,2026-12-18,BX0201,Hunts Point,Bronx,35,other,16
+nyc,New York,2026-12-18,BX0201,Hunts Point,Bronx,35,parking,5
+nyc,New York,2026-12-18,BX0201,Hunts Point,Bronx,35,trash,5
+nyc,New York,2026-12-18,BX0201,Hunts Point,Bronx,35,noise,4
+nyc,New York,2026-12-18,BX0201,Hunts Point,Bronx,35,streets,3
+nyc,New York,2026-12-18,MN1203,Inwood,Manhattan,70,other,34
+nyc,New York,2026-12-18,MN1203,Inwood,Manhattan,70,noise,17
+nyc,New York,2026-12-18,MN1203,Inwood,Manhattan,70,parking,7
+nyc,New York,2026-12-18,MN1203,Inwood,Manhattan,70,housing,4
+nyc,New York,2026-12-18,MN1203,Inwood,Manhattan,70,trash,3
+nyc,New York,2026-12-18,QN0301,Jackson Heights,Queens,120,other,41
+nyc,New York,2026-12-18,QN0301,Jackson Heights,Queens,120,noise,40
+nyc,New York,2026-12-18,QN0301,Jackson Heights,Queens,120,parking,26
+nyc,New York,2026-12-18,QN0301,Jackson Heights,Queens,120,trash,6
+nyc,New York,2026-12-18,QN0301,Jackson Heights,Queens,120,housing,3
+nyc,New York,2026-12-18,QN1201,Jamaica,Queens,70,other,28
+nyc,New York,2026-12-18,QN1201,Jamaica,Queens,70,parking,19
+nyc,New York,2026-12-18,QN1201,Jamaica,Queens,70,housing,8
+nyc,New York,2026-12-18,QN1201,Jamaica,Queens,70,noise,5
+nyc,New York,2026-12-18,QN1201,Jamaica,Queens,70,trash,4
+nyc,New York,2026-12-18,QN1201,Jamaica,Queens,70,water,3
+nyc,New York,2026-12-18,QN0804,Jamaica Estates-Holliswood,Queens,15,streets,4
+nyc,New York,2026-12-18,QN0804,Jamaica Estates-Holliswood,Queens,15,housing,3
+nyc,New York,2026-12-18,QN0804,Jamaica Estates-Holliswood,Queens,15,parking,3
+nyc,New York,2026-12-18,QN0805,Jamaica Hills-Briarwood,Queens,52,parking,31
+nyc,New York,2026-12-18,QN0805,Jamaica Hills-Briarwood,Queens,52,streets,5
+nyc,New York,2026-12-18,QN0805,Jamaica Hills-Briarwood,Queens,52,other,4
+nyc,New York,2026-12-18,QN0805,Jamaica Hills-Briarwood,Queens,52,water,4
+nyc,New York,2026-12-18,QN0805,Jamaica Hills-Briarwood,Queens,52,trash,3
+nyc,New York,2026-12-18,QN0805,Jamaica Hills-Briarwood,Queens,52,housing,3
+nyc,New York,2026-12-18,QN8381,John F. Kennedy International Airport,Queens,8,other,8
+nyc,New York,2026-12-18,BK1203,Kensington,Brooklyn,34,other,11
+nyc,New York,2026-12-18,BK1203,Kensington,Brooklyn,34,parking,8
+nyc,New York,2026-12-18,BK1203,Kensington,Brooklyn,34,noise,5
+nyc,New York,2026-12-18,BK1203,Kensington,Brooklyn,34,water,3
+nyc,New York,2026-12-18,BK1203,Kensington,Brooklyn,34,streets,3
+nyc,New York,2026-12-18,QN0901,Kew Gardens,Queens,34,noise,15
+nyc,New York,2026-12-18,QN0901,Kew Gardens,Queens,34,other,14
+nyc,New York,2026-12-18,QN0901,Kew Gardens,Queens,34,parking,3
+nyc,New York,2026-12-18,QN0801,Kew Gardens Hills,Queens,32,other,19
+nyc,New York,2026-12-18,QN0801,Kew Gardens Hills,Queens,32,noise,3
+nyc,New York,2026-12-18,QN0801,Kew Gardens Hills,Queens,32,streets,3
+nyc,New York,2026-12-18,QN0801,Kew Gardens Hills,Queens,32,parking,3
+nyc,New York,2026-12-18,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,85,parking,39
+nyc,New York,2026-12-18,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,85,other,30
+nyc,New York,2026-12-18,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,85,noise,9
+nyc,New York,2026-12-18,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,85,housing,3
+nyc,New York,2026-12-18,BX0802,Kingsbridge-Marble Hill,Bronx,59,noise,20
+nyc,New York,2026-12-18,BX0802,Kingsbridge-Marble Hill,Bronx,59,other,19
+nyc,New York,2026-12-18,BX0802,Kingsbridge-Marble Hill,Bronx,59,parking,8
+nyc,New York,2026-12-18,BX0802,Kingsbridge-Marble Hill,Bronx,59,critters,5
+nyc,New York,2026-12-18,BX0802,Kingsbridge-Marble Hill,Bronx,59,streets,4
+nyc,New York,2026-12-18,BX0802,Kingsbridge-Marble Hill,Bronx,59,water,3
+nyc,New York,2026-12-18,QN8081,LaGuardia Airport,Queens,5,other,5
+nyc,New York,2026-12-18,QN1305,Laurelton,Queens,23,other,7
+nyc,New York,2026-12-18,QN1305,Laurelton,Queens,23,streets,5
+nyc,New York,2026-12-18,QN1305,Laurelton,Queens,23,water,4
+nyc,New York,2026-12-18,QN1305,Laurelton,Queens,23,parking,3
+nyc,New York,2026-12-18,QN0201,Long Island City-Hunters Point,Queens,65,parking,39
+nyc,New York,2026-12-18,QN0201,Long Island City-Hunters Point,Queens,65,other,10
+nyc,New York,2026-12-18,QN0201,Long Island City-Hunters Point,Queens,65,noise,4
+nyc,New York,2026-12-18,QN0201,Long Island City-Hunters Point,Queens,65,streets,4
+nyc,New York,2026-12-18,QN0201,Long Island City-Hunters Point,Queens,65,trash,3
+nyc,New York,2026-12-18,BX0202,Longwood,Bronx,67,other,45
+nyc,New York,2026-12-18,BX0202,Longwood,Bronx,67,parking,7
+nyc,New York,2026-12-18,BX0202,Longwood,Bronx,67,noise,5
+nyc,New York,2026-12-18,BX0202,Longwood,Bronx,67,housing,5
+nyc,New York,2026-12-18,BX0202,Longwood,Bronx,67,streets,4
+nyc,New York,2026-12-18,MN0302,Lower East Side,Manhattan,126,streets,80
+nyc,New York,2026-12-18,MN0302,Lower East Side,Manhattan,126,other,21
+nyc,New York,2026-12-18,MN0302,Lower East Side,Manhattan,126,noise,10
+nyc,New York,2026-12-18,MN0302,Lower East Side,Manhattan,126,parking,9
+nyc,New York,2026-12-18,BK1502,Madison,Brooklyn,38,other,22
+nyc,New York,2026-12-18,BK1502,Madison,Brooklyn,38,parking,10
+nyc,New York,2026-12-18,MN0902,Manhattanville-West Harlem,Manhattan,40,other,15
+nyc,New York,2026-12-18,MN0902,Manhattanville-West Harlem,Manhattan,40,noise,9
+nyc,New York,2026-12-18,MN0902,Manhattanville-West Harlem,Manhattan,40,parking,5
+nyc,New York,2026-12-18,MN0902,Manhattanville-West Harlem,Manhattan,40,streets,3
+nyc,New York,2026-12-18,BK1204,Mapleton-Midwood (West),Brooklyn,28,water,9
+nyc,New York,2026-12-18,BK1204,Mapleton-Midwood (West),Brooklyn,28,other,6
+nyc,New York,2026-12-18,BK1204,Mapleton-Midwood (West),Brooklyn,28,parking,4
+nyc,New York,2026-12-18,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,34,parking,16
+nyc,New York,2026-12-18,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,34,other,11
+nyc,New York,2026-12-18,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,34,trash,3
+nyc,New York,2026-12-18,SI0107,Mariner's Harbor-Arlington-Graniteville,Staten Island,22,parking,7
+nyc,New York,2026-12-18,SI0107,Mariner's Harbor-Arlington-Graniteville,Staten Island,22,trash,5
+nyc,New York,2026-12-18,SI0107,Mariner's Harbor-Arlington-Graniteville,Staten Island,22,other,4
+nyc,New York,2026-12-18,QN0501,Maspeth,Queens,51,parking,43
+nyc,New York,2026-12-18,QN0501,Maspeth,Queens,51,water,3
+nyc,New York,2026-12-18,BX0102,Melrose,Bronx,93,other,49
+nyc,New York,2026-12-18,BX0102,Melrose,Bronx,93,noise,16
+nyc,New York,2026-12-18,BX0102,Melrose,Bronx,93,parking,11
+nyc,New York,2026-12-18,BX0102,Melrose,Bronx,93,streets,9
+nyc,New York,2026-12-18,BX0102,Melrose,Bronx,93,housing,6
+nyc,New York,2026-12-18,QN0504,Middle Village,Queens,59,other,25
+nyc,New York,2026-12-18,QN0504,Middle Village,Queens,59,parking,18
+nyc,New York,2026-12-18,QN0504,Middle Village,Queens,59,trash,5
+nyc,New York,2026-12-18,QN0504,Middle Village,Queens,59,noise,4
+nyc,New York,2026-12-18,QN0504,Middle Village,Queens,59,streets,4
+nyc,New York,2026-12-18,MN0501,Midtown South-Flatiron-Union Square,Manhattan,43,other,28
+nyc,New York,2026-12-18,MN0501,Midtown South-Flatiron-Union Square,Manhattan,43,noise,6
+nyc,New York,2026-12-18,MN0501,Midtown South-Flatiron-Union Square,Manhattan,43,parking,4
+nyc,New York,2026-12-18,MN0502,Midtown-Times Square,Manhattan,126,other,84
+nyc,New York,2026-12-18,MN0502,Midtown-Times Square,Manhattan,126,parking,16
+nyc,New York,2026-12-18,MN0502,Midtown-Times Square,Manhattan,126,noise,12
+nyc,New York,2026-12-18,MN0502,Midtown-Times Square,Manhattan,126,streets,6
+nyc,New York,2026-12-18,MN0502,Midtown-Times Square,Manhattan,126,housing,4
+nyc,New York,2026-12-18,MN0502,Midtown-Times Square,Manhattan,126,water,3
+nyc,New York,2026-12-18,BK1403,Midwood,Brooklyn,61,other,21
+nyc,New York,2026-12-18,BK1403,Midwood,Brooklyn,61,parking,13
+nyc,New York,2026-12-18,BK1403,Midwood,Brooklyn,61,noise,9
+nyc,New York,2026-12-18,BK1403,Midwood,Brooklyn,61,water,7
+nyc,New York,2026-12-18,BK1403,Midwood,Brooklyn,61,housing,5
+nyc,New York,2026-12-18,MN0901,Morningside Heights,Manhattan,57,other,46
+nyc,New York,2026-12-18,MN0901,Morningside Heights,Manhattan,57,housing,6
+nyc,New York,2026-12-18,MN0901,Morningside Heights,Manhattan,57,parking,4
+nyc,New York,2026-12-18,BX1102,Morris Park,Bronx,32,parking,17
+nyc,New York,2026-12-18,BX1102,Morris Park,Bronx,32,other,6
+nyc,New York,2026-12-18,BX1102,Morris Park,Bronx,32,water,3
+nyc,New York,2026-12-18,BX1102,Morris Park,Bronx,32,noise,3
+nyc,New York,2026-12-18,BX0301,Morrisania,Bronx,82,other,58
+nyc,New York,2026-12-18,BX0301,Morrisania,Bronx,82,noise,10
+nyc,New York,2026-12-18,BX0301,Morrisania,Bronx,82,parking,5
+nyc,New York,2026-12-18,BX0301,Morrisania,Bronx,82,housing,4
+nyc,New York,2026-12-18,BX0301,Morrisania,Bronx,82,trash,3
+nyc,New York,2026-12-18,BX0101,Mott Haven-Port Morris,Bronx,54,other,25
+nyc,New York,2026-12-18,BX0101,Mott Haven-Port Morris,Bronx,54,noise,14
+nyc,New York,2026-12-18,BX0101,Mott Haven-Port Morris,Bronx,54,parking,6
+nyc,New York,2026-12-18,BX0101,Mott Haven-Port Morris,Bronx,54,streets,5
+nyc,New York,2026-12-18,BX0101,Mott Haven-Port Morris,Bronx,54,housing,3
+nyc,New York,2026-12-18,BX0403,Mount Eden-Claremont (West),Bronx,90,other,54
+nyc,New York,2026-12-18,BX0403,Mount Eden-Claremont (West),Bronx,90,parking,13
+nyc,New York,2026-12-18,BX0403,Mount Eden-Claremont (West),Bronx,90,noise,12
+nyc,New York,2026-12-18,BX0403,Mount Eden-Claremont (West),Bronx,90,housing,7
+nyc,New York,2026-12-18,BX0502,Mount Hope,Bronx,110,other,65
+nyc,New York,2026-12-18,BX0502,Mount Hope,Bronx,110,noise,25
+nyc,New York,2026-12-18,BX0502,Mount Hope,Bronx,110,parking,12
+nyc,New York,2026-12-18,BX0502,Mount Hope,Bronx,110,housing,5
+nyc,New York,2026-12-18,QN0704,Murray Hill-Broadway Flushing,Queens,41,parking,21
+nyc,New York,2026-12-18,QN0704,Murray Hill-Broadway Flushing,Queens,41,other,7
+nyc,New York,2026-12-18,QN0704,Murray Hill-Broadway Flushing,Queens,41,trash,6
+nyc,New York,2026-12-18,QN0704,Murray Hill-Broadway Flushing,Queens,41,noise,4
+nyc,New York,2026-12-18,MN0603,Murray Hill-Kips Bay,Manhattan,81,noise,40
+nyc,New York,2026-12-18,MN0603,Murray Hill-Kips Bay,Manhattan,81,other,23
+nyc,New York,2026-12-18,MN0603,Murray Hill-Kips Bay,Manhattan,81,parking,7
+nyc,New York,2026-12-18,MN0603,Murray Hill-Kips Bay,Manhattan,81,critters,6
+nyc,New York,2026-12-18,SI0202,New Dorp-Midland Beach,Staten Island,14,parking,3
+nyc,New York,2026-12-18,SI0202,New Dorp-Midland Beach,Staten Island,14,water,3
+nyc,New York,2026-12-18,SI0202,New Dorp-Midland Beach,Staten Island,14,noise,3
+nyc,New York,2026-12-18,SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,23,parking,7
+nyc,New York,2026-12-18,SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,23,trash,6
+nyc,New York,2026-12-18,SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,23,streets,5
+nyc,New York,2026-12-18,QN0303,North Corona,Queens,37,parking,15
+nyc,New York,2026-12-18,QN0303,North Corona,Queens,37,other,8
+nyc,New York,2026-12-18,QN0303,North Corona,Queens,37,trash,7
+nyc,New York,2026-12-18,QN0303,North Corona,Queens,37,streets,4
+nyc,New York,2026-12-18,BX0703,Norwood,Bronx,78,other,57
+nyc,New York,2026-12-18,BX0703,Norwood,Bronx,78,parking,8
+nyc,New York,2026-12-18,BX0703,Norwood,Bronx,78,noise,4
+nyc,New York,2026-12-18,BX0703,Norwood,Bronx,78,housing,3
+nyc,New York,2026-12-18,QN1104,Oakland Gardens-Hollis Hills,Queens,23,parking,14
+nyc,New York,2026-12-18,QN1104,Oakland Gardens-Hollis Hills,Queens,23,streets,3
+nyc,New York,2026-12-18,QN1104,Oakland Gardens-Hollis Hills,Queens,23,other,3
+nyc,New York,2026-12-18,SI0301,Oakwood-Richmondtown,Staten Island,11,streets,4
+nyc,New York,2026-12-18,BK1601,Ocean Hill,Brooklyn,75,other,28
+nyc,New York,2026-12-18,BK1601,Ocean Hill,Brooklyn,75,noise,20
+nyc,New York,2026-12-18,BK1601,Ocean Hill,Brooklyn,75,parking,18
+nyc,New York,2026-12-18,BK1601,Ocean Hill,Brooklyn,75,housing,3
+nyc,New York,2026-12-18,QN0102,Old Astoria-Hallets Point,Queens,27,other,10
+nyc,New York,2026-12-18,QN0102,Old Astoria-Hallets Point,Queens,27,noise,7
+nyc,New York,2026-12-18,QN0102,Old Astoria-Hallets Point,Queens,27,parking,6
+nyc,New York,2026-12-18,QN0102,Old Astoria-Hallets Point,Queens,27,trash,4
+nyc,New York,2026-12-18,QN1002,Ozone Park,Queens,27,parking,14
+nyc,New York,2026-12-18,QN1002,Ozone Park,Queens,27,noise,4
+nyc,New York,2026-12-18,QN1002,Ozone Park,Queens,27,trash,3
+nyc,New York,2026-12-18,QN0904,Ozone Park (North),Queens,35,parking,19
+nyc,New York,2026-12-18,QN0904,Ozone Park (North),Queens,35,other,8
+nyc,New York,2026-12-18,QN0904,Ozone Park (North),Queens,35,housing,3
+nyc,New York,2026-12-18,BK0602,Park Slope,Brooklyn,82,parking,22
+nyc,New York,2026-12-18,BK0602,Park Slope,Brooklyn,82,other,20
+nyc,New York,2026-12-18,BK0602,Park Slope,Brooklyn,82,streets,16
+nyc,New York,2026-12-18,BK0602,Park Slope,Brooklyn,82,noise,9
+nyc,New York,2026-12-18,BK0602,Park Slope,Brooklyn,82,trash,5
+nyc,New York,2026-12-18,BK0602,Park Slope,Brooklyn,82,housing,4
+nyc,New York,2026-12-18,BK0602,Park Slope,Brooklyn,82,water,4
+nyc,New York,2026-12-18,BX0904,Parkchester,Bronx,25,other,18
+nyc,New York,2026-12-18,BX0904,Parkchester,Bronx,25,noise,4
+nyc,New York,2026-12-18,BX1003,Pelham Bay-Country Club-City Island,Bronx,33,parking,15
+nyc,New York,2026-12-18,BX1003,Pelham Bay-Country Club-City Island,Bronx,33,other,11
+nyc,New York,2026-12-18,BX1003,Pelham Bay-Country Club-City Island,Bronx,33,trash,3
+nyc,New York,2026-12-18,BX1103,Pelham Gardens,Bronx,19,parking,7
+nyc,New York,2026-12-18,BX1103,Pelham Gardens,Bronx,19,other,6
+nyc,New York,2026-12-18,BX1101,Pelham Parkway-Van Nest,Bronx,45,other,24
+nyc,New York,2026-12-18,BX1101,Pelham Parkway-Van Nest,Bronx,45,parking,8
+nyc,New York,2026-12-18,BX1101,Pelham Parkway-Van Nest,Bronx,45,noise,7
+nyc,New York,2026-12-18,BX1101,Pelham Parkway-Van Nest,Bronx,45,streets,3
+nyc,New York,2026-12-18,QN0802,Pomonok-Electchester-Hillcrest,Queens,47,noise,30
+nyc,New York,2026-12-18,QN0802,Pomonok-Electchester-Hillcrest,Queens,47,parking,9
+nyc,New York,2026-12-18,QN0802,Pomonok-Electchester-Hillcrest,Queens,47,trash,3
+nyc,New York,2026-12-18,SI0106,Port Richmond,Staten Island,31,other,9
+nyc,New York,2026-12-18,SI0106,Port Richmond,Staten Island,31,parking,9
+nyc,New York,2026-12-18,SI0106,Port Richmond,Staten Island,31,housing,3
+nyc,New York,2026-12-18,SI0106,Port Richmond,Staten Island,31,trash,3
+nyc,New York,2026-12-18,BK0801,Prospect Heights,Brooklyn,29,streets,13
+nyc,New York,2026-12-18,BK0801,Prospect Heights,Brooklyn,29,parking,5
+nyc,New York,2026-12-18,BK0801,Prospect Heights,Brooklyn,29,trash,4
+nyc,New York,2026-12-18,BK0801,Prospect Heights,Brooklyn,29,noise,3
+nyc,New York,2026-12-18,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,64,other,22
+nyc,New York,2026-12-18,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,64,noise,16
+nyc,New York,2026-12-18,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,64,parking,12
+nyc,New York,2026-12-18,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,64,housing,5
+nyc,New York,2026-12-18,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,64,water,4
+nyc,New York,2026-12-18,BK5591,Prospect Park,Brooklyn,4,other,3
+nyc,New York,2026-12-18,QN1303,Queens Village,Queens,68,water,29
+nyc,New York,2026-12-18,QN1303,Queens Village,Queens,68,parking,12
+nyc,New York,2026-12-18,QN1303,Queens Village,Queens,68,other,8
+nyc,New York,2026-12-18,QN1303,Queens Village,Queens,68,housing,5
+nyc,New York,2026-12-18,QN1303,Queens Village,Queens,68,trash,4
+nyc,New York,2026-12-18,QN1303,Queens Village,Queens,68,streets,4
+nyc,New York,2026-12-18,QN1303,Queens Village,Queens,68,trees,4
+nyc,New York,2026-12-18,QN0706,Queensboro Hill,Queens,14,parking,7
+nyc,New York,2026-12-18,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,46,parking,14
+nyc,New York,2026-12-18,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,46,other,13
+nyc,New York,2026-12-18,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,46,noise,9
+nyc,New York,2026-12-18,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,46,water,4
+nyc,New York,2026-12-18,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,46,trash,3
+nyc,New York,2026-12-18,QN0601,Rego Park,Queens,35,parking,15
+nyc,New York,2026-12-18,QN0601,Rego Park,Queens,35,other,10
+nyc,New York,2026-12-18,QN0601,Rego Park,Queens,35,housing,4
+nyc,New York,2026-12-18,QN0902,Richmond Hill,Queens,30,parking,17
+nyc,New York,2026-12-18,QN0902,Richmond Hill,Queens,30,streets,4
+nyc,New York,2026-12-18,QN0902,Richmond Hill,Queens,30,noise,4
+nyc,New York,2026-12-18,QN0902,Richmond Hill,Queens,30,other,3
+nyc,New York,2026-12-18,QN0502,Ridgewood,Queens,83,other,24
+nyc,New York,2026-12-18,QN0502,Ridgewood,Queens,83,parking,23
+nyc,New York,2026-12-18,QN0502,Ridgewood,Queens,83,noise,19
+nyc,New York,2026-12-18,QN0502,Ridgewood,Queens,83,trash,6
+nyc,New York,2026-12-18,QN0502,Ridgewood,Queens,83,streets,5
+nyc,New York,2026-12-18,BX0803,Riverdale-Spuyten Duyvil,Bronx,59,other,30
+nyc,New York,2026-12-18,BX0803,Riverdale-Spuyten Duyvil,Bronx,59,parking,13
+nyc,New York,2026-12-18,BX0803,Riverdale-Spuyten Duyvil,Bronx,59,housing,7
+nyc,New York,2026-12-18,BX0803,Riverdale-Spuyten Duyvil,Bronx,59,water,3
+nyc,New York,2026-12-18,BX0803,Riverdale-Spuyten Duyvil,Bronx,59,noise,3
+nyc,New York,2026-12-18,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,28,noise,9
+nyc,New York,2026-12-18,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,28,other,9
+nyc,New York,2026-12-18,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,28,housing,4
+nyc,New York,2026-12-18,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,18,trash,10
+nyc,New York,2026-12-18,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,18,parking,6
+nyc,New York,2026-12-18,QN1307,Rosedale,Queens,14,parking,4
+nyc,New York,2026-12-18,QN1307,Rosedale,Queens,14,trash,3
+nyc,New York,2026-12-18,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,72,parking,36
+nyc,New York,2026-12-18,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,72,other,15
+nyc,New York,2026-12-18,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,72,noise,12
+nyc,New York,2026-12-18,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,72,streets,5
+nyc,New York,2026-12-18,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,106,other,52
+nyc,New York,2026-12-18,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,106,noise,27
+nyc,New York,2026-12-18,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,106,parking,18
+nyc,New York,2026-12-18,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,106,streets,5
+nyc,New York,2026-12-18,BX0901,Soundview-Bruckner-Bronx River,Bronx,127,other,68
+nyc,New York,2026-12-18,BX0901,Soundview-Bruckner-Bronx River,Bronx,127,parking,26
+nyc,New York,2026-12-18,BX0901,Soundview-Bruckner-Bronx River,Bronx,127,noise,15
+nyc,New York,2026-12-18,BX0901,Soundview-Bruckner-Bronx River,Bronx,127,streets,5
+nyc,New York,2026-12-18,BX0901,Soundview-Bruckner-Bronx River,Bronx,127,housing,5
+nyc,New York,2026-12-18,BX0901,Soundview-Bruckner-Bronx River,Bronx,127,trash,4
+nyc,New York,2026-12-18,BX0902,Soundview-Clason Point,Bronx,32,parking,16
+nyc,New York,2026-12-18,BX0902,Soundview-Clason Point,Bronx,32,other,6
+nyc,New York,2026-12-18,BX0902,Soundview-Clason Point,Bronx,32,noise,5
+nyc,New York,2026-12-18,BX0902,Soundview-Clason Point,Bronx,32,trash,4
+nyc,New York,2026-12-18,QN1202,South Jamaica,Queens,38,parking,14
+nyc,New York,2026-12-18,QN1202,South Jamaica,Queens,38,other,10
+nyc,New York,2026-12-18,QN1202,South Jamaica,Queens,38,streets,8
+nyc,New York,2026-12-18,QN1202,South Jamaica,Queens,38,noise,3
+nyc,New York,2026-12-18,QN1001,South Ozone Park,Queens,121,noise,53
+nyc,New York,2026-12-18,QN1001,South Ozone Park,Queens,121,parking,48
+nyc,New York,2026-12-18,QN1001,South Ozone Park,Queens,121,trash,7
+nyc,New York,2026-12-18,QN1001,South Ozone Park,Queens,121,other,5
+nyc,New York,2026-12-18,QN1001,South Ozone Park,Queens,121,housing,5
+nyc,New York,2026-12-18,QN0903,South Richmond Hill,Queens,22,noise,6
+nyc,New York,2026-12-18,QN0903,South Richmond Hill,Queens,22,parking,6
+nyc,New York,2026-12-18,QN0903,South Richmond Hill,Queens,22,other,5
+nyc,New York,2026-12-18,QN0903,South Richmond Hill,Queens,22,streets,4
+nyc,New York,2026-12-18,BK0103,South Williamsburg,Brooklyn,18,noise,5
+nyc,New York,2026-12-18,BK0103,South Williamsburg,Brooklyn,18,housing,4
+nyc,New York,2026-12-18,BK0103,South Williamsburg,Brooklyn,18,other,4
+nyc,New York,2026-12-18,BK0504,Spring Creek-Starrett City,Brooklyn,85,parking,68
+nyc,New York,2026-12-18,BK0504,Spring Creek-Starrett City,Brooklyn,85,other,14
+nyc,New York,2026-12-18,QN1204,Springfield Gardens (North)-Rochdale Village,Queens,32,other,11
+nyc,New York,2026-12-18,QN1204,Springfield Gardens (North)-Rochdale Village,Queens,32,parking,7
+nyc,New York,2026-12-18,QN1204,Springfield Gardens (North)-Rochdale Village,Queens,32,water,5
+nyc,New York,2026-12-18,QN1204,Springfield Gardens (North)-Rochdale Village,Queens,32,trees,4
+nyc,New York,2026-12-18,QN1204,Springfield Gardens (North)-Rochdale Village,Queens,32,noise,4
+nyc,New York,2026-12-18,QN1306,Springfield Gardens (South)-Brookville,Queens,13,parking,6
+nyc,New York,2026-12-18,QN1306,Springfield Gardens (South)-Brookville,Queens,13,other,3
+nyc,New York,2026-12-18,QN1205,St. Albans,Queens,29,parking,11
+nyc,New York,2026-12-18,QN1205,St. Albans,Queens,29,other,6
+nyc,New York,2026-12-18,QN1205,St. Albans,Queens,29,streets,3
+nyc,New York,2026-12-18,QN1205,St. Albans,Queens,29,noise,3
+nyc,New York,2026-12-18,SI0101,St. George-New Brighton,Staten Island,20,other,9
+nyc,New York,2026-12-18,SI0101,St. George-New Brighton,Staten Island,20,noise,4
+nyc,New York,2026-12-18,SI0101,St. George-New Brighton,Staten Island,20,trash,3
+nyc,New York,2026-12-18,MN0601,Stuyvesant Town-Peter Cooper Village,Manhattan,11,other,8
+nyc,New York,2026-12-18,QN0202,Sunnyside,Queens,67,parking,27
+nyc,New York,2026-12-18,QN0202,Sunnyside,Queens,67,other,24
+nyc,New York,2026-12-18,QN0202,Sunnyside,Queens,67,noise,9
+nyc,New York,2026-12-18,QN0202,Sunnyside,Queens,67,trash,4
+nyc,New York,2026-12-18,QN0161,Sunnyside Yards (North),Queens,5,parking,4
+nyc,New York,2026-12-18,BK0703,Sunset Park (Central),Brooklyn,111,water,71
+nyc,New York,2026-12-18,BK0703,Sunset Park (Central),Brooklyn,111,housing,15
+nyc,New York,2026-12-18,BK0703,Sunset Park (Central),Brooklyn,111,parking,11
+nyc,New York,2026-12-18,BK0703,Sunset Park (Central),Brooklyn,111,other,9
+nyc,New York,2026-12-18,BK0703,Sunset Park (Central),Brooklyn,111,streets,4
+nyc,New York,2026-12-18,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,23,other,10
+nyc,New York,2026-12-18,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,23,trash,4
+nyc,New York,2026-12-18,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,23,parking,4
+nyc,New York,2026-12-18,BK0702,Sunset Park (West),Brooklyn,117,water,45
+nyc,New York,2026-12-18,BK0702,Sunset Park (West),Brooklyn,117,parking,23
+nyc,New York,2026-12-18,BK0702,Sunset Park (West),Brooklyn,117,housing,16
+nyc,New York,2026-12-18,BK0702,Sunset Park (West),Brooklyn,117,other,12
+nyc,New York,2026-12-18,BK0702,Sunset Park (West),Brooklyn,117,streets,10
+nyc,New York,2026-12-18,BK0702,Sunset Park (West),Brooklyn,117,noise,6
+nyc,New York,2026-12-18,BK0702,Sunset Park (West),Brooklyn,117,trash,4
+nyc,New York,2026-12-18,BX1002,Throgs Neck-Schuylerville,Bronx,62,parking,18
+nyc,New York,2026-12-18,BX1002,Throgs Neck-Schuylerville,Bronx,62,other,17
+nyc,New York,2026-12-18,BX1002,Throgs Neck-Schuylerville,Bronx,62,noise,10
+nyc,New York,2026-12-18,BX1002,Throgs Neck-Schuylerville,Bronx,62,trash,6
+nyc,New York,2026-12-18,BX1002,Throgs Neck-Schuylerville,Bronx,62,trees,3
+nyc,New York,2026-12-18,BX1002,Throgs Neck-Schuylerville,Bronx,62,housing,3
+nyc,New York,2026-12-18,BX1002,Throgs Neck-Schuylerville,Bronx,62,streets,3
+nyc,New York,2026-12-18,SI0203,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,Staten Island,20,streets,7
+nyc,New York,2026-12-18,SI0203,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,Staten Island,20,parking,7
+nyc,New York,2026-12-18,SI0203,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,Staten Island,20,housing,3
+nyc,New York,2026-12-18,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,28,other,8
+nyc,New York,2026-12-18,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,28,noise,7
+nyc,New York,2026-12-18,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,28,trash,5
+nyc,New York,2026-12-18,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,28,housing,3
+nyc,New York,2026-12-18,SI0305,Tottenville-Charleston,Staten Island,22,parking,8
+nyc,New York,2026-12-18,SI0305,Tottenville-Charleston,Staten Island,22,water,4
+nyc,New York,2026-12-18,SI0305,Tottenville-Charleston,Staten Island,22,trash,3
+nyc,New York,2026-12-18,SI0305,Tottenville-Charleston,Staten Island,22,streets,3
+nyc,New York,2026-12-18,BX0602,Tremont,Bronx,72,other,41
+nyc,New York,2026-12-18,BX0602,Tremont,Bronx,72,parking,15
+nyc,New York,2026-12-18,BX0602,Tremont,Bronx,72,noise,7
+nyc,New York,2026-12-18,BX0602,Tremont,Bronx,72,streets,4
+nyc,New York,2026-12-18,MN0102,Tribeca-Civic Center,Manhattan,20,other,10
+nyc,New York,2026-12-18,MN0102,Tribeca-Civic Center,Manhattan,20,noise,4
+nyc,New York,2026-12-18,MN0102,Tribeca-Civic Center,Manhattan,20,parking,4
+nyc,New York,2026-12-18,BX0701,University Heights (North)-Fordham,Bronx,73,other,42
+nyc,New York,2026-12-18,BX0701,University Heights (North)-Fordham,Bronx,73,noise,12
+nyc,New York,2026-12-18,BX0701,University Heights (North)-Fordham,Bronx,73,parking,7
+nyc,New York,2026-12-18,BX0701,University Heights (North)-Fordham,Bronx,73,housing,6
+nyc,New York,2026-12-18,BX0701,University Heights (North)-Fordham,Bronx,73,streets,3
+nyc,New York,2026-12-18,BX0501,University Heights (South)-Morris Heights,Bronx,59,other,30
+nyc,New York,2026-12-18,BX0501,University Heights (South)-Morris Heights,Bronx,59,housing,7
+nyc,New York,2026-12-18,BX0501,University Heights (South)-Morris Heights,Bronx,59,noise,6
+nyc,New York,2026-12-18,BX0501,University Heights (South)-Morris Heights,Bronx,59,parking,6
+nyc,New York,2026-12-18,BX0501,University Heights (South)-Morris Heights,Bronx,59,trash,5
+nyc,New York,2026-12-18,BX0501,University Heights (South)-Morris Heights,Bronx,59,streets,3
+nyc,New York,2026-12-18,MN0802,Upper East Side-Carnegie Hill,Manhattan,52,other,25
+nyc,New York,2026-12-18,MN0802,Upper East Side-Carnegie Hill,Manhattan,52,parking,17
+nyc,New York,2026-12-18,MN0802,Upper East Side-Carnegie Hill,Manhattan,52,noise,3
+nyc,New York,2026-12-18,MN0802,Upper East Side-Carnegie Hill,Manhattan,52,streets,3
+nyc,New York,2026-12-18,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,58,other,20
+nyc,New York,2026-12-18,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,58,noise,17
+nyc,New York,2026-12-18,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,58,parking,11
+nyc,New York,2026-12-18,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,58,housing,4
+nyc,New York,2026-12-18,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,58,trash,3
+nyc,New York,2026-12-18,MN0803,Upper East Side-Yorkville,Manhattan,50,noise,30
+nyc,New York,2026-12-18,MN0803,Upper East Side-Yorkville,Manhattan,50,parking,8
+nyc,New York,2026-12-18,MN0803,Upper East Side-Yorkville,Manhattan,50,other,4
+nyc,New York,2026-12-18,MN0803,Upper East Side-Yorkville,Manhattan,50,streets,3
+nyc,New York,2026-12-18,MN0702,Upper West Side (Central),Manhattan,103,noise,35
+nyc,New York,2026-12-18,MN0702,Upper West Side (Central),Manhattan,103,other,33
+nyc,New York,2026-12-18,MN0702,Upper West Side (Central),Manhattan,103,parking,15
+nyc,New York,2026-12-18,MN0702,Upper West Side (Central),Manhattan,103,housing,8
+nyc,New York,2026-12-18,MN0702,Upper West Side (Central),Manhattan,103,streets,6
+nyc,New York,2026-12-18,MN0702,Upper West Side (Central),Manhattan,103,trash,3
+nyc,New York,2026-12-18,MN0701,Upper West Side-Lincoln Square,Manhattan,52,other,26
+nyc,New York,2026-12-18,MN0701,Upper West Side-Lincoln Square,Manhattan,52,parking,10
+nyc,New York,2026-12-18,MN0701,Upper West Side-Lincoln Square,Manhattan,52,noise,7
+nyc,New York,2026-12-18,MN0701,Upper West Side-Lincoln Square,Manhattan,52,housing,3
+nyc,New York,2026-12-18,MN0703,Upper West Side-Manhattan Valley,Manhattan,41,other,13
+nyc,New York,2026-12-18,MN0703,Upper West Side-Manhattan Valley,Manhattan,41,noise,10
+nyc,New York,2026-12-18,MN0703,Upper West Side-Manhattan Valley,Manhattan,41,parking,6
+nyc,New York,2026-12-18,MN0703,Upper West Side-Manhattan Valley,Manhattan,41,housing,6
+nyc,New York,2026-12-18,BX1203,Wakefield-Woodlawn,Bronx,104,other,45
+nyc,New York,2026-12-18,BX1203,Wakefield-Woodlawn,Bronx,104,parking,29
+nyc,New York,2026-12-18,BX1203,Wakefield-Woodlawn,Bronx,104,noise,14
+nyc,New York,2026-12-18,BX1203,Wakefield-Woodlawn,Bronx,104,trash,7
+nyc,New York,2026-12-18,BX1203,Wakefield-Woodlawn,Bronx,104,critters,3
+nyc,New York,2026-12-18,BX1203,Wakefield-Woodlawn,Bronx,104,streets,3
+nyc,New York,2026-12-18,MN1202,Washington Heights (North),Manhattan,141,other,90
+nyc,New York,2026-12-18,MN1202,Washington Heights (North),Manhattan,141,noise,20
+nyc,New York,2026-12-18,MN1202,Washington Heights (North),Manhattan,141,parking,12
+nyc,New York,2026-12-18,MN1202,Washington Heights (North),Manhattan,141,housing,12
+nyc,New York,2026-12-18,MN1202,Washington Heights (North),Manhattan,141,trash,4
+nyc,New York,2026-12-18,MN1201,Washington Heights (South),Manhattan,111,other,54
+nyc,New York,2026-12-18,MN1201,Washington Heights (South),Manhattan,111,noise,28
+nyc,New York,2026-12-18,MN1201,Washington Heights (South),Manhattan,111,housing,10
+nyc,New York,2026-12-18,MN1201,Washington Heights (South),Manhattan,111,parking,9
+nyc,New York,2026-12-18,MN1201,Washington Heights (South),Manhattan,111,streets,4
+nyc,New York,2026-12-18,MN1201,Washington Heights (South),Manhattan,111,critters,3
+nyc,New York,2026-12-18,BX0601,West Farms,Bronx,40,other,27
+nyc,New York,2026-12-18,BX0601,West Farms,Bronx,40,housing,8
+nyc,New York,2026-12-18,BX0601,West Farms,Bronx,40,parking,3
+nyc,New York,2026-12-18,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,23,water,6
+nyc,New York,2026-12-18,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,23,parking,5
+nyc,New York,2026-12-18,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,23,noise,4
+nyc,New York,2026-12-18,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,23,trash,3
+nyc,New York,2026-12-18,MN0203,West Village,Manhattan,63,other,43
+nyc,New York,2026-12-18,MN0203,West Village,Manhattan,63,noise,11
+nyc,New York,2026-12-18,MN0203,West Village,Manhattan,63,parking,4
+nyc,New York,2026-12-18,BX1001,Westchester Square,Bronx,41,parking,22
+nyc,New York,2026-12-18,BX1001,Westchester Square,Bronx,41,other,11
+nyc,New York,2026-12-18,BX1001,Westchester Square,Bronx,41,noise,4
+nyc,New York,2026-12-18,SI0105,Westerleigh-Castleton Corners,Staten Island,17,water,5
+nyc,New York,2026-12-18,SI0105,Westerleigh-Castleton Corners,Staten Island,17,housing,3
+nyc,New York,2026-12-18,SI0105,Westerleigh-Castleton Corners,Staten Island,17,noise,3
+nyc,New York,2026-12-18,QN0702,Whitestone-Beechhurst,Queens,11,parking,4
+nyc,New York,2026-12-18,BX1201,Williamsbridge-Olinville,Bronx,74,other,29
+nyc,New York,2026-12-18,BX1201,Williamsbridge-Olinville,Bronx,74,parking,25
+nyc,New York,2026-12-18,BX1201,Williamsbridge-Olinville,Bronx,74,noise,8
+nyc,New York,2026-12-18,BX1201,Williamsbridge-Olinville,Bronx,74,housing,6
+nyc,New York,2026-12-18,BX1201,Williamsbridge-Olinville,Bronx,74,trash,3
+nyc,New York,2026-12-18,BK0102,Williamsburg,Brooklyn,70,other,21
+nyc,New York,2026-12-18,BK0102,Williamsburg,Brooklyn,70,noise,16
+nyc,New York,2026-12-18,BK0102,Williamsburg,Brooklyn,70,parking,15
+nyc,New York,2026-12-18,BK0102,Williamsburg,Brooklyn,70,trash,7
+nyc,New York,2026-12-18,BK0102,Williamsburg,Brooklyn,70,streets,3
+nyc,New York,2026-12-18,BK0102,Williamsburg,Brooklyn,70,housing,3
+nyc,New York,2026-12-18,BK0701,Windsor Terrace-South Slope,Brooklyn,24,parking,9
+nyc,New York,2026-12-18,BK0701,Windsor Terrace-South Slope,Brooklyn,24,other,8
+nyc,New York,2026-12-18,QN0905,Woodhaven,Queens,35,parking,21
+nyc,New York,2026-12-18,QN0905,Woodhaven,Queens,35,noise,7
+nyc,New York,2026-12-18,QN0905,Woodhaven,Queens,35,streets,3
+nyc,New York,2026-12-18,QN0203,Woodside,Queens,50,other,22
+nyc,New York,2026-12-18,QN0203,Woodside,Queens,50,parking,15
+nyc,New York,2026-12-18,QN0203,Woodside,Queens,50,streets,7
 chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,trees,15
 chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,trash,13
 chicago,Chicago,2026-12-01,14,Albany Park,North Side,47,streets,7
@@ -18145,6 +18949,129 @@ chicago,Chicago,2026-12-18,24,West Town,West Side,63,housing,3
 chicago,Chicago,2026-12-18,42,Woodlawn,South Side,13,trash,5
 chicago,Chicago,2026-12-18,42,Woodlawn,South Side,13,streets,5
 chicago,Chicago,2026-12-18,42,Woodlawn,South Side,13,critters,3
+chicago,Chicago,2026-12-19,14,Albany Park,North Side,14,water,4
+chicago,Chicago,2026-12-19,14,Albany Park,North Side,14,parking,3
+chicago,Chicago,2026-12-19,14,Albany Park,North Side,14,critters,3
+chicago,Chicago,2026-12-19,57,Archer Heights,Southwest Side,3,critters,3
+chicago,Chicago,2026-12-19,34,Armour Square,South Side,9,trash,3
+chicago,Chicago,2026-12-19,70,Ashburn,Southwest Side,12,streets,3
+chicago,Chicago,2026-12-19,70,Ashburn,Southwest Side,12,critters,3
+chicago,Chicago,2026-12-19,70,Ashburn,Southwest Side,12,water,3
+chicago,Chicago,2026-12-19,71,Auburn Gresham,Southwest Side,11,critters,3
+chicago,Chicago,2026-12-19,25,Austin,West Side,32,trash,13
+chicago,Chicago,2026-12-19,25,Austin,West Side,32,critters,7
+chicago,Chicago,2026-12-19,25,Austin,West Side,32,parking,6
+chicago,Chicago,2026-12-19,25,Austin,West Side,32,other,3
+chicago,Chicago,2026-12-19,45,Avalon Park,South Side,6,critters,3
+chicago,Chicago,2026-12-19,21,Avondale,North Side,21,trash,9
+chicago,Chicago,2026-12-19,21,Avondale,North Side,21,parking,8
+chicago,Chicago,2026-12-19,19,Belmont Cragin,North Side,25,parking,8
+chicago,Chicago,2026-12-19,19,Belmont Cragin,North Side,25,trash,5
+chicago,Chicago,2026-12-19,19,Belmont Cragin,North Side,25,streets,4
+chicago,Chicago,2026-12-19,19,Belmont Cragin,North Side,25,critters,4
+chicago,Chicago,2026-12-19,19,Belmont Cragin,North Side,25,housing,4
+chicago,Chicago,2026-12-19,72,Beverly,Southwest Side,10,critters,4
+chicago,Chicago,2026-12-19,58,Brighton Park,Southwest Side,10,trash,3
+chicago,Chicago,2026-12-19,44,Chatham,South Side,8,housing,3
+chicago,Chicago,2026-12-19,66,Chicago Lawn,Southwest Side,17,trash,5
+chicago,Chicago,2026-12-19,66,Chicago Lawn,Southwest Side,17,parking,4
+chicago,Chicago,2026-12-19,66,Chicago Lawn,Southwest Side,17,critters,3
+chicago,Chicago,2026-12-19,35,Douglas,South Side,7,critters,5
+chicago,Chicago,2026-12-19,17,Dunning,North Side,15,trash,5
+chicago,Chicago,2026-12-19,17,Dunning,North Side,15,parking,5
+chicago,Chicago,2026-12-19,17,Dunning,North Side,15,streets,3
+chicago,Chicago,2026-12-19,27,East Garfield Park,West Side,6,trash,4
+chicago,Chicago,2026-12-19,77,Edgewater,North Side,17,trash,6
+chicago,Chicago,2026-12-19,77,Edgewater,North Side,17,critters,3
+chicago,Chicago,2026-12-19,77,Edgewater,North Side,17,parking,3
+chicago,Chicago,2026-12-19,68,Englewood,Southwest Side,6,trash,3
+chicago,Chicago,2026-12-19,56,Garfield Ridge,Southwest Side,18,streets,5
+chicago,Chicago,2026-12-19,56,Garfield Ridge,Southwest Side,18,critters,4
+chicago,Chicago,2026-12-19,56,Garfield Ridge,Southwest Side,18,parking,4
+chicago,Chicago,2026-12-19,38,Grand Boulevard,South Side,9,water,3
+chicago,Chicago,2026-12-19,69,Greater Grand Crossing,South Side,15,trash,3
+chicago,Chicago,2026-12-19,55,Hegewisch,South Side,5,parking,3
+chicago,Chicago,2026-12-19,20,Hermosa,North Side,9,critters,4
+chicago,Chicago,2026-12-19,23,Humboldt Park,West Side,13,trash,5
+chicago,Chicago,2026-12-19,23,Humboldt Park,West Side,13,critters,3
+chicago,Chicago,2026-12-19,23,Humboldt Park,West Side,13,parking,3
+chicago,Chicago,2026-12-19,41,Hyde Park,South Side,9,trash,4
+chicago,Chicago,2026-12-19,16,Irving Park,North Side,24,trash,10
+chicago,Chicago,2026-12-19,16,Irving Park,North Side,24,streets,6
+chicago,Chicago,2026-12-19,16,Irving Park,North Side,24,water,3
+chicago,Chicago,2026-12-19,6,Lake View,North Side,44,trash,18
+chicago,Chicago,2026-12-19,6,Lake View,North Side,44,critters,9
+chicago,Chicago,2026-12-19,6,Lake View,North Side,44,streets,6
+chicago,Chicago,2026-12-19,6,Lake View,North Side,44,water,4
+chicago,Chicago,2026-12-19,6,Lake View,North Side,44,parking,4
+chicago,Chicago,2026-12-19,7,Lincoln Park,North Side,12,trash,4
+chicago,Chicago,2026-12-19,7,Lincoln Park,North Side,12,water,3
+chicago,Chicago,2026-12-19,4,Lincoln Square,North Side,20,critters,7
+chicago,Chicago,2026-12-19,4,Lincoln Square,North Side,20,parking,5
+chicago,Chicago,2026-12-19,4,Lincoln Square,North Side,20,trash,4
+chicago,Chicago,2026-12-19,22,Logan Square,North Side,35,trash,12
+chicago,Chicago,2026-12-19,22,Logan Square,North Side,35,streets,6
+chicago,Chicago,2026-12-19,22,Logan Square,North Side,35,parking,5
+chicago,Chicago,2026-12-19,22,Logan Square,North Side,35,critters,4
+chicago,Chicago,2026-12-19,22,Logan Square,North Side,35,water,3
+chicago,Chicago,2026-12-19,22,Logan Square,North Side,35,housing,3
+chicago,Chicago,2026-12-19,31,Lower West Side,West Side,72,trees,63
+chicago,Chicago,2026-12-19,31,Lower West Side,West Side,72,streets,4
+chicago,Chicago,2026-12-19,59,McKinley Park,Southwest Side,5,trash,3
+chicago,Chicago,2026-12-19,18,Montclare,North Side,7,trash,4
+chicago,Chicago,2026-12-19,74,Mount Greenwood,Southwest Side,5,critters,3
+chicago,Chicago,2026-12-19,8,Near North Side,Downtown,18,other,5
+chicago,Chicago,2026-12-19,8,Near North Side,Downtown,18,parking,3
+chicago,Chicago,2026-12-19,8,Near North Side,Downtown,18,streets,3
+chicago,Chicago,2026-12-19,28,Near West Side,West Side,23,other,5
+chicago,Chicago,2026-12-19,28,Near West Side,West Side,23,water,4
+chicago,Chicago,2026-12-19,28,Near West Side,West Side,23,trash,4
+chicago,Chicago,2026-12-19,28,Near West Side,West Side,23,critters,4
+chicago,Chicago,2026-12-19,28,Near West Side,West Side,23,streets,3
+chicago,Chicago,2026-12-19,61,New City,Southwest Side,9,streets,4
+chicago,Chicago,2026-12-19,5,North Center,North Side,10,trash,6
+chicago,Chicago,2026-12-19,29,North Lawndale,West Side,19,trash,7
+chicago,Chicago,2026-12-19,29,North Lawndale,West Side,19,critters,6
+chicago,Chicago,2026-12-19,13,North Park,North Side,9,critters,4
+chicago,Chicago,2026-12-19,10,Norwood Park,North Side,13,critters,7
+chicago,Chicago,2026-12-19,10,Norwood Park,North Side,13,streets,3
+chicago,Chicago,2026-12-19,76,O'Hare,North Side,6,other,3
+chicago,Chicago,2026-12-19,15,Portage Park,North Side,18,parking,6
+chicago,Chicago,2026-12-19,15,Portage Park,North Side,18,trash,4
+chicago,Chicago,2026-12-19,15,Portage Park,North Side,18,critters,4
+chicago,Chicago,2026-12-19,1,Rogers Park,North Side,21,parking,5
+chicago,Chicago,2026-12-19,1,Rogers Park,North Side,21,critters,5
+chicago,Chicago,2026-12-19,1,Rogers Park,North Side,21,trash,4
+chicago,Chicago,2026-12-19,1,Rogers Park,North Side,21,water,3
+chicago,Chicago,2026-12-19,49,Roseland,South Side,13,streets,4
+chicago,Chicago,2026-12-19,49,Roseland,South Side,13,critters,3
+chicago,Chicago,2026-12-19,46,South Chicago,South Side,9,critters,5
+chicago,Chicago,2026-12-19,46,South Chicago,South Side,9,streets,3
+chicago,Chicago,2026-12-19,30,South Lawndale,West Side,52,trash,23
+chicago,Chicago,2026-12-19,30,South Lawndale,West Side,52,streets,15
+chicago,Chicago,2026-12-19,30,South Lawndale,West Side,52,parking,5
+chicago,Chicago,2026-12-19,30,South Lawndale,West Side,52,water,4
+chicago,Chicago,2026-12-19,30,South Lawndale,West Side,52,critters,3
+chicago,Chicago,2026-12-19,43,South Shore,South Side,25,trash,8
+chicago,Chicago,2026-12-19,43,South Shore,South Side,25,parking,6
+chicago,Chicago,2026-12-19,43,South Shore,South Side,25,housing,3
+chicago,Chicago,2026-12-19,43,South Shore,South Side,25,trees,3
+chicago,Chicago,2026-12-19,43,South Shore,South Side,25,critters,3
+chicago,Chicago,2026-12-19,32,The Loop,Downtown,8,water,3
+chicago,Chicago,2026-12-19,3,Uptown,North Side,21,trash,7
+chicago,Chicago,2026-12-19,3,Uptown,North Side,21,critters,5
+chicago,Chicago,2026-12-19,3,Uptown,North Side,21,parking,4
+chicago,Chicago,2026-12-19,62,West Elsdon,Southwest Side,8,trash,4
+chicago,Chicago,2026-12-19,67,West Englewood,Southwest Side,12,critters,7
+chicago,Chicago,2026-12-19,65,West Lawn,Southwest Side,10,parking,4
+chicago,Chicago,2026-12-19,53,West Pullman,South Side,9,trash,3
+chicago,Chicago,2026-12-19,2,West Ridge,North Side,24,parking,9
+chicago,Chicago,2026-12-19,2,West Ridge,North Side,24,critters,6
+chicago,Chicago,2026-12-19,2,West Ridge,North Side,24,trash,4
+chicago,Chicago,2026-12-19,24,West Town,West Side,28,trash,10
+chicago,Chicago,2026-12-19,24,West Town,West Side,28,water,6
+chicago,Chicago,2026-12-19,24,West Town,West Side,28,streets,5
+chicago,Chicago,2026-12-19,24,West Town,West Side,28,critters,3
 la,Los Angeles,2026-12-01,6,Arleta,East Valley,13,trees,4
 la,Los Angeles,2026-12-01,6,Arleta,East Valley,13,trash,4
 la,Los Angeles,2026-12-01,42,Arroyo Seco,Eastside,6,trash,5
@@ -24707,6 +25634,140 @@ sf,San Francisco,2026-12-17,western-addition,Western Addition,San Francisco,90,o
 sf,San Francisco,2026-12-17,western-addition,Western Addition,San Francisco,90,parking,12
 sf,San Francisco,2026-12-17,western-addition,Western Addition,San Francisco,90,streets,4
 sf,San Francisco,2026-12-17,western-addition,Western Addition,San Francisco,90,noise,3
+sf,San Francisco,2026-12-18,bayview-hunters-point,Bayview Hunters Point,San Francisco,136,trash,55
+sf,San Francisco,2026-12-18,bayview-hunters-point,Bayview Hunters Point,San Francisco,136,parking,52
+sf,San Francisco,2026-12-18,bayview-hunters-point,Bayview Hunters Point,San Francisco,136,other,15
+sf,San Francisco,2026-12-18,bayview-hunters-point,Bayview Hunters Point,San Francisco,136,streets,8
+sf,San Francisco,2026-12-18,bayview-hunters-point,Bayview Hunters Point,San Francisco,136,water,5
+sf,San Francisco,2026-12-18,bernal-heights,Bernal Heights,San Francisco,46,parking,20
+sf,San Francisco,2026-12-18,bernal-heights,Bernal Heights,San Francisco,46,trash,14
+sf,San Francisco,2026-12-18,bernal-heights,Bernal Heights,San Francisco,46,other,9
+sf,San Francisco,2026-12-18,castro-upper-market,Castro/Upper Market,San Francisco,105,trash,49
+sf,San Francisco,2026-12-18,castro-upper-market,Castro/Upper Market,San Francisco,105,other,22
+sf,San Francisco,2026-12-18,castro-upper-market,Castro/Upper Market,San Francisco,105,parking,18
+sf,San Francisco,2026-12-18,castro-upper-market,Castro/Upper Market,San Francisco,105,streets,8
+sf,San Francisco,2026-12-18,castro-upper-market,Castro/Upper Market,San Francisco,105,housing,4
+sf,San Francisco,2026-12-18,castro-upper-market,Castro/Upper Market,San Francisco,105,trees,3
+sf,San Francisco,2026-12-18,chinatown,Chinatown,San Francisco,40,trash,20
+sf,San Francisco,2026-12-18,chinatown,Chinatown,San Francisco,40,parking,12
+sf,San Francisco,2026-12-18,chinatown,Chinatown,San Francisco,40,other,7
+sf,San Francisco,2026-12-18,excelsior,Excelsior,San Francisco,58,trash,27
+sf,San Francisco,2026-12-18,excelsior,Excelsior,San Francisco,58,parking,22
+sf,San Francisco,2026-12-18,excelsior,Excelsior,San Francisco,58,other,7
+sf,San Francisco,2026-12-18,financial-district-south-beach,Financial District/South Beach,San Francisco,101,trash,32
+sf,San Francisco,2026-12-18,financial-district-south-beach,Financial District/South Beach,San Francisco,101,other,29
+sf,San Francisco,2026-12-18,financial-district-south-beach,Financial District/South Beach,San Francisco,101,parking,22
+sf,San Francisco,2026-12-18,financial-district-south-beach,Financial District/South Beach,San Francisco,101,streets,13
+sf,San Francisco,2026-12-18,glen-park,Glen Park,San Francisco,65,trash,38
+sf,San Francisco,2026-12-18,glen-park,Glen Park,San Francisco,65,streets,12
+sf,San Francisco,2026-12-18,glen-park,Glen Park,San Francisco,65,parking,9
+sf,San Francisco,2026-12-18,glen-park,Glen Park,San Francisco,65,other,5
+sf,San Francisco,2026-12-18,haight-ashbury,Haight Ashbury,San Francisco,75,parking,37
+sf,San Francisco,2026-12-18,haight-ashbury,Haight Ashbury,San Francisco,75,trash,14
+sf,San Francisco,2026-12-18,haight-ashbury,Haight Ashbury,San Francisco,75,other,10
+sf,San Francisco,2026-12-18,haight-ashbury,Haight Ashbury,San Francisco,75,streets,7
+sf,San Francisco,2026-12-18,haight-ashbury,Haight Ashbury,San Francisco,75,noise,5
+sf,San Francisco,2026-12-18,hayes-valley,Hayes Valley,San Francisco,115,other,46
+sf,San Francisco,2026-12-18,hayes-valley,Hayes Valley,San Francisco,115,trash,44
+sf,San Francisco,2026-12-18,hayes-valley,Hayes Valley,San Francisco,115,parking,18
+sf,San Francisco,2026-12-18,hayes-valley,Hayes Valley,San Francisco,115,noise,3
+sf,San Francisco,2026-12-18,hayes-valley,Hayes Valley,San Francisco,115,streets,3
+sf,San Francisco,2026-12-18,inner-richmond,Inner Richmond,San Francisco,25,trash,12
+sf,San Francisco,2026-12-18,inner-richmond,Inner Richmond,San Francisco,25,parking,8
+sf,San Francisco,2026-12-18,inner-richmond,Inner Richmond,San Francisco,25,other,4
+sf,San Francisco,2026-12-18,inner-sunset,Inner Sunset,San Francisco,41,parking,15
+sf,San Francisco,2026-12-18,inner-sunset,Inner Sunset,San Francisco,41,trash,14
+sf,San Francisco,2026-12-18,inner-sunset,Inner Sunset,San Francisco,41,other,5
+sf,San Francisco,2026-12-18,inner-sunset,Inner Sunset,San Francisco,41,streets,5
+sf,San Francisco,2026-12-18,japantown,Japantown,San Francisco,17,parking,6
+sf,San Francisco,2026-12-18,japantown,Japantown,San Francisco,17,trash,4
+sf,San Francisco,2026-12-18,japantown,Japantown,San Francisco,17,other,4
+sf,San Francisco,2026-12-18,japantown,Japantown,San Francisco,17,streets,3
+sf,San Francisco,2026-12-18,lakeshore,Lakeshore,San Francisco,9,parking,5
+sf,San Francisco,2026-12-18,lincoln-park,Lincoln Park,San Francisco,3,trash,3
+sf,San Francisco,2026-12-18,lone-mountain-usf,Lone Mountain/USF,San Francisco,56,trash,30
+sf,San Francisco,2026-12-18,lone-mountain-usf,Lone Mountain/USF,San Francisco,56,parking,13
+sf,San Francisco,2026-12-18,lone-mountain-usf,Lone Mountain/USF,San Francisco,56,other,10
+sf,San Francisco,2026-12-18,lone-mountain-usf,Lone Mountain/USF,San Francisco,56,streets,3
+sf,San Francisco,2026-12-18,marina,Marina,San Francisco,69,trash,32
+sf,San Francisco,2026-12-18,marina,Marina,San Francisco,69,parking,25
+sf,San Francisco,2026-12-18,marina,Marina,San Francisco,69,other,6
+sf,San Francisco,2026-12-18,marina,Marina,San Francisco,69,streets,4
+sf,San Francisco,2026-12-18,mission,Mission,San Francisco,382,trash,173
+sf,San Francisco,2026-12-18,mission,Mission,San Francisco,382,other,119
+sf,San Francisco,2026-12-18,mission,Mission,San Francisco,382,parking,65
+sf,San Francisco,2026-12-18,mission,Mission,San Francisco,382,streets,16
+sf,San Francisco,2026-12-18,mission,Mission,San Francisco,382,noise,5
+sf,San Francisco,2026-12-18,mission,Mission,San Francisco,382,water,3
+sf,San Francisco,2026-12-18,mission-bay,Mission Bay,San Francisco,24,other,12
+sf,San Francisco,2026-12-18,mission-bay,Mission Bay,San Francisco,24,trash,5
+sf,San Francisco,2026-12-18,mission-bay,Mission Bay,San Francisco,24,parking,4
+sf,San Francisco,2026-12-18,mission-bay,Mission Bay,San Francisco,24,streets,3
+sf,San Francisco,2026-12-18,nob-hill,Nob Hill,San Francisco,136,trash,66
+sf,San Francisco,2026-12-18,nob-hill,Nob Hill,San Francisco,136,parking,32
+sf,San Francisco,2026-12-18,nob-hill,Nob Hill,San Francisco,136,other,27
+sf,San Francisco,2026-12-18,nob-hill,Nob Hill,San Francisco,136,streets,7
+sf,San Francisco,2026-12-18,noe-valley,Noe Valley,San Francisco,39,parking,16
+sf,San Francisco,2026-12-18,noe-valley,Noe Valley,San Francisco,39,trash,14
+sf,San Francisco,2026-12-18,noe-valley,Noe Valley,San Francisco,39,other,9
+sf,San Francisco,2026-12-18,north-beach,North Beach,San Francisco,66,trash,24
+sf,San Francisco,2026-12-18,north-beach,North Beach,San Francisco,66,other,20
+sf,San Francisco,2026-12-18,north-beach,North Beach,San Francisco,66,parking,18
+sf,San Francisco,2026-12-18,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,36,parking,29
+sf,San Francisco,2026-12-18,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,36,trash,4
+sf,San Francisco,2026-12-18,outer-mission,Outer Mission,San Francisco,77,parking,42
+sf,San Francisco,2026-12-18,outer-mission,Outer Mission,San Francisco,77,trash,23
+sf,San Francisco,2026-12-18,outer-mission,Outer Mission,San Francisco,77,streets,5
+sf,San Francisco,2026-12-18,outer-mission,Outer Mission,San Francisco,77,other,4
+sf,San Francisco,2026-12-18,outer-richmond,Outer Richmond,San Francisco,70,parking,29
+sf,San Francisco,2026-12-18,outer-richmond,Outer Richmond,San Francisco,70,trash,29
+sf,San Francisco,2026-12-18,outer-richmond,Outer Richmond,San Francisco,70,other,7
+sf,San Francisco,2026-12-18,outer-richmond,Outer Richmond,San Francisco,70,streets,3
+sf,San Francisco,2026-12-18,pacific-heights,Pacific Heights,San Francisco,45,trash,23
+sf,San Francisco,2026-12-18,pacific-heights,Pacific Heights,San Francisco,45,parking,13
+sf,San Francisco,2026-12-18,pacific-heights,Pacific Heights,San Francisco,45,other,8
+sf,San Francisco,2026-12-18,portola,Portola,San Francisco,31,trash,18
+sf,San Francisco,2026-12-18,portola,Portola,San Francisco,31,parking,12
+sf,San Francisco,2026-12-18,potrero-hill,Potrero Hill,San Francisco,31,trash,13
+sf,San Francisco,2026-12-18,potrero-hill,Potrero Hill,San Francisco,31,parking,11
+sf,San Francisco,2026-12-18,potrero-hill,Potrero Hill,San Francisco,31,other,5
+sf,San Francisco,2026-12-18,presidio-heights,Presidio Heights,San Francisco,17,parking,8
+sf,San Francisco,2026-12-18,presidio-heights,Presidio Heights,San Francisco,17,trash,4
+sf,San Francisco,2026-12-18,russian-hill,Russian Hill,San Francisco,61,parking,27
+sf,San Francisco,2026-12-18,russian-hill,Russian Hill,San Francisco,61,trash,21
+sf,San Francisco,2026-12-18,russian-hill,Russian Hill,San Francisco,61,streets,10
+sf,San Francisco,2026-12-18,russian-hill,Russian Hill,San Francisco,61,other,3
+sf,San Francisco,2026-12-18,seacliff,Seacliff,San Francisco,8,parking,8
+sf,San Francisco,2026-12-18,south-of-market,South of Market,San Francisco,165,other,68
+sf,San Francisco,2026-12-18,south-of-market,South of Market,San Francisco,165,trash,52
+sf,San Francisco,2026-12-18,south-of-market,South of Market,San Francisco,165,parking,28
+sf,San Francisco,2026-12-18,south-of-market,South of Market,San Francisco,165,streets,7
+sf,San Francisco,2026-12-18,south-of-market,South of Market,San Francisco,165,housing,5
+sf,San Francisco,2026-12-18,south-of-market,South of Market,San Francisco,165,trees,3
+sf,San Francisco,2026-12-18,sunset-parkside,Sunset/Parkside,San Francisco,82,parking,32
+sf,San Francisco,2026-12-18,sunset-parkside,Sunset/Parkside,San Francisco,82,trash,24
+sf,San Francisco,2026-12-18,sunset-parkside,Sunset/Parkside,San Francisco,82,other,19
+sf,San Francisco,2026-12-18,sunset-parkside,Sunset/Parkside,San Francisco,82,streets,4
+sf,San Francisco,2026-12-18,sunset-parkside,Sunset/Parkside,San Francisco,82,water,3
+sf,San Francisco,2026-12-18,tenderloin,Tenderloin,San Francisco,149,trash,62
+sf,San Francisco,2026-12-18,tenderloin,Tenderloin,San Francisco,149,other,62
+sf,San Francisco,2026-12-18,tenderloin,Tenderloin,San Francisco,149,parking,16
+sf,San Francisco,2026-12-18,tenderloin,Tenderloin,San Francisco,149,streets,3
+sf,San Francisco,2026-12-18,tenderloin,Tenderloin,San Francisco,149,water,3
+sf,San Francisco,2026-12-18,tenderloin,Tenderloin,San Francisco,149,housing,3
+sf,San Francisco,2026-12-18,twin-peaks,Twin Peaks,San Francisco,16,trash,10
+sf,San Francisco,2026-12-18,twin-peaks,Twin Peaks,San Francisco,16,parking,3
+sf,San Francisco,2026-12-18,visitacion-valley,Visitacion Valley,San Francisco,17,trash,8
+sf,San Francisco,2026-12-18,visitacion-valley,Visitacion Valley,San Francisco,17,parking,4
+sf,San Francisco,2026-12-18,visitacion-valley,Visitacion Valley,San Francisco,17,other,3
+sf,San Francisco,2026-12-18,west-of-twin-peaks,West of Twin Peaks,San Francisco,68,trash,41
+sf,San Francisco,2026-12-18,west-of-twin-peaks,West of Twin Peaks,San Francisco,68,parking,14
+sf,San Francisco,2026-12-18,west-of-twin-peaks,West of Twin Peaks,San Francisco,68,other,5
+sf,San Francisco,2026-12-18,west-of-twin-peaks,West of Twin Peaks,San Francisco,68,streets,4
+sf,San Francisco,2026-12-18,western-addition,Western Addition,San Francisco,58,trash,27
+sf,San Francisco,2026-12-18,western-addition,Western Addition,San Francisco,58,other,17
+sf,San Francisco,2026-12-18,western-addition,Western Addition,San Francisco,58,parking,6
+sf,San Francisco,2026-12-18,western-addition,Western Addition,San Francisco,58,streets,3
 boston,Boston,2026-12-01,allston,Allston,Boston,14,parking,7
 boston,Boston,2026-12-01,allston,Allston,Boston,14,trash,3
 boston,Boston,2026-12-01,back-bay,Back Bay,Boston,27,trash,11
@@ -25827,3 +26888,72 @@ boston,Boston,2026-12-17,west-end,West End,Boston,11,parking,10
 boston,Boston,2026-12-17,west-roxbury,West Roxbury,Boston,16,critters,7
 boston,Boston,2026-12-17,west-roxbury,West Roxbury,Boston,16,trees,4
 boston,Boston,2026-12-17,west-roxbury,West Roxbury,Boston,16,streets,3
+boston,Boston,2026-12-18,allston,Allston,Boston,22,parking,7
+boston,Boston,2026-12-18,allston,Allston,Boston,22,trash,6
+boston,Boston,2026-12-18,allston,Allston,Boston,22,critters,5
+boston,Boston,2026-12-18,back-bay,Back Bay,Boston,32,trash,10
+boston,Boston,2026-12-18,back-bay,Back Bay,Boston,32,parking,10
+boston,Boston,2026-12-18,back-bay,Back Bay,Boston,32,critters,5
+boston,Boston,2026-12-18,back-bay,Back Bay,Boston,32,streets,4
+boston,Boston,2026-12-18,beacon-hill,Beacon Hill,Boston,15,trash,7
+boston,Boston,2026-12-18,beacon-hill,Beacon Hill,Boston,15,streets,4
+boston,Boston,2026-12-18,beacon-hill,Beacon Hill,Boston,15,critters,4
+boston,Boston,2026-12-18,brighton,Brighton,Boston,25,parking,10
+boston,Boston,2026-12-18,brighton,Brighton,Boston,25,trash,7
+boston,Boston,2026-12-18,brighton,Brighton,Boston,25,streets,4
+boston,Boston,2026-12-18,charlestown,Charlestown,Boston,22,parking,10
+boston,Boston,2026-12-18,charlestown,Charlestown,Boston,22,trash,7
+boston,Boston,2026-12-18,charlestown,Charlestown,Boston,22,critters,3
+boston,Boston,2026-12-18,chinatown,Chinatown,Boston,8,streets,3
+boston,Boston,2026-12-18,chinatown,Chinatown,Boston,8,trash,3
+boston,Boston,2026-12-18,dorchester,Dorchester,Boston,88,trash,36
+boston,Boston,2026-12-18,dorchester,Dorchester,Boston,88,parking,21
+boston,Boston,2026-12-18,dorchester,Dorchester,Boston,88,critters,9
+boston,Boston,2026-12-18,dorchester,Dorchester,Boston,88,other,8
+boston,Boston,2026-12-18,dorchester,Dorchester,Boston,88,streets,5
+boston,Boston,2026-12-18,dorchester,Dorchester,Boston,88,trees,5
+boston,Boston,2026-12-18,dorchester,Dorchester,Boston,88,housing,4
+boston,Boston,2026-12-18,downtown,Downtown,Boston,20,parking,8
+boston,Boston,2026-12-18,downtown,Downtown,Boston,20,streets,5
+boston,Boston,2026-12-18,downtown,Downtown,Boston,20,trash,5
+boston,Boston,2026-12-18,east-boston,East Boston,Boston,25,trash,8
+boston,Boston,2026-12-18,east-boston,East Boston,Boston,25,parking,7
+boston,Boston,2026-12-18,east-boston,East Boston,Boston,25,streets,6
+boston,Boston,2026-12-18,fenway,Fenway,Boston,18,parking,7
+boston,Boston,2026-12-18,fenway,Fenway,Boston,18,trash,4
+boston,Boston,2026-12-18,fenway,Fenway,Boston,18,streets,3
+boston,Boston,2026-12-18,hyde-park,Hyde Park,Boston,16,trash,7
+boston,Boston,2026-12-18,hyde-park,Hyde Park,Boston,16,other,3
+boston,Boston,2026-12-18,hyde-park,Hyde Park,Boston,16,streets,3
+boston,Boston,2026-12-18,jamaica-plain,Jamaica Plain,Boston,30,parking,9
+boston,Boston,2026-12-18,jamaica-plain,Jamaica Plain,Boston,30,streets,8
+boston,Boston,2026-12-18,jamaica-plain,Jamaica Plain,Boston,30,critters,7
+boston,Boston,2026-12-18,jamaica-plain,Jamaica Plain,Boston,30,trash,5
+boston,Boston,2026-12-18,longwood,Longwood,Boston,15,parking,14
+boston,Boston,2026-12-18,mattapan,Mattapan,Boston,21,trash,8
+boston,Boston,2026-12-18,mattapan,Mattapan,Boston,21,streets,8
+boston,Boston,2026-12-18,mattapan,Mattapan,Boston,21,critters,3
+boston,Boston,2026-12-18,north-end,North End,Boston,25,trash,13
+boston,Boston,2026-12-18,north-end,North End,Boston,25,streets,7
+boston,Boston,2026-12-18,north-end,North End,Boston,25,parking,3
+boston,Boston,2026-12-18,roslindale,Roslindale,Boston,21,parking,13
+boston,Boston,2026-12-18,roslindale,Roslindale,Boston,21,streets,4
+boston,Boston,2026-12-18,roxbury,Roxbury,Boston,44,trash,16
+boston,Boston,2026-12-18,roxbury,Roxbury,Boston,44,other,8
+boston,Boston,2026-12-18,roxbury,Roxbury,Boston,44,streets,7
+boston,Boston,2026-12-18,roxbury,Roxbury,Boston,44,parking,5
+boston,Boston,2026-12-18,roxbury,Roxbury,Boston,44,critters,3
+boston,Boston,2026-12-18,roxbury,Roxbury,Boston,44,housing,3
+boston,Boston,2026-12-18,south-boston,South Boston,Boston,43,parking,24
+boston,Boston,2026-12-18,south-boston,South Boston,Boston,43,trash,10
+boston,Boston,2026-12-18,south-boston,South Boston,Boston,43,streets,5
+boston,Boston,2026-12-18,south-boston,South Boston,Boston,43,critters,4
+boston,Boston,2026-12-18,south-boston-waterfront,South Boston Waterfront,Boston,6,parking,5
+boston,Boston,2026-12-18,south-end,South End,Boston,44,parking,15
+boston,Boston,2026-12-18,south-end,South End,Boston,44,trash,10
+boston,Boston,2026-12-18,south-end,South End,Boston,44,streets,8
+boston,Boston,2026-12-18,south-end,South End,Boston,44,other,6
+boston,Boston,2026-12-18,west-roxbury,West Roxbury,Boston,18,parking,5
+boston,Boston,2026-12-18,west-roxbury,West Roxbury,Boston,18,streets,4
+boston,Boston,2026-12-18,west-roxbury,West Roxbury,Boston,18,trash,3
+boston,Boston,2026-12-18,west-roxbury,West Roxbury,Boston,18,critters,3

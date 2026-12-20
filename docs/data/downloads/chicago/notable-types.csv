@@ -600,3 +600,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-18,Friday,Dead animal,critters,34,36,0.94,top
 2026-12-18,Friday,Missed garbage pickup,trash,30,30,0.98,top
 2026-12-18,Friday,Tree removal,trees,30,28,1.08,top
+2026-12-19,Saturday,Lead test kit,water,55,20,2.68,spike
+2026-12-19,Saturday,Graffiti,trash,86,90,0.95,top
+2026-12-19,Saturday,Abandoned car,parking,68,77,0.88,top
+2026-12-19,Saturday,Tree planting,trees,66,73,0.9,top
+2026-12-19,Saturday,Parking enforcement review,parking,55,66,0.84,top
+2026-12-19,Saturday,Rats,critters,52,54,0.97,top
+2026-12-19,Saturday,Busted garbage cart,trash,47,56,0.84,top
+2026-12-19,Saturday,Yard waste pickup,trash,31,133,0.23,top
+2026-12-19,Saturday,Stray animal,critters,30,32,0.92,top
+2026-12-19,Saturday,Dead animal,critters,30,29,1.04,top
+2026-12-19,Saturday,Traffic signal out,streets,27,30,0.9,top
+2026-12-19,Saturday,Pothole,streets,26,26,1.02,top
+2026-12-19,Saturday,Building violation,housing,26,32,0.81,top
+2026-12-19,Saturday,Injured animal,critters,23,18,1.31,top
+2026-12-19,Saturday,Recycling cart,trash,23,22,1.02,top

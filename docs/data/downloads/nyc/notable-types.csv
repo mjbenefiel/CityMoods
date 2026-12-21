@@ -1300,3 +1300,32 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-18,Friday,Street noise,noise,254,308,0.82,top
 2026-12-18,Friday,Construction or other noise,noise,215,176,1.22,top
 2026-12-18,Friday,Paint/Plaster,other,209,170,1.23,top
+2026-12-19,Saturday,Without license plate,parking,45,15,3.05,spike
+2026-12-19,Saturday,Loud television (next door),noise,56,20,2.73,spike
+2026-12-19,Saturday,Entire building: no heat and no hot water,other,352,150,2.35,spike
+2026-12-19,Saturday,Apartment only: no heat,other,389,168,2.32,spike
+2026-12-19,Saturday,Entire building: no heat,other,756,327,2.31,spike
+2026-12-19,Saturday,Apartment only: no heat and no hot water,other,96,43,2.23,spike
+2026-12-19,Saturday,Heat/Hot Water,other,1709,797,2.14,spike
+2026-12-19,Saturday,Loud music/party (next door),noise,658,744,0.88,top
+2026-12-19,Saturday,Blocked hydrant,parking,588,570,1.03,top
+2026-12-19,Saturday,Banging/pounding (next door),noise,478,546,0.88,top
+2026-12-19,Saturday,Driveway fully blocked,parking,414,414,1.0,top
+2026-12-19,Saturday,Posted parking sign violation,parking,288,435,0.66,top
+2026-12-19,Saturday,Blocked sidewalk,parking,237,264,0.9,top
+2026-12-19,Saturday,Loud music/party (on the street),noise,224,377,0.59,top
+2026-12-19,Saturday,Loud music/party (at a business),noise,199,262,0.76,top
+2026-12-19,Saturday,Driveway partly blocked,parking,116,145,0.8,top
+2026-12-19,Saturday,Abandoned car (with plates),parking,116,170,0.68,top
+2026-12-19,Saturday,Commercial overnight parking,parking,98,110,0.89,top
+2026-12-19,Saturday,Illegal parking,parking,1593,1811,0.88,top
+2026-12-19,Saturday,Noisy neighbors,noise,1286,1410,0.91,top
+2026-12-19,Saturday,Blocked driveway,parking,530,558,0.95,top
+2026-12-19,Saturday,Street noise,noise,296,482,0.61,top
+2026-12-19,Saturday,Unsanitary Condition,other,273,214,1.28,top
+2026-12-19,Saturday,Noisy business,noise,233,314,0.74,top
+2026-12-19,Saturday,Plumbing,housing,197,149,1.32,top
+2026-12-19,Saturday,Construction or other noise,noise,187,200,0.93,top
+2026-12-19,Saturday,Abandoned car,parking,161,184,0.87,top
+2026-12-19,Saturday,Paint/Plaster,other,117,98,1.19,top
+2026-12-19,Saturday,Dirty street or sidewalk,trash,109,139,0.79,top

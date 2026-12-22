@@ -4340,3 +4340,575 @@ date,neighborhood_id,neighborhood,area,neighborhood_total,mood,requests
 2026-12-18,16,Woodland Hills-warner Center,West Valley,56,other,4
 2026-12-18,125,Zapata King,South LA,26,trash,19
 2026-12-18,125,Zapata King,South LA,26,streets,3
+2026-12-19,6,Arleta,East Valley,7,trash,6
+2026-12-19,42,Arroyo Seco,Eastside,12,trash,8
+2026-12-19,37,Atwater Village,Eastside,8,trash,4
+2026-12-19,64,Bel Air-beverly Crest,Westside,9,trash,5
+2026-12-19,64,Bel Air-beverly Crest,Westside,9,streets,4
+2026-12-19,50,Boyle Heights,Eastside,44,trash,27
+2026-12-19,50,Boyle Heights,Eastside,44,other,6
+2026-12-19,50,Boyle Heights,Eastside,44,trees,3
+2026-12-19,50,Boyle Heights,Eastside,44,streets,3
+2026-12-19,13,Canoga Park,West Valley,25,trash,18
+2026-12-19,13,Canoga Park,West Valley,25,other,3
+2026-12-19,13,Canoga Park,West Valley,25,streets,3
+2026-12-19,110,Central Alameda,South LA,9,trash,3
+2026-12-19,110,Central Alameda,South LA,9,streets,3
+2026-12-19,32,Central Hollywood,Central LA,22,trash,9
+2026-12-19,32,Central Hollywood,Central LA,22,parking,6
+2026-12-19,32,Central Hollywood,Central LA,22,streets,5
+2026-12-19,95,Central San Pedro,Harbor,7,trash,4
+2026-12-19,96,Coastal San Pedro,Harbor,16,trash,11
+2026-12-19,86,Community And Neighbors For Ninth District Unity (canndu),South LA,26,trash,18
+2026-12-19,86,Community And Neighbors For Ninth District Unity (canndu),South LA,26,streets,6
+2026-12-19,70,Del Rey,Westside,11,trash,8
+2026-12-19,52,Downtown Los Angeles,Central LA,56,trash,30
+2026-12-19,52,Downtown Los Angeles,Central LA,56,other,14
+2026-12-19,52,Downtown Los Angeles,Central LA,56,streets,10
+2026-12-19,40,Eagle Rock,Eastside,9,trash,7
+2026-12-19,34,East Hollywood,Central LA,50,trash,40
+2026-12-19,34,East Hollywood,Central LA,50,streets,4
+2026-12-19,34,East Hollywood,Central LA,50,other,3
+2026-12-19,34,East Hollywood,Central LA,50,critters,3
+2026-12-19,44,Echo Park,Eastside,36,trash,24
+2026-12-19,44,Echo Park,Eastside,36,streets,7
+2026-12-19,44,Echo Park,Eastside,36,parking,3
+2026-12-19,81,Empowerment Congress Central Area,South LA,37,trash,31
+2026-12-19,81,Empowerment Congress Central Area,South LA,37,other,3
+2026-12-19,81,Empowerment Congress Central Area,South LA,37,streets,3
+2026-12-19,77,Empowerment Congress North Area,South LA,37,trash,32
+2026-12-19,87,Empowerment Congress Southeast Area,South LA,21,trash,14
+2026-12-19,87,Empowerment Congress Southeast Area,South LA,21,other,5
+2026-12-19,84,Empowerment Congress Southwest Area,South LA,16,trash,12
+2026-12-19,79,Empowerment Congress West Area,South LA,7,trash,3
+2026-12-19,18,Encino,West Valley,18,trash,12
+2026-12-19,18,Encino,West Valley,18,streets,3
+2026-12-19,9,Foothill Trails District,East Valley,7,trash,4
+2026-12-19,39,Glassell Park,Eastside,10,trash,7
+2026-12-19,118,Granada Hills South,West Valley,6,trash,3
+2026-12-19,28,Greater Toluca Lake,East Valley,18,trash,12
+2026-12-19,28,Greater Toluca Lake,East Valley,18,streets,3
+2026-12-19,21,Greater Valley Glen,East Valley,18,trash,16
+2026-12-19,119,Greater Wilshire,Central LA,27,trash,17
+2026-12-19,119,Greater Wilshire,Central LA,27,streets,8
+2026-12-19,90,Harbor Gateway North,Harbor,8,trash,6
+2026-12-19,91,Harbor Gateway South,Harbor,5,trash,5
+2026-12-19,128,Historic Cultural North,Central LA,9,trash,7
+2026-12-19,41,Historic Highland Park,Eastside,23,trash,12
+2026-12-19,41,Historic Highland Park,Eastside,23,other,6
+2026-12-19,41,Historic Highland Park,Eastside,23,streets,3
+2026-12-19,29,Hollywood Hills West,Central LA,46,trash,12
+2026-12-19,29,Hollywood Hills West,Central LA,46,streets,11
+2026-12-19,29,Hollywood Hills West,Central LA,46,parking,9
+2026-12-19,29,Hollywood Hills West,Central LA,46,critters,5
+2026-12-19,29,Hollywood Hills West,Central LA,46,other,5
+2026-12-19,29,Hollywood Hills West,Central LA,46,trees,4
+2026-12-19,33,Hollywood Studio District,Central LA,28,trash,24
+2026-12-19,33,Hollywood Studio District,Central LA,28,streets,3
+2026-12-19,30,Hollywood United,Central LA,11,trash,10
+2026-12-19,48,LA-32,Eastside,18,trash,8
+2026-12-19,48,LA-32,Eastside,18,streets,6
+2026-12-19,48,LA-32,Eastside,18,critters,4
+2026-12-19,19,Lake Balboa,West Valley,15,trash,10
+2026-12-19,19,Lake Balboa,West Valley,15,streets,3
+2026-12-19,47,Lincoln Heights,Eastside,21,trash,18
+2026-12-19,36,Los Feliz,Eastside,19,trash,19
+2026-12-19,54,Macarthur Park,Central LA,8,trash,6
+2026-12-19,67,Mar Vista,Westside,25,trash,17
+2026-12-19,67,Mar Vista,Westside,25,other,4
+2026-12-19,67,Mar Vista,Westside,25,streets,3
+2026-12-19,73,Mid City,South LA,18,trash,17
+2026-12-19,58,Mid City West,Central LA,30,trash,16
+2026-12-19,58,Mid City West,Central LA,30,trees,5
+2026-12-19,58,Mid City West,Central LA,30,streets,4
+2026-12-19,101,Mission Hills,East Valley,9,trash,4
+2026-12-19,24,NoHo,East Valley,78,trash,53
+2026-12-19,24,NoHo,East Valley,78,parking,14
+2026-12-19,24,NoHo,East Valley,78,trees,4
+2026-12-19,24,NoHo,East Valley,78,other,4
+2026-12-19,22,NoHo West,East Valley,21,trash,17
+2026-12-19,112,North Hills East,West Valley,9,trash,4
+2026-12-19,111,North Hills West,East Valley,7,trash,4
+2026-12-19,23,North Hollywood Northeast,East Valley,20,trash,12
+2026-12-19,23,North Hollywood Northeast,East Valley,20,streets,3
+2026-12-19,120,Northridge East,West Valley,11,trash,7
+2026-12-19,124,Northridge South,West Valley,16,trash,13
+2026-12-19,113,Northridge West,West Valley,7,trash,6
+2026-12-19,104,Olympic Park,Central LA,18,trash,14
+2026-12-19,60,P.i.c.o.,Central LA,16,trash,12
+2026-12-19,7,Pacoima,East Valley,21,trash,10
+2026-12-19,7,Pacoima,East Valley,21,other,5
+2026-12-19,7,Pacoima,East Valley,21,streets,3
+2026-12-19,115,Palms,Westside,16,trash,8
+2026-12-19,115,Palms,Westside,16,critters,3
+2026-12-19,115,Palms,Westside,16,other,3
+2026-12-19,100,Panorama City,East Valley,16,trash,6
+2026-12-19,100,Panorama City,East Valley,16,streets,4
+2026-12-19,100,Panorama City,East Valley,16,critters,3
+2026-12-19,80,Park Mesa Heights,South LA,9,streets,3
+2026-12-19,80,Park Mesa Heights,South LA,9,trash,3
+2026-12-19,76,Pico Union,Central LA,14,trash,7
+2026-12-19,76,Pico Union,Central LA,14,other,4
+2026-12-19,53,Rampart Village,Eastside,31,trash,26
+2026-12-19,15,Reseda,West Valley,39,trash,36
+2026-12-19,15,Reseda,West Valley,39,critters,3
+2026-12-19,26,Sherman Oaks,East Valley,25,trash,11
+2026-12-19,26,Sherman Oaks,East Valley,25,streets,8
+2026-12-19,38,Silver Lake,Eastside,19,trash,13
+2026-12-19,38,Silver Lake,Eastside,19,streets,4
+2026-12-19,78,South Central,South LA,28,trash,25
+2026-12-19,61,South Robertson,Westside,19,trash,14
+2026-12-19,61,South Robertson,Westside,19,trees,3
+2026-12-19,27,Studio City,East Valley,25,trash,19
+2026-12-19,8,Sun Valley Area,East Valley,6,trash,5
+2026-12-19,10,Sunland-tujunga,East Valley,10,trash,8
+2026-12-19,5,Sylmar,East Valley,11,trash,7
+2026-12-19,17,Tarzana,West Valley,6,trash,5
+2026-12-19,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,39,trash,26
+2026-12-19,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,39,trees,7
+2026-12-19,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,39,streets,3
+2026-12-19,25,Valley Village,East Valley,9,trash,8
+2026-12-19,20,Van Nuys,East Valley,48,trash,37
+2026-12-19,20,Van Nuys,East Valley,48,other,6
+2026-12-19,20,Van Nuys,East Valley,48,critters,3
+2026-12-19,68,Venice,Westside,35,parking,22
+2026-12-19,68,Venice,Westside,35,trash,12
+2026-12-19,109,Voices Of 90037,South LA,12,trash,10
+2026-12-19,88,Watts,South LA,9,trash,7
+2026-12-19,75,West Adams,South LA,22,trash,21
+2026-12-19,11,West Hills,West Valley,12,trash,8
+2026-12-19,66,West Los Angeles,Westside,20,trash,13
+2026-12-19,66,West Los Angeles,Westside,20,other,6
+2026-12-19,71,Westchester/playa,Westside,14,trash,9
+2026-12-19,71,Westchester/playa,Westside,14,streets,3
+2026-12-19,97,Westlake North,Central LA,9,trash,9
+2026-12-19,121,Westlake South,Central LA,9,trash,5
+2026-12-19,121,Westlake South,Central LA,9,other,3
+2026-12-19,62,Westside,Westside,13,other,4
+2026-12-19,62,Westside,Westside,13,trash,4
+2026-12-19,63,Westwood,Westside,10,trash,5
+2026-12-19,63,Westwood,Westside,10,streets,4
+2026-12-19,93,Wilmington,Harbor,16,trash,14
+2026-12-19,55,Wilshire Center - Koreatown,Central LA,51,trash,32
+2026-12-19,55,Wilshire Center - Koreatown,Central LA,51,streets,7
+2026-12-19,55,Wilshire Center - Koreatown,Central LA,51,trees,6
+2026-12-19,55,Wilshire Center - Koreatown,Central LA,51,critters,5
+2026-12-19,14,Winnetka,West Valley,19,trash,9
+2026-12-19,14,Winnetka,West Valley,19,other,3
+2026-12-19,14,Winnetka,West Valley,19,streets,3
+2026-12-19,16,Woodland Hills-warner Center,West Valley,34,trash,23
+2026-12-19,16,Woodland Hills-warner Center,West Valley,34,streets,5
+2026-12-19,16,Woodland Hills-warner Center,West Valley,34,other,4
+2026-12-19,125,Zapata King,South LA,23,trash,17
+2026-12-19,125,Zapata King,South LA,23,streets,3
+2026-12-19,125,Zapata King,South LA,23,other,3
+2026-12-20,6,Arleta,East Valley,14,trash,5
+2026-12-20,6,Arleta,East Valley,14,housing,4
+2026-12-20,42,Arroyo Seco,Eastside,15,trash,11
+2026-12-20,37,Atwater Village,Eastside,7,trash,4
+2026-12-20,64,Bel Air-beverly Crest,Westside,7,trash,3
+2026-12-20,50,Boyle Heights,Eastside,49,trash,42
+2026-12-20,13,Canoga Park,West Valley,17,trash,9
+2026-12-20,13,Canoga Park,West Valley,17,streets,3
+2026-12-20,32,Central Hollywood,Central LA,13,parking,6
+2026-12-20,32,Central Hollywood,Central LA,13,trash,5
+2026-12-20,95,Central San Pedro,Harbor,20,trash,15
+2026-12-20,95,Central San Pedro,Harbor,20,critters,3
+2026-12-20,99,Chatsworth,West Valley,27,trash,18
+2026-12-20,99,Chatsworth,West Valley,27,housing,3
+2026-12-20,96,Coastal San Pedro,Harbor,16,trash,12
+2026-12-20,96,Coastal San Pedro,Harbor,16,critters,3
+2026-12-20,86,Community And Neighbors For Ninth District Unity (canndu),South LA,24,trash,11
+2026-12-20,86,Community And Neighbors For Ninth District Unity (canndu),South LA,24,other,10
+2026-12-20,70,Del Rey,Westside,25,trash,17
+2026-12-20,70,Del Rey,Westside,25,other,5
+2026-12-20,52,Downtown Los Angeles,Central LA,54,other,22
+2026-12-20,52,Downtown Los Angeles,Central LA,54,trash,21
+2026-12-20,52,Downtown Los Angeles,Central LA,54,parking,6
+2026-12-20,52,Downtown Los Angeles,Central LA,54,streets,5
+2026-12-20,40,Eagle Rock,Eastside,12,trash,7
+2026-12-20,34,East Hollywood,Central LA,39,trash,36
+2026-12-20,44,Echo Park,Eastside,46,trash,20
+2026-12-20,44,Echo Park,Eastside,46,streets,13
+2026-12-20,44,Echo Park,Eastside,46,critters,8
+2026-12-20,81,Empowerment Congress Central Area,South LA,25,trash,15
+2026-12-20,81,Empowerment Congress Central Area,South LA,25,other,5
+2026-12-20,81,Empowerment Congress Central Area,South LA,25,critters,3
+2026-12-20,77,Empowerment Congress North Area,South LA,65,trash,47
+2026-12-20,77,Empowerment Congress North Area,South LA,65,streets,13
+2026-12-20,87,Empowerment Congress Southeast Area,South LA,54,trash,36
+2026-12-20,87,Empowerment Congress Southeast Area,South LA,54,streets,10
+2026-12-20,87,Empowerment Congress Southeast Area,South LA,54,critters,5
+2026-12-20,87,Empowerment Congress Southeast Area,South LA,54,other,3
+2026-12-20,84,Empowerment Congress Southwest Area,South LA,11,trash,8
+2026-12-20,79,Empowerment Congress West Area,South LA,40,trash,32
+2026-12-20,79,Empowerment Congress West Area,South LA,40,streets,4
+2026-12-20,79,Empowerment Congress West Area,South LA,40,critters,3
+2026-12-20,18,Encino,West Valley,12,trash,9
+2026-12-20,9,Foothill Trails District,East Valley,6,trash,6
+2026-12-20,39,Glassell Park,Eastside,7,trash,6
+2026-12-20,4,Granada Hills North,West Valley,9,trash,7
+2026-12-20,118,Granada Hills South,West Valley,17,trash,10
+2026-12-20,118,Granada Hills South,West Valley,17,critters,3
+2026-12-20,102,Greater Cypress Park,Eastside,5,trash,5
+2026-12-20,28,Greater Toluca Lake,East Valley,7,trash,6
+2026-12-20,21,Greater Valley Glen,East Valley,28,trash,22
+2026-12-20,119,Greater Wilshire,Central LA,32,parking,15
+2026-12-20,119,Greater Wilshire,Central LA,32,trash,11
+2026-12-20,90,Harbor Gateway North,Harbor,25,trash,19
+2026-12-20,91,Harbor Gateway South,Harbor,16,trash,16
+2026-12-20,128,Historic Cultural North,Central LA,4,trash,3
+2026-12-20,41,Historic Highland Park,Eastside,24,trash,9
+2026-12-20,41,Historic Highland Park,Eastside,24,other,8
+2026-12-20,41,Historic Highland Park,Eastside,24,streets,4
+2026-12-20,29,Hollywood Hills West,Central LA,25,trash,8
+2026-12-20,29,Hollywood Hills West,Central LA,25,parking,7
+2026-12-20,29,Hollywood Hills West,Central LA,25,streets,7
+2026-12-20,33,Hollywood Studio District,Central LA,10,trash,4
+2026-12-20,30,Hollywood United,Central LA,12,trash,7
+2026-12-20,48,LA-32,Eastside,36,trash,32
+2026-12-20,19,Lake Balboa,West Valley,17,trash,16
+2026-12-20,47,Lincoln Heights,Eastside,20,trash,17
+2026-12-20,47,Lincoln Heights,Eastside,20,streets,3
+2026-12-20,36,Los Feliz,Eastside,23,trash,11
+2026-12-20,36,Los Feliz,Eastside,23,other,5
+2026-12-20,36,Los Feliz,Eastside,23,streets,4
+2026-12-20,54,Macarthur Park,Central LA,10,trash,5
+2026-12-20,67,Mar Vista,Westside,24,trash,12
+2026-12-20,67,Mar Vista,Westside,24,other,8
+2026-12-20,67,Mar Vista,Westside,24,streets,3
+2026-12-20,73,Mid City,South LA,27,trash,24
+2026-12-20,58,Mid City West,Central LA,14,trash,8
+2026-12-20,58,Mid City West,Central LA,14,streets,3
+2026-12-20,24,NoHo,East Valley,65,trash,51
+2026-12-20,24,NoHo,East Valley,65,parking,6
+2026-12-20,24,NoHo,East Valley,65,streets,3
+2026-12-20,24,NoHo,East Valley,65,critters,3
+2026-12-20,22,NoHo West,East Valley,17,trash,15
+2026-12-20,112,North Hills East,West Valley,13,trash,11
+2026-12-20,111,North Hills West,East Valley,6,trash,4
+2026-12-20,23,North Hollywood Northeast,East Valley,31,trash,25
+2026-12-20,23,North Hollywood Northeast,East Valley,31,streets,3
+2026-12-20,120,Northridge East,West Valley,7,critters,3
+2026-12-20,120,Northridge East,West Valley,7,trees,3
+2026-12-20,124,Northridge South,West Valley,18,trash,16
+2026-12-20,113,Northridge West,West Valley,12,trash,9
+2026-12-20,94,Northwest San Pedro,Harbor,8,trees,4
+2026-12-20,94,Northwest San Pedro,Harbor,8,critters,3
+2026-12-20,104,Olympic Park,Central LA,12,trash,6
+2026-12-20,104,Olympic Park,Central LA,12,critters,4
+2026-12-20,60,P.i.c.o.,Central LA,13,trash,9
+2026-12-20,7,Pacoima,East Valley,15,trash,11
+2026-12-20,115,Palms,Westside,12,trash,8
+2026-12-20,100,Panorama City,East Valley,18,trash,14
+2026-12-20,80,Park Mesa Heights,South LA,9,trash,7
+2026-12-20,76,Pico Union,Central LA,23,trash,15
+2026-12-20,76,Pico Union,Central LA,23,streets,4
+2026-12-20,76,Pico Union,Central LA,23,other,3
+2026-12-20,53,Rampart Village,Eastside,23,trash,16
+2026-12-20,53,Rampart Village,Eastside,23,trees,4
+2026-12-20,53,Rampart Village,Eastside,23,other,3
+2026-12-20,15,Reseda,West Valley,36,trash,28
+2026-12-20,15,Reseda,West Valley,36,streets,3
+2026-12-20,26,Sherman Oaks,East Valley,24,trash,15
+2026-12-20,26,Sherman Oaks,East Valley,24,other,3
+2026-12-20,38,Silver Lake,Eastside,14,trash,6
+2026-12-20,38,Silver Lake,Eastside,14,streets,5
+2026-12-20,38,Silver Lake,Eastside,14,critters,3
+2026-12-20,78,South Central,South LA,18,trash,11
+2026-12-20,61,South Robertson,Westside,18,trash,10
+2026-12-20,61,South Robertson,Westside,18,streets,3
+2026-12-20,27,Studio City,East Valley,14,trash,6
+2026-12-20,27,Studio City,East Valley,14,other,4
+2026-12-20,8,Sun Valley Area,East Valley,14,trash,10
+2026-12-20,8,Sun Valley Area,East Valley,14,streets,3
+2026-12-20,10,Sunland-tujunga,East Valley,72,trash,67
+2026-12-20,5,Sylmar,East Valley,28,trash,25
+2026-12-20,17,Tarzana,West Valley,4,trash,3
+2026-12-20,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,69,trash,60
+2026-12-20,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,69,streets,4
+2026-12-20,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,69,other,3
+2026-12-20,25,Valley Village,East Valley,16,trash,13
+2026-12-20,25,Valley Village,East Valley,16,other,3
+2026-12-20,20,Van Nuys,East Valley,41,trash,34
+2026-12-20,20,Van Nuys,East Valley,41,streets,3
+2026-12-20,68,Venice,Westside,26,trash,11
+2026-12-20,68,Venice,Westside,26,other,5
+2026-12-20,68,Venice,Westside,26,streets,5
+2026-12-20,68,Venice,Westside,26,parking,4
+2026-12-20,109,Voices Of 90037,South LA,36,trash,34
+2026-12-20,88,Watts,South LA,18,trash,13
+2026-12-20,75,West Adams,South LA,35,trash,29
+2026-12-20,75,West Adams,South LA,35,critters,4
+2026-12-20,11,West Hills,West Valley,12,trash,6
+2026-12-20,66,West Los Angeles,Westside,21,trash,14
+2026-12-20,66,West Los Angeles,Westside,21,other,3
+2026-12-20,71,Westchester/playa,Westside,34,trash,27
+2026-12-20,71,Westchester/playa,Westside,34,streets,4
+2026-12-20,121,Westlake South,Central LA,9,other,4
+2026-12-20,121,Westlake South,Central LA,9,streets,3
+2026-12-20,62,Westside,Westside,16,trash,7
+2026-12-20,62,Westside,Westside,16,streets,3
+2026-12-20,62,Westside,Westside,16,trees,3
+2026-12-20,63,Westwood,Westside,13,trash,5
+2026-12-20,63,Westwood,Westside,13,other,3
+2026-12-20,93,Wilmington,Harbor,17,trash,7
+2026-12-20,93,Wilmington,Harbor,17,critters,7
+2026-12-20,55,Wilshire Center - Koreatown,Central LA,45,trash,33
+2026-12-20,55,Wilshire Center - Koreatown,Central LA,45,trees,6
+2026-12-20,55,Wilshire Center - Koreatown,Central LA,45,other,3
+2026-12-20,14,Winnetka,West Valley,21,trash,13
+2026-12-20,14,Winnetka,West Valley,21,other,4
+2026-12-20,16,Woodland Hills-warner Center,West Valley,23,trash,16
+2026-12-20,16,Woodland Hills-warner Center,West Valley,23,other,4
+2026-12-20,125,Zapata King,South LA,30,trash,20
+2026-12-20,125,Zapata King,South LA,30,other,4
+2026-12-20,125,Zapata King,South LA,30,streets,3
+2026-12-21,6,Arleta,East Valley,15,trash,11
+2026-12-21,42,Arroyo Seco,Eastside,7,trash,4
+2026-12-21,46,Arts District Little Tokyo,Central LA,11,parking,6
+2026-12-21,37,Atwater Village,Eastside,8,other,3
+2026-12-21,64,Bel Air-beverly Crest,Westside,22,streets,11
+2026-12-21,64,Bel Air-beverly Crest,Westside,22,trash,5
+2026-12-21,64,Bel Air-beverly Crest,Westside,22,trees,5
+2026-12-21,50,Boyle Heights,Eastside,58,trash,40
+2026-12-21,50,Boyle Heights,Eastside,58,trees,7
+2026-12-21,50,Boyle Heights,Eastside,58,critters,4
+2026-12-21,50,Boyle Heights,Eastside,58,other,4
+2026-12-21,13,Canoga Park,West Valley,33,trash,23
+2026-12-21,13,Canoga Park,West Valley,33,other,6
+2026-12-21,110,Central Alameda,South LA,21,trash,14
+2026-12-21,110,Central Alameda,South LA,21,trees,3
+2026-12-21,32,Central Hollywood,Central LA,20,trash,16
+2026-12-21,32,Central Hollywood,Central LA,20,streets,3
+2026-12-21,95,Central San Pedro,Harbor,26,trash,15
+2026-12-21,95,Central San Pedro,Harbor,26,streets,4
+2026-12-21,95,Central San Pedro,Harbor,26,other,3
+2026-12-21,99,Chatsworth,West Valley,29,trash,24
+2026-12-21,96,Coastal San Pedro,Harbor,25,trash,14
+2026-12-21,96,Coastal San Pedro,Harbor,25,trees,4
+2026-12-21,96,Coastal San Pedro,Harbor,25,critters,3
+2026-12-21,96,Coastal San Pedro,Harbor,25,streets,3
+2026-12-21,86,Community And Neighbors For Ninth District Unity (canndu),South LA,107,trash,89
+2026-12-21,86,Community And Neighbors For Ninth District Unity (canndu),South LA,107,streets,8
+2026-12-21,86,Community And Neighbors For Ninth District Unity (canndu),South LA,107,other,5
+2026-12-21,86,Community And Neighbors For Ninth District Unity (canndu),South LA,107,trees,3
+2026-12-21,70,Del Rey,Westside,30,trash,20
+2026-12-21,70,Del Rey,Westside,30,other,7
+2026-12-21,52,Downtown Los Angeles,Central LA,79,trash,34
+2026-12-21,52,Downtown Los Angeles,Central LA,79,other,21
+2026-12-21,52,Downtown Los Angeles,Central LA,79,streets,17
+2026-12-21,52,Downtown Los Angeles,Central LA,79,water,3
+2026-12-21,52,Downtown Los Angeles,Central LA,79,trees,3
+2026-12-21,40,Eagle Rock,Eastside,18,trash,11
+2026-12-21,40,Eagle Rock,Eastside,18,other,3
+2026-12-21,34,East Hollywood,Central LA,86,trash,73
+2026-12-21,34,East Hollywood,Central LA,86,trees,5
+2026-12-21,34,East Hollywood,Central LA,86,other,4
+2026-12-21,34,East Hollywood,Central LA,86,streets,3
+2026-12-21,44,Echo Park,Eastside,100,trash,80
+2026-12-21,44,Echo Park,Eastside,100,streets,11
+2026-12-21,44,Echo Park,Eastside,100,critters,4
+2026-12-21,44,Echo Park,Eastside,100,other,3
+2026-12-21,43,Elysian Valley Riverside,Eastside,3,trash,3
+2026-12-21,81,Empowerment Congress Central Area,South LA,64,trash,48
+2026-12-21,81,Empowerment Congress Central Area,South LA,64,other,6
+2026-12-21,81,Empowerment Congress Central Area,South LA,64,critters,5
+2026-12-21,81,Empowerment Congress Central Area,South LA,64,housing,3
+2026-12-21,77,Empowerment Congress North Area,South LA,66,trash,49
+2026-12-21,77,Empowerment Congress North Area,South LA,66,parking,6
+2026-12-21,77,Empowerment Congress North Area,South LA,66,other,4
+2026-12-21,87,Empowerment Congress Southeast Area,South LA,122,trash,97
+2026-12-21,87,Empowerment Congress Southeast Area,South LA,122,other,9
+2026-12-21,87,Empowerment Congress Southeast Area,South LA,122,streets,9
+2026-12-21,87,Empowerment Congress Southeast Area,South LA,122,critters,4
+2026-12-21,87,Empowerment Congress Southeast Area,South LA,122,trees,3
+2026-12-21,84,Empowerment Congress Southwest Area,South LA,31,trash,14
+2026-12-21,84,Empowerment Congress Southwest Area,South LA,31,streets,12
+2026-12-21,84,Empowerment Congress Southwest Area,South LA,31,critters,3
+2026-12-21,79,Empowerment Congress West Area,South LA,103,trash,92
+2026-12-21,79,Empowerment Congress West Area,South LA,103,streets,5
+2026-12-21,79,Empowerment Congress West Area,South LA,103,other,3
+2026-12-21,18,Encino,West Valley,36,trash,22
+2026-12-21,18,Encino,West Valley,36,streets,5
+2026-12-21,18,Encino,West Valley,36,other,5
+2026-12-21,9,Foothill Trails District,East Valley,15,trash,9
+2026-12-21,39,Glassell Park,Eastside,25,trash,18
+2026-12-21,39,Glassell Park,Eastside,25,other,4
+2026-12-21,39,Glassell Park,Eastside,25,streets,3
+2026-12-21,4,Granada Hills North,West Valley,18,trash,10
+2026-12-21,4,Granada Hills North,West Valley,18,streets,3
+2026-12-21,118,Granada Hills South,West Valley,37,trash,19
+2026-12-21,118,Granada Hills South,West Valley,37,housing,12
+2026-12-21,118,Granada Hills South,West Valley,37,streets,4
+2026-12-21,102,Greater Cypress Park,Eastside,10,trash,7
+2026-12-21,28,Greater Toluca Lake,East Valley,18,trash,12
+2026-12-21,28,Greater Toluca Lake,East Valley,18,other,5
+2026-12-21,21,Greater Valley Glen,East Valley,59,trash,43
+2026-12-21,21,Greater Valley Glen,East Valley,59,other,9
+2026-12-21,21,Greater Valley Glen,East Valley,59,streets,4
+2026-12-21,119,Greater Wilshire,Central LA,36,trash,18
+2026-12-21,119,Greater Wilshire,Central LA,36,streets,9
+2026-12-21,119,Greater Wilshire,Central LA,36,trees,5
+2026-12-21,92,Harbor City,Harbor,22,trash,16
+2026-12-21,92,Harbor City,Harbor,22,streets,4
+2026-12-21,90,Harbor Gateway North,Harbor,22,trash,11
+2026-12-21,90,Harbor Gateway North,Harbor,22,streets,5
+2026-12-21,91,Harbor Gateway South,Harbor,15,trash,10
+2026-12-21,128,Historic Cultural North,Central LA,18,trash,11
+2026-12-21,128,Historic Cultural North,Central LA,18,streets,5
+2026-12-21,41,Historic Highland Park,Eastside,38,trash,29
+2026-12-21,41,Historic Highland Park,Eastside,38,other,5
+2026-12-21,41,Historic Highland Park,Eastside,38,trees,3
+2026-12-21,29,Hollywood Hills West,Central LA,42,trash,17
+2026-12-21,29,Hollywood Hills West,Central LA,42,streets,7
+2026-12-21,29,Hollywood Hills West,Central LA,42,trees,6
+2026-12-21,29,Hollywood Hills West,Central LA,42,critters,5
+2026-12-21,29,Hollywood Hills West,Central LA,42,other,5
+2026-12-21,33,Hollywood Studio District,Central LA,8,trash,4
+2026-12-21,33,Hollywood Studio District,Central LA,8,streets,3
+2026-12-21,30,Hollywood United,Central LA,17,trash,8
+2026-12-21,30,Hollywood United,Central LA,17,other,4
+2026-12-21,48,LA-32,Eastside,44,trash,33
+2026-12-21,48,LA-32,Eastside,44,trees,4
+2026-12-21,48,LA-32,Eastside,44,other,4
+2026-12-21,19,Lake Balboa,West Valley,41,trash,33
+2026-12-21,19,Lake Balboa,West Valley,41,streets,6
+2026-12-21,47,Lincoln Heights,Eastside,35,trash,22
+2026-12-21,47,Lincoln Heights,Eastside,35,streets,7
+2026-12-21,47,Lincoln Heights,Eastside,35,other,4
+2026-12-21,36,Los Feliz,Eastside,26,trash,16
+2026-12-21,36,Los Feliz,Eastside,26,streets,6
+2026-12-21,54,Macarthur Park,Central LA,36,trash,23
+2026-12-21,54,Macarthur Park,Central LA,36,other,5
+2026-12-21,54,Macarthur Park,Central LA,36,streets,3
+2026-12-21,67,Mar Vista,Westside,39,trash,22
+2026-12-21,67,Mar Vista,Westside,39,other,11
+2026-12-21,67,Mar Vista,Westside,39,trees,3
+2026-12-21,73,Mid City,South LA,37,trash,30
+2026-12-21,73,Mid City,South LA,37,streets,3
+2026-12-21,58,Mid City West,Central LA,74,trash,34
+2026-12-21,58,Mid City West,Central LA,74,trees,19
+2026-12-21,58,Mid City West,Central LA,74,streets,13
+2026-12-21,58,Mid City West,Central LA,74,other,7
+2026-12-21,101,Mission Hills,East Valley,15,trash,8
+2026-12-21,101,Mission Hills,East Valley,15,critters,5
+2026-12-21,24,NoHo,East Valley,126,trash,106
+2026-12-21,24,NoHo,East Valley,126,parking,10
+2026-12-21,24,NoHo,East Valley,126,streets,4
+2026-12-21,24,NoHo,East Valley,126,trees,3
+2026-12-21,22,NoHo West,East Valley,20,trash,14
+2026-12-21,22,NoHo West,East Valley,20,streets,3
+2026-12-21,112,North Hills East,West Valley,24,trash,20
+2026-12-21,111,North Hills West,East Valley,16,trash,9
+2026-12-21,23,North Hollywood Northeast,East Valley,66,trash,60
+2026-12-21,127,North Westwood,Westside,9,trash,5
+2026-12-21,120,Northridge East,West Valley,13,housing,8
+2026-12-21,120,Northridge East,West Valley,13,trash,3
+2026-12-21,124,Northridge South,West Valley,27,trash,13
+2026-12-21,124,Northridge South,West Valley,27,trees,6
+2026-12-21,124,Northridge South,West Valley,27,critters,3
+2026-12-21,124,Northridge South,West Valley,27,streets,3
+2026-12-21,113,Northridge West,West Valley,9,trash,8
+2026-12-21,94,Northwest San Pedro,Harbor,20,streets,10
+2026-12-21,94,Northwest San Pedro,Harbor,20,trash,7
+2026-12-21,104,Olympic Park,Central LA,7,trash,6
+2026-12-21,60,P.i.c.o.,Central LA,24,trash,16
+2026-12-21,60,P.i.c.o.,Central LA,24,other,3
+2026-12-21,60,P.i.c.o.,Central LA,24,trees,3
+2026-12-21,7,Pacoima,East Valley,24,trash,15
+2026-12-21,7,Pacoima,East Valley,24,other,4
+2026-12-21,7,Pacoima,East Valley,24,streets,3
+2026-12-21,115,Palms,Westside,15,trash,10
+2026-12-21,115,Palms,Westside,15,other,3
+2026-12-21,100,Panorama City,East Valley,26,trash,18
+2026-12-21,80,Park Mesa Heights,South LA,45,trash,32
+2026-12-21,80,Park Mesa Heights,South LA,45,trees,7
+2026-12-21,80,Park Mesa Heights,South LA,45,streets,4
+2026-12-21,76,Pico Union,Central LA,34,trash,30
+2026-12-21,76,Pico Union,Central LA,34,other,3
+2026-12-21,114,Porter Ranch,West Valley,11,trash,6
+2026-12-21,114,Porter Ranch,West Valley,11,streets,4
+2026-12-21,53,Rampart Village,Eastside,28,trash,24
+2026-12-21,53,Rampart Village,Eastside,28,other,3
+2026-12-21,15,Reseda,West Valley,75,trash,55
+2026-12-21,15,Reseda,West Valley,75,streets,8
+2026-12-21,15,Reseda,West Valley,75,trees,4
+2026-12-21,15,Reseda,West Valley,75,other,4
+2026-12-21,26,Sherman Oaks,East Valley,37,trash,25
+2026-12-21,26,Sherman Oaks,East Valley,37,streets,6
+2026-12-21,26,Sherman Oaks,East Valley,37,other,3
+2026-12-21,26,Sherman Oaks,East Valley,37,trees,3
+2026-12-21,38,Silver Lake,Eastside,25,trash,12
+2026-12-21,38,Silver Lake,Eastside,25,streets,9
+2026-12-21,78,South Central,South LA,47,trash,29
+2026-12-21,78,South Central,South LA,47,other,9
+2026-12-21,78,South Central,South LA,47,critters,3
+2026-12-21,78,South Central,South LA,47,streets,3
+2026-12-21,61,South Robertson,Westside,45,trash,33
+2026-12-21,61,South Robertson,Westside,45,streets,6
+2026-12-21,61,South Robertson,Westside,45,other,5
+2026-12-21,27,Studio City,East Valley,38,trash,22
+2026-12-21,27,Studio City,East Valley,38,streets,7
+2026-12-21,27,Studio City,East Valley,38,other,7
+2026-12-21,8,Sun Valley Area,East Valley,40,trash,30
+2026-12-21,8,Sun Valley Area,East Valley,40,streets,7
+2026-12-21,10,Sunland-tujunga,East Valley,38,trash,31
+2026-12-21,5,Sylmar,East Valley,37,trash,25
+2026-12-21,5,Sylmar,East Valley,37,other,5
+2026-12-21,5,Sylmar,East Valley,37,streets,3
+2026-12-21,17,Tarzana,West Valley,8,streets,3
+2026-12-21,17,Tarzana,West Valley,8,trash,3
+2026-12-21,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,43,trash,26
+2026-12-21,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,43,streets,8
+2026-12-21,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,43,other,4
+2026-12-21,74,"United Neighborhoods Of The Historic Arlington Heights, West Adams, And Jefferson Park Community",South LA,43,trees,3
+2026-12-21,25,Valley Village,East Valley,28,trash,21
+2026-12-21,25,Valley Village,East Valley,28,trees,4
+2026-12-21,25,Valley Village,East Valley,28,other,3
+2026-12-21,20,Van Nuys,East Valley,59,trash,47
+2026-12-21,20,Van Nuys,East Valley,59,other,6
+2026-12-21,20,Van Nuys,East Valley,59,critters,3
+2026-12-21,68,Venice,Westside,63,trash,25
+2026-12-21,68,Venice,Westside,63,parking,23
+2026-12-21,68,Venice,Westside,63,other,8
+2026-12-21,68,Venice,Westside,63,streets,5
+2026-12-21,109,Voices Of 90037,South LA,81,trash,74
+2026-12-21,109,Voices Of 90037,South LA,81,other,3
+2026-12-21,88,Watts,South LA,20,trash,9
+2026-12-21,88,Watts,South LA,20,critters,4
+2026-12-21,88,Watts,South LA,20,other,3
+2026-12-21,75,West Adams,South LA,34,trash,24
+2026-12-21,75,West Adams,South LA,34,water,4
+2026-12-21,11,West Hills,West Valley,27,trash,13
+2026-12-21,11,West Hills,West Valley,27,trees,6
+2026-12-21,11,West Hills,West Valley,27,streets,4
+2026-12-21,11,West Hills,West Valley,27,other,3
+2026-12-21,66,West Los Angeles,Westside,46,trash,24
+2026-12-21,66,West Los Angeles,Westside,46,streets,18
+2026-12-21,71,Westchester/playa,Westside,45,trash,25
+2026-12-21,71,Westchester/playa,Westside,45,streets,14
+2026-12-21,97,Westlake North,Central LA,32,trash,24
+2026-12-21,97,Westlake North,Central LA,32,other,3
+2026-12-21,121,Westlake South,Central LA,22,trash,13
+2026-12-21,121,Westlake South,Central LA,22,streets,5
+2026-12-21,121,Westlake South,Central LA,22,parking,3
+2026-12-21,62,Westside,Westside,29,streets,12
+2026-12-21,62,Westside,Westside,29,trash,11
+2026-12-21,63,Westwood,Westside,22,streets,10
+2026-12-21,63,Westwood,Westside,22,trash,8
+2026-12-21,93,Wilmington,Harbor,23,trash,14
+2026-12-21,93,Wilmington,Harbor,23,critters,5
+2026-12-21,55,Wilshire Center - Koreatown,Central LA,82,trash,51
+2026-12-21,55,Wilshire Center - Koreatown,Central LA,82,streets,10
+2026-12-21,55,Wilshire Center - Koreatown,Central LA,82,trees,9
+2026-12-21,55,Wilshire Center - Koreatown,Central LA,82,other,6
+2026-12-21,14,Winnetka,West Valley,57,trash,50
+2026-12-21,14,Winnetka,West Valley,57,other,3
+2026-12-21,16,Woodland Hills-warner Center,West Valley,56,trash,28
+2026-12-21,16,Woodland Hills-warner Center,West Valley,56,streets,10
+2026-12-21,16,Woodland Hills-warner Center,West Valley,56,trees,6
+2026-12-21,16,Woodland Hills-warner Center,West Valley,56,other,4
+2026-12-21,16,Woodland Hills-warner Center,West Valley,56,critters,4
+2026-12-21,125,Zapata King,South LA,34,trash,24
+2026-12-21,125,Zapata King,South LA,34,trees,6

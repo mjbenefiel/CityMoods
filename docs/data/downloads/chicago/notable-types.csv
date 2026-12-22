@@ -630,3 +630,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-20,Sunday,Pothole,streets,28,24,1.19,top
 2026-12-20,Sunday,Building violation,housing,25,28,0.88,top
 2026-12-20,Sunday,Sanitation code violation,trash,24,17,1.39,top
+2026-12-21,Monday,Graffiti,trash,194,334,0.58,top
+2026-12-21,Monday,Abandoned car,parking,149,164,0.91,top
+2026-12-21,Monday,Busted garbage cart,trash,146,154,0.95,top
+2026-12-21,Monday,Rats,critters,107,110,0.98,top
+2026-12-21,Monday,Pothole,streets,86,69,1.25,top
+2026-12-21,Monday,Yard waste pickup,trash,73,123,0.59,top
+2026-12-21,Monday,Lead test kit,water,71,65,1.09,top
+2026-12-21,Monday,Street light out,streets,68,90,0.75,top
+2026-12-21,Monday,Traffic signal out,streets,68,64,1.06,top
+2026-12-21,Monday,Recycling cart,trash,67,64,1.05,top
+2026-12-21,Monday,Parking enforcement review,parking,57,57,1.0,top
+2026-12-21,Monday,Building violation,housing,55,62,0.88,top
+2026-12-21,Monday,Sanitation code violation,trash,48,35,1.36,top
+2026-12-21,Monday,Public way inspection,streets,37,50,0.75,top
+2026-12-21,Monday,Tree removal,trees,37,38,0.97,top

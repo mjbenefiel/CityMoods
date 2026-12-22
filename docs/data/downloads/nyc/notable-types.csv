@@ -1329,3 +1329,35 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-19,Saturday,Abandoned car,parking,161,184,0.87,top
 2026-12-19,Saturday,Paint/Plaster,other,117,98,1.19,top
 2026-12-19,Saturday,Dirty street or sidewalk,trash,109,139,0.79,top
+2026-12-20,Sunday,Without license plate,parking,56,20,2.77,spike
+2026-12-20,Sunday,Outlet/switch: outlet sealed or defective,other,33,12,2.64,spike
+2026-12-20,Sunday,Loud television (next door),noise,53,21,2.55,spike
+2026-12-20,Sunday,Cooking gas: shut-off,other,35,14,2.5,spike
+2026-12-20,Sunday,Apartment only: no heat,other,419,180,2.33,spike
+2026-12-20,Sunday,Entire building: no heat,other,895,387,2.31,spike
+2026-12-20,Sunday,Heat/Hot Water,other,1915,932,2.05,spike
+2026-12-20,Sunday,Electric,other,100,61,1.65,spike
+2026-12-20,Sunday,Blocked hydrant,parking,666,639,1.04,top
+2026-12-20,Sunday,Loud music/party (next door),noise,586,722,0.81,top
+2026-12-20,Sunday,Banging/pounding (next door),noise,553,560,0.99,top
+2026-12-20,Sunday,Entire building: no heat and no hot water,other,385,196,1.97,top
+2026-12-20,Sunday,Driveway fully blocked,parking,383,393,0.97,top
+2026-12-20,Sunday,Posted parking sign violation,parking,284,540,0.53,top
+2026-12-20,Sunday,Blocked sidewalk,parking,264,269,0.98,top
+2026-12-20,Sunday,Loud music/party (on the street),noise,204,382,0.53,top
+2026-12-20,Sunday,Loud music/party (at a business),noise,193,229,0.84,top
+2026-12-20,Sunday,Abandoned car (with plates),parking,152,162,0.94,top
+2026-12-20,Sunday,Driveway partly blocked,parking,135,133,1.02,top
+2026-12-20,Sunday,Blocked crosswalk,parking,104,130,0.8,top
+2026-12-20,Sunday,Apartment only: no heat and no hot water,other,102,54,1.9,top
+2026-12-20,Sunday,Illegal parking,parking,1676,2019,0.83,top
+2026-12-20,Sunday,Noisy neighbors,noise,1274,1401,0.91,top
+2026-12-20,Sunday,Blocked driveway,parking,518,526,0.98,top
+2026-12-20,Sunday,Unsanitary Condition,other,271,208,1.3,top
+2026-12-20,Sunday,Street noise,noise,271,490,0.55,top
+2026-12-20,Sunday,Noisy business,noise,226,270,0.84,top
+2026-12-20,Sunday,Abandoned car,parking,208,182,1.14,top
+2026-12-20,Sunday,Construction or other noise,noise,180,158,1.14,top
+2026-12-20,Sunday,Plumbing,housing,163,128,1.27,top
+2026-12-20,Sunday,Dirty street or sidewalk,trash,140,161,0.87,top
+2026-12-20,Sunday,Water Leak,other,116,77,1.51,top

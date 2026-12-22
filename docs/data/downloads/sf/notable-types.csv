@@ -1128,3 +1128,30 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-20,Sunday,Rec & Park (general),other,23,30,0.77,top
 2026-12-20,Sunday,Litter receptacle maintenance,trash,19,23,0.83,top
 2026-12-20,Sunday,Street defect,streets,16,14,1.12,top
+2026-12-21,Monday,Clogged storm drain: maintenance,water,44,11,4.0,spike
+2026-12-21,Monday,Pavement defect,streets,35,10,3.59,spike
+2026-12-21,Monday,Sewer,water,118,48,2.47,spike
+2026-12-21,Monday,Loose garbage,trash,346,416,0.83,top
+2026-12-21,Monday,Bagged or boxed garbage,trash,143,185,0.77,top
+2026-12-21,Monday,Illegal parking,parking,138,182,0.76,top
+2026-12-21,Monday,Furniture,trash,114,140,0.81,top
+2026-12-21,Monday,Parking on the sidewalk,parking,67,94,0.72,top
+2026-12-21,Monday,Blocked driveway,parking,65,92,0.7,top
+2026-12-21,Monday,Graffiti on pole,trash,65,40,1.6,top
+2026-12-21,Monday,Abandoned car,parking,59,75,0.78,top
+2026-12-21,Monday,Overflowing city trash can,trash,50,66,0.76,top
+2026-12-21,Monday,Blocked driveway (tow requested),parking,44,44,0.99,top
+2026-12-21,Monday,Mattress,trash,41,41,1.01,top
+2026-12-21,Monday,Sewage backup: from side sewer vent,water,33,20,1.69,top
+2026-12-21,Monday,Graffiti on building commercial,trash,30,26,1.15,top
+2026-12-21,Monday,Street cleaning,trash,774,955,0.81,top
+2026-12-21,Monday,Parking enforcement,parking,380,507,0.75,top
+2026-12-21,Monday,Graffiti (public),trash,162,152,1.07,top
+2026-12-21,Monday,General request,other,86,113,0.76,top
+2026-12-21,Monday,Graffiti (private property),trash,54,57,0.95,top
+2026-12-21,Monday,Blocked street and sidewalk,parking,49,87,0.56,top
+2026-12-21,Monday,Tree maintenance,trees,48,34,1.4,top
+2026-12-21,Monday,Street defect,streets,40,30,1.31,top
+2026-12-21,Monday,Sidewalk and curb,streets,35,30,1.15,top
+2026-12-21,Monday,Noise,noise,32,30,1.05,top
+2026-12-21,Monday,Residential building,housing,29,20,1.49,top

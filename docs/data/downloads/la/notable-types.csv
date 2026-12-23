@@ -645,3 +645,19 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-21,Monday,Property violation,housing,31,38,0.81,top
 2026-12-21,Monday,Street sweeping,trash,29,31,0.94,top
 2026-12-21,Monday,"Illegal auto repair or construction, and leaf blower violations",other,28,25,1.12,top
+2026-12-22,Tuesday,Landscape maintenance,trees,178,84,2.12,spike
+2026-12-22,Tuesday,Property violation,housing,31,16,1.91,spike
+2026-12-22,Tuesday,Street tree inspection,trees,52,28,1.89,spike
+2026-12-22,Tuesday,Illegal dumping,trash,1260,1608,0.78,top
+2026-12-22,Tuesday,Graffiti,trash,500,819,0.61,top
+2026-12-22,Tuesday,Service not completed (follow-up),trash,448,414,1.08,top
+2026-12-22,Tuesday,Tree emergency,trees,160,114,1.4,top
+2026-12-22,Tuesday,Potholes and pavement,streets,128,169,0.76,top
+2026-12-22,Tuesday,Streetlight repair,streets,109,136,0.8,top
+2026-12-22,Tuesday,Dead animal,critters,73,88,0.83,top
+2026-12-22,Tuesday,Badly parked scooter or bike,parking,64,61,1.05,top
+2026-12-22,Tuesday,Tree obstruction,trees,56,39,1.45,top
+2026-12-22,Tuesday,Obstructions,streets,43,46,0.93,top
+2026-12-22,Tuesday,Program research,other,36,38,0.96,top
+2026-12-22,Tuesday,"Illegal auto repair or construction, and leaf blower violations",other,34,32,1.07,top
+2026-12-22,Tuesday,Sidewalk problem,streets,32,36,0.9,top

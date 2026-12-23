@@ -1361,3 +1361,32 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-20,Sunday,Plumbing,housing,163,128,1.27,top
 2026-12-20,Sunday,Dirty street or sidewalk,trash,140,161,0.87,top
 2026-12-20,Sunday,Water Leak,other,116,77,1.51,top
+2026-12-21,Monday,Without license plate,parking,92,28,3.32,spike
+2026-12-21,Monday,Non-food vendor: unlicensed,other,29,11,2.58,spike
+2026-12-21,Monday,Alarm that won't stop,noise,82,34,2.45,spike
+2026-12-21,Monday,Entire building: no heat,other,631,346,1.83,spike
+2026-12-21,Monday,Blocked hydrant,parking,504,502,1.0,top
+2026-12-21,Monday,Posted parking sign violation,parking,472,503,0.94,top
+2026-12-21,Monday,Banging/pounding (next door),noise,453,434,1.04,top
+2026-12-21,Monday,Driveway fully blocked,parking,416,394,1.06,top
+2026-12-21,Monday,Apartment only: no heat,other,335,201,1.67,top
+2026-12-21,Monday,Entire building: no heat and no hot water,other,284,186,1.52,top
+2026-12-21,Monday,Blocked sidewalk,parking,283,284,1.0,top
+2026-12-21,Monday,Loud music/party (next door),noise,265,254,1.04,top
+2026-12-21,Monday,Abandoned car (with plates),parking,264,257,1.03,top
+2026-12-21,Monday,Street light out,streets,178,164,1.09,top
+2026-12-21,Monday,Driveway partly blocked,parking,171,175,0.98,top
+2026-12-21,Monday,Mold,other,156,147,1.06,top
+2026-12-21,Monday,Littering,trash,139,114,1.22,top
+2026-12-21,Monday,Mice,other,127,102,1.25,top
+2026-12-21,Monday,Illegal parking,parking,1782,1896,0.94,top
+2026-12-21,Monday,Heat/Hot Water,other,1483,952,1.56,top
+2026-12-21,Monday,Noisy neighbors,noise,830,786,1.06,top
+2026-12-21,Monday,Blocked driveway,parking,587,569,1.03,top
+2026-12-21,Monday,Unsanitary Condition,other,520,468,1.11,top
+2026-12-21,Monday,Abandoned car,parking,356,285,1.25,top
+2026-12-21,Monday,Plumbing,housing,297,267,1.11,top
+2026-12-21,Monday,Paint/Plaster,other,269,254,1.06,top
+2026-12-21,Monday,Construction or other noise,noise,242,201,1.21,top
+2026-12-21,Monday,Door/Window,other,225,182,1.24,top
+2026-12-21,Monday,Dirty street or sidewalk,trash,219,198,1.1,top

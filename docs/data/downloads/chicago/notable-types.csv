@@ -661,3 +661,19 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-22,Tuesday,Building violation,housing,61,70,0.87,top
 2026-12-22,Tuesday,Yard waste pickup,trash,60,96,0.63,top
 2026-12-22,Tuesday,Illegal dumping,trash,54,48,1.13,top
+2026-12-23,Wednesday,Missed garbage pickup,trash,76,34,2.25,spike
+2026-12-23,Wednesday,Alley light out,streets,31,17,1.8,spike
+2026-12-23,Wednesday,Abandoned car,parking,141,135,1.05,top
+2026-12-23,Wednesday,Busted garbage cart,trash,125,142,0.88,top
+2026-12-23,Wednesday,Graffiti,trash,107,382,0.28,top
+2026-12-23,Wednesday,Rats,critters,101,101,1.0,top
+2026-12-23,Wednesday,Traffic signal out,streets,90,70,1.29,top
+2026-12-23,Wednesday,Lead test kit,water,68,62,1.1,top
+2026-12-23,Wednesday,Pothole,streets,63,70,0.89,top
+2026-12-23,Wednesday,Tree planting,trees,61,58,1.05,top
+2026-12-23,Wednesday,Recycling cart,trash,60,64,0.93,top
+2026-12-23,Wednesday,Street light out,streets,56,63,0.89,top
+2026-12-23,Wednesday,Parking enforcement review,parking,49,58,0.84,top
+2026-12-23,Wednesday,Building violation,housing,44,62,0.71,top
+2026-12-23,Wednesday,Yard waste pickup,trash,43,81,0.53,top
+2026-12-23,Wednesday,Plumbing violation,housing,35,29,1.21,top

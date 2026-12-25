@@ -1418,3 +1418,34 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-22,Tuesday,Construction or other noise,noise,195,234,0.83,top
 2026-12-22,Tuesday,Dirty street or sidewalk,trash,193,158,1.23,top
 2026-12-22,Tuesday,Door/Window,other,175,194,0.9,top
+2026-12-23,Wednesday,Without license plate,parking,93,34,2.72,spike
+2026-12-23,Wednesday,Paper license plates,parking,31,12,2.64,spike
+2026-12-23,Wednesday,Alarm that won't stop,noise,79,34,2.32,spike
+2026-12-23,Wednesday,Clogged storm drain,water,58,29,1.98,spike
+2026-12-23,Wednesday,Posted parking sign violation,parking,944,520,1.82,spike
+2026-12-23,Wednesday,Blocked hydrant,parking,565,504,1.12,top
+2026-12-23,Wednesday,Banging/pounding (next door),noise,454,458,0.99,top
+2026-12-23,Wednesday,Driveway fully blocked,parking,343,379,0.9,top
+2026-12-23,Wednesday,Entire building: no heat,other,318,674,0.47,top
+2026-12-23,Wednesday,Loud music/party (next door),noise,290,283,1.02,top
+2026-12-23,Wednesday,Abandoned car (with plates),parking,266,247,1.08,top
+2026-12-23,Wednesday,Entire building: no heat and no hot water,other,219,264,0.83,top
+2026-12-23,Wednesday,Apartment only: no heat,other,203,351,0.58,top
+2026-12-23,Wednesday,Blocked sidewalk,parking,176,295,0.6,top
+2026-12-23,Wednesday,Loud music/party (on the street),noise,151,117,1.29,top
+2026-12-23,Wednesday,Littering,trash,131,84,1.56,top
+2026-12-23,Wednesday,Blocked bike lane,parking,129,84,1.53,top
+2026-12-23,Wednesday,Driveway partly blocked,parking,125,146,0.86,top
+2026-12-23,Wednesday,Blocked crosswalk,parking,125,121,1.03,top
+2026-12-23,Wednesday,Illegal parking,parking,2365,1934,1.22,top
+2026-12-23,Wednesday,Heat/Hot Water,other,948,1502,0.63,top
+2026-12-23,Wednesday,Noisy neighbors,noise,847,836,1.01,top
+2026-12-23,Wednesday,Blocked driveway,parking,468,525,0.89,top
+2026-12-23,Wednesday,Unsanitary Condition,other,375,442,0.85,top
+2026-12-23,Wednesday,Abandoned car,parking,359,281,1.28,top
+2026-12-23,Wednesday,Construction or other noise,noise,245,236,1.04,top
+2026-12-23,Wednesday,Street noise,noise,235,184,1.28,top
+2026-12-23,Wednesday,Dirty street or sidewalk,trash,211,146,1.45,top
+2026-12-23,Wednesday,Plumbing,housing,209,268,0.78,top
+2026-12-23,Wednesday,Paint/Plaster,other,201,246,0.82,top
+2026-12-23,Wednesday,Door/Window,other,180,190,0.95,top

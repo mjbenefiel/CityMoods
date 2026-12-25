@@ -677,3 +677,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-23,Wednesday,Building violation,housing,44,62,0.71,top
 2026-12-23,Wednesday,Yard waste pickup,trash,43,81,0.53,top
 2026-12-23,Wednesday,Plumbing violation,housing,35,29,1.21,top
+2026-12-24,Thursday,Missed garbage pickup,trash,46,18,2.56,spike
+2026-12-24,Thursday,Tree emergency,trees,37,17,2.18,spike
+2026-12-24,Thursday,Graffiti,trash,81,358,0.23,top
+2026-12-24,Thursday,Abandoned car,parking,76,113,0.67,top
+2026-12-24,Thursday,Traffic signal out,streets,74,56,1.32,top
+2026-12-24,Thursday,Lead test kit,water,50,164,0.3,top
+2026-12-24,Thursday,Building violation,housing,48,48,1.01,top
+2026-12-24,Thursday,Busted garbage cart,trash,47,118,0.4,top
+2026-12-24,Thursday,Street light out,streets,45,68,0.66,top
+2026-12-24,Thursday,Tree planting,trees,40,30,1.31,top
+2026-12-24,Thursday,Parking enforcement review,parking,38,62,0.62,top
+2026-12-24,Thursday,Rats,critters,37,96,0.39,top
+2026-12-24,Thursday,Stray animal,critters,29,23,1.25,top
+2026-12-24,Thursday,Plumbing violation,housing,28,20,1.38,top
+2026-12-24,Thursday,Sign repair,streets,26,30,0.87,top

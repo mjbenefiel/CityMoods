@@ -643,3 +643,15 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-23,Wednesday,Traffic signal,streets,12,10,1.14,top
 2026-12-23,Wednesday,Missing or knocked-down sign,streets,11,14,0.81,top
 2026-12-23,Wednesday,Domestic animal,critters,11,11,1.02,top
+2026-12-24,Thursday,Fallen tree or branches,trees,48,4,10.67,spike
+2026-12-24,Thursday,Illegal parking,parking,64,196,0.33,top
+2026-12-24,Thursday,Litter and debris,trash,44,54,0.81,top
+2026-12-24,Thursday,Missed trash pickup,trash,23,33,0.69,top
+2026-12-24,Thursday,Illegal dumping or disposal,trash,13,15,0.85,top
+2026-12-24,Thursday,Dead animal,critters,13,14,0.91,top
+2026-12-24,Thursday,Trash put out too early,trash,13,13,1.0,top
+2026-12-24,Thursday,Traffic signal,streets,12,11,1.07,top
+2026-12-24,Thursday,Improper trash storage,trash,11,10,1.07,top
+2026-12-24,Thursday,Rats,critters,10,14,0.74,top
+2026-12-24,Thursday,Street light outage,streets,9,15,0.59,top
+2026-12-24,Thursday,Missing or knocked-down sign,streets,9,10,0.95,top

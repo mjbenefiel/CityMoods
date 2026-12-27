@@ -516,6 +516,17 @@ nyc,New York,2026-12-24,Thursday,housing,Home repairs,425,766,62,57,3.12
 nyc,New York,2026-12-24,Thursday,trash,Trash talk,317,512,62,57,3.12
 nyc,New York,2026-12-24,Thursday,critters,Critters,75,130,62,57,3.12
 nyc,New York,2026-12-24,Thursday,heat,No heat,13,383,62,57,3.12
+nyc,New York,2026-12-25,Friday,all,All requests,8785,11041,57,32,0.17
+nyc,New York,2026-12-25,Friday,other,Everything else,3283,3640,57,32,0.17
+nyc,New York,2026-12-25,Friday,parking,Parking wars,2013,2658,57,32,0.17
+nyc,New York,2026-12-25,Friday,noise,Noise,1944,1743,57,32,0.17
+nyc,New York,2026-12-25,Friday,streets,Street fixes,597,824,57,32,0.17
+nyc,New York,2026-12-25,Friday,housing,Home repairs,433,784,57,32,0.17
+nyc,New York,2026-12-25,Friday,trash,Trash talk,184,540,57,32,0.17
+nyc,New York,2026-12-25,Friday,water,Water & sewers,150,294,57,32,0.17
+nyc,New York,2026-12-25,Friday,trees,Trees,115,239,57,32,0.17
+nyc,New York,2026-12-25,Friday,critters,Critters,55,132,57,32,0.17
+nyc,New York,2026-12-25,Friday,heat,No heat,11,186,57,32,0.17
 chicago,Chicago,2026-11-09,Monday,all,All requests,2731,2394,58,37,0
 chicago,Chicago,2026-11-09,Monday,trash,Trash talk,1089,790,58,37,0
 chicago,Chicago,2026-11-09,Monday,streets,Street fixes,398,392,58,37,0
@@ -1033,6 +1044,17 @@ chicago,Chicago,2026-12-25,Friday,other,Everything else,17,56,34,19,0
 chicago,Chicago,2026-12-25,Friday,trees,Trees,16,312,34,19,0
 chicago,Chicago,2026-12-25,Friday,heat,No heat,0,0,34,19,0
 chicago,Chicago,2026-12-25,Friday,noise,Noise,0,0,34,19,0
+chicago,Chicago,2026-12-26,Saturday,all,All requests,778,1160,42,33,0
+chicago,Chicago,2026-12-26,Saturday,trash,Trash talk,221,332,42,33,0
+chicago,Chicago,2026-12-26,Saturday,critters,Critters,141,176,42,33,0
+chicago,Chicago,2026-12-26,Saturday,streets,Street fixes,137,171,42,33,0
+chicago,Chicago,2026-12-26,Saturday,parking,Parking wars,131,172,42,33,0
+chicago,Chicago,2026-12-26,Saturday,water,Water & sewers,64,67,42,33,0
+chicago,Chicago,2026-12-26,Saturday,housing,Home repairs,48,66,42,33,0
+chicago,Chicago,2026-12-26,Saturday,other,Everything else,22,38,42,33,0
+chicago,Chicago,2026-12-26,Saturday,trees,Trees,14,138,42,33,0
+chicago,Chicago,2026-12-26,Saturday,heat,No heat,0,0,42,33,0
+chicago,Chicago,2026-12-26,Saturday,noise,Noise,0,0,42,33,0
 la,Los Angeles,2026-11-09,Monday,all,All requests,4572,4013,90,61,0
 la,Los Angeles,2026-11-09,Monday,trash,Trash talk,3129,2618,90,61,0
 la,Los Angeles,2026-11-09,Monday,streets,Street fixes,514,472,90,61,0

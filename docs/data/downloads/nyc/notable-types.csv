@@ -1482,3 +1482,32 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-24,Thursday,Unsanitary Condition,other,384,390,0.98,top
 2026-12-24,Thursday,Door/Window,other,250,183,1.36,top
 2026-12-24,Thursday,Plumbing,housing,208,241,0.86,top
+2026-12-25,Friday,Vehicle signal: operating improperly,streets,40,10,3.81,spike
+2026-12-25,Friday,Water supply: no water,housing,110,35,3.12,spike
+2026-12-25,Friday,Traffic signal acting up,streets,260,84,3.1,spike
+2026-12-25,Friday,Cooking gas: shut-off,other,62,28,2.19,spike
+2026-12-25,Friday,Loud music/party (next door),noise,929,464,2.0,spike
+2026-12-25,Friday,Traffic signal problem,streets,415,202,2.06,spike
+2026-12-25,Friday,Entire building: no heat,other,762,492,1.55,top
+2026-12-25,Friday,Blocked hydrant,parking,523,498,1.05,top
+2026-12-25,Friday,Driveway fully blocked,parking,472,407,1.16,top
+2026-12-25,Friday,Banging/pounding (next door),noise,446,463,0.96,top
+2026-12-25,Friday,Entire building: no heat and no hot water,other,400,240,1.67,top
+2026-12-25,Friday,Apartment only: no heat,other,330,298,1.11,top
+2026-12-25,Friday,Posted parking sign violation,parking,242,439,0.55,top
+2026-12-25,Friday,Blocked sidewalk,parking,228,270,0.85,top
+2026-12-25,Friday,Loud music/party (on the street),noise,144,169,0.85,top
+2026-12-25,Friday,Apartment only: no heat and no hot water,other,142,98,1.45,top
+2026-12-25,Friday,Entire building: no hot water,other,118,84,1.4,top
+2026-12-25,Friday,Driveway partly blocked,parking,114,144,0.79,top
+2026-12-25,Friday,Heat/Hot Water,other,1819,1264,1.44,top
+2026-12-25,Friday,Noisy neighbors,noise,1482,1030,1.44,top
+2026-12-25,Friday,Illegal parking,parking,1334,1784,0.75,top
+2026-12-25,Friday,Blocked driveway,parking,586,552,1.06,top
+2026-12-25,Friday,Plumbing,housing,239,240,1.0,top
+2026-12-25,Friday,Water Leak,other,196,161,1.22,top
+2026-12-25,Friday,Unsanitary Condition,other,189,368,0.51,top
+2026-12-25,Friday,Street noise,noise,179,238,0.75,top
+2026-12-25,Friday,Paint/Plaster,other,165,207,0.8,top
+2026-12-25,Friday,General,other,118,134,0.88,top
+2026-12-25,Friday,Construction or other noise,noise,106,185,0.57,top

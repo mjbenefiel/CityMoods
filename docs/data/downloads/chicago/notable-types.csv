@@ -722,3 +722,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-26,Saturday,Missed garbage pickup,trash,22,11,1.96,top
 2026-12-26,Saturday,Injured animal,critters,21,18,1.14,top
 2026-12-26,Saturday,Stray animal,critters,20,31,0.65,top
+2026-12-27,Sunday,Missed garbage pickup,trash,29,8,3.87,spike
+2026-12-27,Sunday,Sanitation code violation,trash,37,16,2.24,spike
+2026-12-27,Sunday,Street light out,streets,72,61,1.19,top
+2026-12-27,Sunday,Abandoned car,parking,71,67,1.06,top
+2026-12-27,Sunday,Busted garbage cart,trash,58,50,1.15,top
+2026-12-27,Sunday,Lead test kit,water,51,39,1.3,top
+2026-12-27,Sunday,Graffiti,trash,49,122,0.4,top
+2026-12-27,Sunday,Parking enforcement review,parking,44,45,0.98,top
+2026-12-27,Sunday,Rats,critters,40,54,0.74,top
+2026-12-27,Sunday,Recycling cart,trash,39,26,1.49,top
+2026-12-27,Sunday,Stray animal,critters,33,21,1.55,top
+2026-12-27,Sunday,Traffic signal out,streets,30,42,0.72,top
+2026-12-27,Sunday,Pothole,streets,25,22,1.15,top
+2026-12-27,Sunday,Injured animal,critters,25,14,1.72,top
+2026-12-27,Sunday,Yard waste pickup,trash,24,89,0.27,top

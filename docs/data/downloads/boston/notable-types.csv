@@ -655,3 +655,29 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-24,Thursday,Rats,critters,10,14,0.74,top
 2026-12-24,Thursday,Street light outage,streets,9,15,0.59,top
 2026-12-24,Thursday,Missing or knocked-down sign,streets,9,10,0.95,top
+2026-12-25,Friday,Fallen tree or branches,trees,33,6,6.0,spike
+2026-12-25,Friday,Litter and debris,trash,26,74,0.35,top
+2026-12-25,Friday,Trash put out too early,trash,21,14,1.47,top
+2026-12-25,Friday,Illegal parking,parking,19,171,0.11,top
+2026-12-25,Friday,Domestic animal,critters,14,9,1.6,top
+2026-12-25,Friday,ISD emergency response,other,10,1,8.0,top
+2026-12-25,Friday,Missing or knocked-down sign,streets,9,11,0.82,top
+2026-12-25,Friday,Other,other,8,9,0.86,top
+2026-12-25,Friday,Building maintenance violations,housing,7,4,1.56,top
+2026-12-25,Friday,Street light electrical safety,streets,7,1,5.6,top
+2026-12-25,Friday,Improper trash storage,trash,6,14,0.42,top
+2026-12-25,Friday,Dead animal,critters,6,16,0.39,top
+2026-12-26,Saturday,Illegal parking,parking,62,171,0.36,top
+2026-12-26,Saturday,Litter and debris,trash,57,51,1.12,top
+2026-12-26,Saturday,Trash put out too early,trash,31,23,1.33,top
+2026-12-26,Saturday,Missed trash pickup,trash,22,15,1.47,top
+2026-12-26,Saturday,Dead animal,critters,22,14,1.57,top
+2026-12-26,Saturday,Fallen tree or branches,trees,20,1,20.0,top
+2026-12-26,Saturday,Rats,critters,18,12,1.53,top
+2026-12-26,Saturday,Illegal dumping or disposal,trash,17,10,1.62,top
+2026-12-26,Saturday,Improper trash storage,trash,17,18,0.94,top
+2026-12-26,Saturday,Domestic animal,critters,16,11,1.45,top
+2026-12-26,Saturday,Graffiti,trash,11,14,0.76,top
+2026-12-26,Saturday,Traffic signal,streets,11,7,1.63,top
+2026-12-26,Saturday,Pothole,streets,11,4,2.75,top
+2026-12-26,Saturday,Overflowing trash,trash,10,8,1.25,top

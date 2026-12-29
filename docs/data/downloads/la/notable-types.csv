@@ -676,3 +676,75 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-23,Wednesday,Flooding,water,20,25,0.81,top
 2026-12-23,Wednesday,Street tree inspection,trees,20,28,0.7,top
 2026-12-23,Wednesday,Traffic safety,streets,20,24,0.82,top
+2026-12-24,Thursday,Illegal dumping,trash,617,1169,0.53,top
+2026-12-24,Thursday,Graffiti,trash,458,516,0.89,top
+2026-12-24,Thursday,Service not completed (follow-up),trash,275,389,0.71,top
+2026-12-24,Thursday,Potholes and pavement,streets,69,184,0.37,top
+2026-12-24,Thursday,Streetlight repair,streets,61,85,0.72,top
+2026-12-24,Thursday,Dead animal,critters,51,76,0.67,top
+2026-12-24,Thursday,Landscape maintenance,trees,51,78,0.65,top
+2026-12-24,Thursday,Obstructions,streets,29,40,0.72,top
+2026-12-24,Thursday,Property violation,housing,18,15,1.22,top
+2026-12-24,Thursday,Tree emergency,trees,16,32,0.5,top
+2026-12-24,Thursday,Badly parked scooter or bike,parking,16,34,0.47,top
+2026-12-24,Thursday,Sidewalk problem,streets,14,28,0.5,top
+2026-12-24,Thursday,Other,other,14,10,1.47,top
+2026-12-24,Thursday,Traffic safety,streets,13,25,0.52,top
+2026-12-24,Thursday,Program research,other,13,28,0.47,top
+2026-12-25,Friday,Illegal dumping,trash,301,912,0.33,top
+2026-12-25,Friday,Graffiti,trash,124,415,0.3,top
+2026-12-25,Friday,Service not completed (follow-up),trash,47,390,0.12,top
+2026-12-25,Friday,Dead animal,critters,36,82,0.44,top
+2026-12-25,Friday,Streetlight repair,streets,28,99,0.28,top
+2026-12-25,Friday,Potholes and pavement,streets,24,150,0.16,top
+2026-12-25,Friday,Badly parked scooter or bike,parking,17,47,0.36,top
+2026-12-25,Friday,Landscape maintenance,trees,17,89,0.19,top
+2026-12-25,Friday,Obstructions,streets,11,55,0.2,top
+2026-12-25,Friday,Property violation,housing,9,20,0.46,top
+2026-12-25,Friday,Traffic safety,streets,8,16,0.48,top
+2026-12-25,Friday,Sidewalk problem,streets,8,27,0.29,top
+2026-12-26,Saturday,Illegal dumping,trash,521,723,0.72,top
+2026-12-26,Saturday,Graffiti,trash,374,430,0.87,top
+2026-12-26,Saturday,Service not completed (follow-up),trash,253,217,1.17,top
+2026-12-26,Saturday,Dead animal,critters,73,74,0.98,top
+2026-12-26,Saturday,Streetlight repair,streets,63,60,1.05,top
+2026-12-26,Saturday,Landscape maintenance,trees,41,42,0.97,top
+2026-12-26,Saturday,Potholes and pavement,streets,37,90,0.41,top
+2026-12-26,Saturday,Property violation,housing,23,10,2.19,top
+2026-12-26,Saturday,Obstructions,streets,21,21,1.0,top
+2026-12-26,Saturday,Parking,parking,20,20,0.99,top
+2026-12-26,Saturday,Traffic safety,streets,12,14,0.87,top
+2026-12-26,Saturday,Tree emergency,trees,12,14,0.84,top
+2026-12-26,Saturday,"Illegal auto repair or construction, and leaf blower violations",other,12,12,0.98,top
+2026-12-26,Saturday,Badly parked scooter or bike,parking,11,41,0.27,top
+2026-12-26,Saturday,Street sweeping,trash,11,20,0.54,top
+2026-12-27,Sunday,Service not completed (follow-up),trash,149,91,1.63,spike
+2026-12-27,Sunday,Illegal dumping,trash,1055,1113,0.95,top
+2026-12-27,Sunday,Graffiti,trash,264,424,0.62,top
+2026-12-27,Sunday,Dead animal,critters,66,76,0.87,top
+2026-12-27,Sunday,Streetlight repair,streets,53,66,0.8,top
+2026-12-27,Sunday,Potholes and pavement,streets,44,70,0.63,top
+2026-12-27,Sunday,Badly parked scooter or bike,parking,31,38,0.81,top
+2026-12-27,Sunday,Obstructions,streets,23,25,0.91,top
+2026-12-27,Sunday,Parking,parking,22,26,0.84,top
+2026-12-27,Sunday,Landscape maintenance,trees,22,44,0.5,top
+2026-12-27,Sunday,Sidewalk problem,streets,14,14,1.04,top
+2026-12-27,Sunday,Traffic safety,streets,12,14,0.84,top
+2026-12-27,Sunday,Other,other,12,8,1.5,top
+2026-12-27,Sunday,Tree emergency,trees,11,22,0.5,top
+2026-12-27,Sunday,Property violation,housing,11,28,0.4,top
+2026-12-28,Monday,Illegal dumping,trash,1691,1811,0.93,top
+2026-12-28,Monday,Graffiti,trash,469,639,0.73,top
+2026-12-28,Monday,Service not completed (follow-up),trash,429,348,1.23,top
+2026-12-28,Monday,Potholes and pavement,streets,137,174,0.79,top
+2026-12-28,Monday,Streetlight repair,streets,123,121,1.01,top
+2026-12-28,Monday,Dead animal,critters,92,83,1.11,top
+2026-12-28,Monday,Landscape maintenance,trees,86,112,0.77,top
+2026-12-28,Monday,Obstructions,streets,52,50,1.05,top
+2026-12-28,Monday,Badly parked scooter or bike,parking,48,58,0.82,top
+2026-12-28,Monday,Sidewalk problem,streets,29,30,0.98,top
+2026-12-28,Monday,Street tree inspection,trees,27,33,0.82,top
+2026-12-28,Monday,Other,other,25,14,1.79,top
+2026-12-28,Monday,Parking,parking,25,34,0.74,top
+2026-12-28,Monday,Street sweeping,trash,23,30,0.78,top
+2026-12-28,Monday,Flooding,water,23,56,0.41,top

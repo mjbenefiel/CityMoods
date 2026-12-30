@@ -1577,3 +1577,34 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-27,Sunday,Dirty street or sidewalk,trash,173,156,1.11,top
 2026-12-27,Sunday,Plumbing,housing,169,159,1.06,top
 2026-12-27,Sunday,Paint/Plaster,other,133,117,1.13,top
+2026-12-28,Monday,Heavy flow: at wall or ceiling,other,541,132,4.1,spike
+2026-12-28,Monday,Traffic signal completely out,streets,75,22,3.41,spike
+2026-12-28,Monday,Window/frame: peeling or flaking paint,other,28,8,3.39,spike
+2026-12-28,Monday,Pothole - highway,other,26,8,3.35,spike
+2026-12-28,Monday,Window frame: loose or defective,other,128,42,3.08,spike
+2026-12-28,Monday,Slow leak: at wall or ceiling,other,348,116,3.01,spike
+2026-12-28,Monday,Water Leak,other,974,286,3.4,spike
+2026-12-28,Monday,Sewer problem,water,364,166,2.19,spike
+2026-12-28,Monday,Traffic signal problem,streets,455,212,2.15,spike
+2026-12-28,Monday,Damaged tree,trees,283,145,1.95,spike
+2026-12-28,Monday,Paint/Plaster,other,486,300,1.62,spike
+2026-12-28,Monday,Entire building: no heat,other,762,498,1.53,top
+2026-12-28,Monday,Apartment only: no heat,other,508,282,1.8,top
+2026-12-28,Monday,Banging/pounding (next door),noise,476,445,1.07,top
+2026-12-28,Monday,Blocked hydrant,parking,376,504,0.75,top
+2026-12-28,Monday,Driveway fully blocked,parking,310,392,0.79,top
+2026-12-28,Monday,Entire building: no heat and no hot water,other,307,254,1.21,top
+2026-12-28,Monday,Loud music/party (next door),noise,260,249,1.04,top
+2026-12-28,Monday,Posted parking sign violation,parking,260,484,0.54,top
+2026-12-28,Monday,Blocked sidewalk,parking,251,281,0.89,top
+2026-12-28,Monday,Mold,other,251,170,1.48,top
+2026-12-28,Monday,Traffic signal acting up,streets,237,83,2.86,top
+2026-12-28,Monday,Abandoned car (with plates),parking,164,263,0.62,top
+2026-12-28,Monday,Driveway partly blocked,parking,145,174,0.83,top
+2026-12-28,Monday,Heat/Hot Water,other,1812,1307,1.39,top
+2026-12-28,Monday,Illegal parking,parking,1261,1857,0.68,top
+2026-12-28,Monday,Noisy neighbors,noise,847,794,1.07,top
+2026-12-28,Monday,Unsanitary Condition,other,662,550,1.2,top
+2026-12-28,Monday,Blocked driveway,parking,455,566,0.8,top
+2026-12-28,Monday,Plumbing,housing,407,317,1.28,top
+2026-12-28,Monday,Door/Window,other,358,223,1.6,top

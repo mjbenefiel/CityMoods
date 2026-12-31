@@ -3701,3 +3701,166 @@ date,neighborhood_id,neighborhood,area,neighborhood_total,mood,requests
 2026-12-29,western-addition,Western Addition,San Francisco,29,trash,4
 2026-12-29,western-addition,Western Addition,San Francisco,29,parking,4
 2026-12-29,western-addition,Western Addition,San Francisco,29,streets,3
+2026-12-30,bayview-hunters-point,Bayview Hunters Point,San Francisco,130,trash,70
+2026-12-30,bayview-hunters-point,Bayview Hunters Point,San Francisco,130,parking,24
+2026-12-30,bayview-hunters-point,Bayview Hunters Point,San Francisco,130,streets,11
+2026-12-30,bayview-hunters-point,Bayview Hunters Point,San Francisco,130,water,11
+2026-12-30,bayview-hunters-point,Bayview Hunters Point,San Francisco,130,other,9
+2026-12-30,bayview-hunters-point,Bayview Hunters Point,San Francisco,130,trees,3
+2026-12-30,bernal-heights,Bernal Heights,San Francisco,61,trash,18
+2026-12-30,bernal-heights,Bernal Heights,San Francisco,61,parking,17
+2026-12-30,bernal-heights,Bernal Heights,San Francisco,61,trees,8
+2026-12-30,bernal-heights,Bernal Heights,San Francisco,61,other,6
+2026-12-30,bernal-heights,Bernal Heights,San Francisco,61,streets,6
+2026-12-30,bernal-heights,Bernal Heights,San Francisco,61,water,6
+2026-12-30,castro-upper-market,Castro/Upper Market,San Francisco,79,trash,45
+2026-12-30,castro-upper-market,Castro/Upper Market,San Francisco,79,parking,14
+2026-12-30,castro-upper-market,Castro/Upper Market,San Francisco,79,other,13
+2026-12-30,castro-upper-market,Castro/Upper Market,San Francisco,79,trees,3
+2026-12-30,chinatown,Chinatown,San Francisco,46,trash,31
+2026-12-30,chinatown,Chinatown,San Francisco,46,parking,8
+2026-12-30,chinatown,Chinatown,San Francisco,46,other,5
+2026-12-30,excelsior,Excelsior,San Francisco,77,trash,34
+2026-12-30,excelsior,Excelsior,San Francisco,77,parking,17
+2026-12-30,excelsior,Excelsior,San Francisco,77,water,9
+2026-12-30,excelsior,Excelsior,San Francisco,77,streets,8
+2026-12-30,excelsior,Excelsior,San Francisco,77,trees,5
+2026-12-30,financial-district-south-beach,Financial District/South Beach,San Francisco,94,other,30
+2026-12-30,financial-district-south-beach,Financial District/South Beach,San Francisco,94,trash,26
+2026-12-30,financial-district-south-beach,Financial District/South Beach,San Francisco,94,parking,22
+2026-12-30,financial-district-south-beach,Financial District/South Beach,San Francisco,94,streets,11
+2026-12-30,financial-district-south-beach,Financial District/South Beach,San Francisco,94,water,4
+2026-12-30,glen-park,Glen Park,San Francisco,15,other,4
+2026-12-30,glen-park,Glen Park,San Francisco,15,streets,3
+2026-12-30,glen-park,Glen Park,San Francisco,15,parking,3
+2026-12-30,golden-gate-park,Golden Gate Park,San Francisco,15,trash,6
+2026-12-30,golden-gate-park,Golden Gate Park,San Francisco,15,streets,4
+2026-12-30,golden-gate-park,Golden Gate Park,San Francisco,15,other,4
+2026-12-30,haight-ashbury,Haight Ashbury,San Francisco,90,trash,55
+2026-12-30,haight-ashbury,Haight Ashbury,San Francisco,90,parking,17
+2026-12-30,haight-ashbury,Haight Ashbury,San Francisco,90,other,6
+2026-12-30,haight-ashbury,Haight Ashbury,San Francisco,90,trees,6
+2026-12-30,haight-ashbury,Haight Ashbury,San Francisco,90,streets,3
+2026-12-30,haight-ashbury,Haight Ashbury,San Francisco,90,water,3
+2026-12-30,hayes-valley,Hayes Valley,San Francisco,57,trash,29
+2026-12-30,hayes-valley,Hayes Valley,San Francisco,57,other,10
+2026-12-30,hayes-valley,Hayes Valley,San Francisco,57,parking,9
+2026-12-30,hayes-valley,Hayes Valley,San Francisco,57,trees,4
+2026-12-30,hayes-valley,Hayes Valley,San Francisco,57,streets,3
+2026-12-30,inner-richmond,Inner Richmond,San Francisco,53,trash,33
+2026-12-30,inner-richmond,Inner Richmond,San Francisco,53,parking,9
+2026-12-30,inner-richmond,Inner Richmond,San Francisco,53,other,4
+2026-12-30,inner-richmond,Inner Richmond,San Francisco,53,streets,3
+2026-12-30,inner-sunset,Inner Sunset,San Francisco,43,parking,18
+2026-12-30,inner-sunset,Inner Sunset,San Francisco,43,trash,15
+2026-12-30,inner-sunset,Inner Sunset,San Francisco,43,water,4
+2026-12-30,inner-sunset,Inner Sunset,San Francisco,43,trees,3
+2026-12-30,japantown,Japantown,San Francisco,19,parking,8
+2026-12-30,japantown,Japantown,San Francisco,19,trash,7
+2026-12-30,japantown,Japantown,San Francisco,19,other,4
+2026-12-30,lakeshore,Lakeshore,San Francisco,15,parking,7
+2026-12-30,lakeshore,Lakeshore,San Francisco,15,trash,3
+2026-12-30,lakeshore,Lakeshore,San Francisco,15,streets,3
+2026-12-30,lone-mountain-usf,Lone Mountain/USF,San Francisco,50,trash,22
+2026-12-30,lone-mountain-usf,Lone Mountain/USF,San Francisco,50,parking,11
+2026-12-30,lone-mountain-usf,Lone Mountain/USF,San Francisco,50,streets,5
+2026-12-30,lone-mountain-usf,Lone Mountain/USF,San Francisco,50,trees,5
+2026-12-30,lone-mountain-usf,Lone Mountain/USF,San Francisco,50,water,4
+2026-12-30,lone-mountain-usf,Lone Mountain/USF,San Francisco,50,other,3
+2026-12-30,marina,Marina,San Francisco,40,trash,17
+2026-12-30,marina,Marina,San Francisco,40,parking,13
+2026-12-30,marina,Marina,San Francisco,40,other,6
+2026-12-30,marina,Marina,San Francisco,40,trees,4
+2026-12-30,mission,Mission,San Francisco,381,trash,209
+2026-12-30,mission,Mission,San Francisco,381,other,85
+2026-12-30,mission,Mission,San Francisco,381,parking,40
+2026-12-30,mission,Mission,San Francisco,381,streets,22
+2026-12-30,mission,Mission,San Francisco,381,trees,12
+2026-12-30,mission,Mission,San Francisco,381,water,8
+2026-12-30,mission,Mission,San Francisco,381,housing,4
+2026-12-30,mission-bay,Mission Bay,San Francisco,34,parking,11
+2026-12-30,mission-bay,Mission Bay,San Francisco,34,trash,10
+2026-12-30,mission-bay,Mission Bay,San Francisco,34,other,9
+2026-12-30,mission-bay,Mission Bay,San Francisco,34,water,4
+2026-12-30,nob-hill,Nob Hill,San Francisco,78,trash,35
+2026-12-30,nob-hill,Nob Hill,San Francisco,78,parking,18
+2026-12-30,nob-hill,Nob Hill,San Francisco,78,other,15
+2026-12-30,nob-hill,Nob Hill,San Francisco,78,streets,3
+2026-12-30,nob-hill,Nob Hill,San Francisco,78,trees,3
+2026-12-30,noe-valley,Noe Valley,San Francisco,46,parking,12
+2026-12-30,noe-valley,Noe Valley,San Francisco,46,other,10
+2026-12-30,noe-valley,Noe Valley,San Francisco,46,trash,9
+2026-12-30,noe-valley,Noe Valley,San Francisco,46,trees,6
+2026-12-30,noe-valley,Noe Valley,San Francisco,46,streets,5
+2026-12-30,noe-valley,Noe Valley,San Francisco,46,water,4
+2026-12-30,north-beach,North Beach,San Francisco,28,trash,11
+2026-12-30,north-beach,North Beach,San Francisco,28,parking,10
+2026-12-30,north-beach,North Beach,San Francisco,28,other,3
+2026-12-30,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,44,trash,19
+2026-12-30,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,44,parking,10
+2026-12-30,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,44,trees,6
+2026-12-30,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,44,streets,4
+2026-12-30,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,44,other,4
+2026-12-30,outer-mission,Outer Mission,San Francisco,55,trash,21
+2026-12-30,outer-mission,Outer Mission,San Francisco,55,parking,13
+2026-12-30,outer-mission,Outer Mission,San Francisco,55,trees,8
+2026-12-30,outer-mission,Outer Mission,San Francisco,55,other,6
+2026-12-30,outer-mission,Outer Mission,San Francisco,55,water,4
+2026-12-30,outer-mission,Outer Mission,San Francisco,55,streets,3
+2026-12-30,outer-richmond,Outer Richmond,San Francisco,78,trash,31
+2026-12-30,outer-richmond,Outer Richmond,San Francisco,78,parking,19
+2026-12-30,outer-richmond,Outer Richmond,San Francisco,78,water,9
+2026-12-30,outer-richmond,Outer Richmond,San Francisco,78,trees,7
+2026-12-30,outer-richmond,Outer Richmond,San Francisco,78,streets,5
+2026-12-30,outer-richmond,Outer Richmond,San Francisco,78,other,4
+2026-12-30,outer-richmond,Outer Richmond,San Francisco,78,noise,3
+2026-12-30,pacific-heights,Pacific Heights,San Francisco,40,parking,13
+2026-12-30,pacific-heights,Pacific Heights,San Francisco,40,trash,12
+2026-12-30,pacific-heights,Pacific Heights,San Francisco,40,trees,5
+2026-12-30,pacific-heights,Pacific Heights,San Francisco,40,other,4
+2026-12-30,pacific-heights,Pacific Heights,San Francisco,40,water,3
+2026-12-30,pacific-heights,Pacific Heights,San Francisco,40,streets,3
+2026-12-30,portola,Portola,San Francisco,58,trash,40
+2026-12-30,portola,Portola,San Francisco,58,parking,6
+2026-12-30,portola,Portola,San Francisco,58,water,6
+2026-12-30,portola,Portola,San Francisco,58,streets,4
+2026-12-30,potrero-hill,Potrero Hill,San Francisco,15,other,7
+2026-12-30,potrero-hill,Potrero Hill,San Francisco,15,parking,4
+2026-12-30,presidio-heights,Presidio Heights,San Francisco,21,trash,9
+2026-12-30,presidio-heights,Presidio Heights,San Francisco,21,other,5
+2026-12-30,presidio-heights,Presidio Heights,San Francisco,21,parking,3
+2026-12-30,russian-hill,Russian Hill,San Francisco,29,parking,14
+2026-12-30,russian-hill,Russian Hill,San Francisco,29,trash,7
+2026-12-30,south-of-market,South of Market,San Francisco,163,other,78
+2026-12-30,south-of-market,South of Market,San Francisco,163,trash,44
+2026-12-30,south-of-market,South of Market,San Francisco,163,parking,21
+2026-12-30,south-of-market,South of Market,San Francisco,163,water,7
+2026-12-30,south-of-market,South of Market,San Francisco,163,streets,6
+2026-12-30,south-of-market,South of Market,San Francisco,163,trees,4
+2026-12-30,sunset-parkside,Sunset/Parkside,San Francisco,80,parking,22
+2026-12-30,sunset-parkside,Sunset/Parkside,San Francisco,80,trash,16
+2026-12-30,sunset-parkside,Sunset/Parkside,San Francisco,80,streets,12
+2026-12-30,sunset-parkside,Sunset/Parkside,San Francisco,80,trees,10
+2026-12-30,sunset-parkside,Sunset/Parkside,San Francisco,80,other,9
+2026-12-30,sunset-parkside,Sunset/Parkside,San Francisco,80,water,9
+2026-12-30,tenderloin,Tenderloin,San Francisco,146,other,74
+2026-12-30,tenderloin,Tenderloin,San Francisco,146,trash,54
+2026-12-30,tenderloin,Tenderloin,San Francisco,146,parking,8
+2026-12-30,tenderloin,Tenderloin,San Francisco,146,streets,4
+2026-12-30,tenderloin,Tenderloin,San Francisco,146,water,3
+2026-12-30,treasure-island,Treasure Island,San Francisco,20,streets,9
+2026-12-30,treasure-island,Treasure Island,San Francisco,20,water,7
+2026-12-30,treasure-island,Treasure Island,San Francisco,20,parking,3
+2026-12-30,twin-peaks,Twin Peaks,San Francisco,13,parking,11
+2026-12-30,visitacion-valley,Visitacion Valley,San Francisco,19,trash,10
+2026-12-30,visitacion-valley,Visitacion Valley,San Francisco,19,parking,6
+2026-12-30,west-of-twin-peaks,West of Twin Peaks,San Francisco,79,trash,21
+2026-12-30,west-of-twin-peaks,West of Twin Peaks,San Francisco,79,trees,17
+2026-12-30,west-of-twin-peaks,West of Twin Peaks,San Francisco,79,streets,17
+2026-12-30,west-of-twin-peaks,West of Twin Peaks,San Francisco,79,parking,10
+2026-12-30,west-of-twin-peaks,West of Twin Peaks,San Francisco,79,water,9
+2026-12-30,west-of-twin-peaks,West of Twin Peaks,San Francisco,79,other,5
+2026-12-30,western-addition,Western Addition,San Francisco,26,trash,11
+2026-12-30,western-addition,Western Addition,San Francisco,26,other,4
+2026-12-30,western-addition,Western Addition,San Francisco,26,parking,3
+2026-12-30,western-addition,Western Addition,San Francisco,26,water,3

@@ -723,3 +723,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-29,Tuesday,Traffic signal,streets,19,14,1.38,top
 2026-12-29,Tuesday,Street light outage,streets,15,22,0.7,top
 2026-12-29,Tuesday,Sidewalk repair,streets,13,14,0.9,top
+2026-12-30,Wednesday,Missing or knocked-down sign,streets,33,14,2.32,spike
+2026-12-30,Wednesday,Pothole,streets,26,13,1.96,spike
+2026-12-30,Wednesday,Illegal parking,parking,105,202,0.52,top
+2026-12-30,Wednesday,Missed trash pickup,trash,48,32,1.52,top
+2026-12-30,Wednesday,Litter and debris,trash,47,61,0.77,top
+2026-12-30,Wednesday,Fallen tree or branches,trees,23,4,5.11,top
+2026-12-30,Wednesday,Street light outage,streets,22,21,1.06,top
+2026-12-30,Wednesday,Trash put out too early,trash,20,20,1.01,top
+2026-12-30,Wednesday,Improper trash storage,trash,20,20,0.99,top
+2026-12-30,Wednesday,Rats,critters,17,21,0.81,top
+2026-12-30,Wednesday,Illegal dumping or disposal,trash,17,18,0.94,top
+2026-12-30,Wednesday,Unsatisfactory living conditions,housing,15,7,2.14,top
+2026-12-30,Wednesday,Overflowing trash,trash,15,11,1.36,top
+2026-12-30,Wednesday,Abandoned vehicles,parking,14,14,1.02,top
+2026-12-30,Wednesday,Dead animal,critters,10,17,0.58,top

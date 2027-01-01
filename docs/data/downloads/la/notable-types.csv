@@ -778,3 +778,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-30,Wednesday,Property violation,housing,32,67,0.48,top
 2026-12-30,Wednesday,Sidewalk problem,streets,23,36,0.63,top
 2026-12-30,Wednesday,Street tree inspection,trees,23,29,0.79,top
+2026-12-31,Thursday,Flooding,water,243,18,13.89,spike
+2026-12-31,Thursday,Mudslide,streets,33,5,6.95,spike
+2026-12-31,Thursday,Tree emergency,trees,217,34,6.34,spike
+2026-12-31,Thursday,Property violation,housing,40,15,2.71,spike
+2026-12-31,Thursday,Illegal dumping,trash,576,1204,0.48,top
+2026-12-31,Thursday,Service not completed (follow-up),trash,319,449,0.71,top
+2026-12-31,Thursday,Graffiti,trash,195,534,0.36,top
+2026-12-31,Thursday,Potholes and pavement,streets,91,191,0.48,top
+2026-12-31,Thursday,Landscape maintenance,trees,54,86,0.63,top
+2026-12-31,Thursday,Streetlight repair,streets,47,92,0.51,top
+2026-12-31,Thursday,Dead animal,critters,41,80,0.51,top
+2026-12-31,Thursday,Street tree inspection,trees,29,21,1.4,top
+2026-12-31,Thursday,General street inspection,streets,26,17,1.55,top
+2026-12-31,Thursday,Program research,other,21,31,0.68,top
+2026-12-31,Thursday,Sidewalk problem,streets,19,30,0.63,top

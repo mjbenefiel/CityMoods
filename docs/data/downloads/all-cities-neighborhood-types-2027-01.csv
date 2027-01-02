@@ -1,0 +1,195 @@
+city,city_name,date,neighborhood_id,neighborhood,area,request_type,mood,requests
+chicago,Chicago,2027-01-01,57,Archer Heights,Southwest Side,Rats,critters,3
+chicago,Chicago,2027-01-01,25,Austin,West Side,Abandoned car,parking,6
+chicago,Chicago,2027-01-01,21,Avondale,North Side,Graffiti,trash,5
+chicago,Chicago,2027-01-01,19,Belmont Cragin,North Side,Parking enforcement review,parking,8
+chicago,Chicago,2027-01-01,19,Belmont Cragin,North Side,Sanitation code violation,trash,3
+chicago,Chicago,2027-01-01,60,Bridgeport,South Side,Abandoned car,parking,3
+chicago,Chicago,2027-01-01,48,Calumet Heights,South Side,Dead animal,critters,3
+chicago,Chicago,2027-01-01,44,Chatham,South Side,Busted garbage cart,trash,4
+chicago,Chicago,2027-01-01,66,Chicago Lawn,Southwest Side,Abandoned car,parking,4
+chicago,Chicago,2027-01-01,17,Dunning,North Side,Recycling cart,trash,3
+chicago,Chicago,2027-01-01,77,Edgewater,North Side,Graffiti,trash,7
+chicago,Chicago,2027-01-01,63,Gage Park,Southwest Side,Traffic signal out,streets,5
+chicago,Chicago,2027-01-01,38,Grand Boulevard,South Side,Busted garbage cart,trash,3
+chicago,Chicago,2027-01-01,16,Irving Park,North Side,Graffiti,trash,9
+chicago,Chicago,2027-01-01,16,Irving Park,North Side,Parking enforcement review,parking,5
+chicago,Chicago,2027-01-01,6,Lake View,North Side,Graffiti,trash,23
+chicago,Chicago,2027-01-01,6,Lake View,North Side,Lead test kit,water,4
+chicago,Chicago,2027-01-01,6,Lake View,North Side,Rats,critters,3
+chicago,Chicago,2027-01-01,7,Lincoln Park,North Side,Graffiti,trash,16
+chicago,Chicago,2027-01-01,7,Lincoln Park,North Side,Badly parked e-scooter,parking,6
+chicago,Chicago,2027-01-01,7,Lincoln Park,North Side,Street light pole door missing,streets,5
+chicago,Chicago,2027-01-01,7,Lincoln Park,North Side,Rats,critters,3
+chicago,Chicago,2027-01-01,4,Lincoln Square,North Side,Rats,critters,4
+chicago,Chicago,2027-01-01,22,Logan Square,North Side,Graffiti,trash,4
+chicago,Chicago,2027-01-01,22,Logan Square,North Side,Abandoned car,parking,3
+chicago,Chicago,2027-01-01,31,Lower West Side,West Side,Tree planting,trees,91
+chicago,Chicago,2027-01-01,31,Lower West Side,West Side,Graffiti,trash,3
+chicago,Chicago,2027-01-01,8,Near North Side,Downtown,Street light out,streets,4
+chicago,Chicago,2027-01-01,8,Near North Side,Downtown,Graffiti,trash,3
+chicago,Chicago,2027-01-01,33,Near South Side,Downtown,Graffiti,trash,3
+chicago,Chicago,2027-01-01,61,New City,Southwest Side,Sewer cleaning,water,3
+chicago,Chicago,2027-01-01,5,North Center,North Side,Graffiti,trash,3
+chicago,Chicago,2027-01-01,29,North Lawndale,West Side,Traffic signal out,streets,6
+chicago,Chicago,2027-01-01,29,North Lawndale,West Side,Stray animal,critters,5
+chicago,Chicago,2027-01-01,29,North Lawndale,West Side,Injured animal,critters,3
+chicago,Chicago,2027-01-01,15,Portage Park,North Side,Abandoned car,parking,4
+chicago,Chicago,2027-01-01,15,Portage Park,North Side,Parking enforcement review,parking,4
+chicago,Chicago,2027-01-01,15,Portage Park,North Side,Possible water leak,water,4
+chicago,Chicago,2027-01-01,15,Portage Park,North Side,Sign repair,streets,3
+chicago,Chicago,2027-01-01,50,Pullman,South Side,Traffic signal out,streets,3
+chicago,Chicago,2027-01-01,1,Rogers Park,North Side,Busted garbage cart,trash,3
+chicago,Chicago,2027-01-01,49,Roseland,South Side,Dead animal,critters,3
+chicago,Chicago,2027-01-01,46,South Chicago,South Side,Abandoned car,parking,3
+chicago,Chicago,2027-01-01,30,South Lawndale,West Side,Dead animal,critters,3
+chicago,Chicago,2027-01-01,30,South Lawndale,West Side,Busted garbage cart,trash,3
+chicago,Chicago,2027-01-01,43,South Shore,South Side,Building violation,housing,3
+chicago,Chicago,2027-01-01,3,Uptown,North Side,Graffiti,trash,3
+chicago,Chicago,2027-01-01,73,Washington Heights,Southwest Side,Abandoned car,parking,3
+chicago,Chicago,2027-01-01,67,West Englewood,Southwest Side,Stray animal,critters,3
+chicago,Chicago,2027-01-01,2,West Ridge,North Side,Abandoned car,parking,3
+chicago,Chicago,2027-01-01,24,West Town,West Side,Missing city vehicle sticker,parking,4
+chicago,Chicago,2027-01-01,24,West Town,West Side,Graffiti,trash,4
+chicago,Chicago,2027-01-01,24,West Town,West Side,Busted garbage cart,trash,3
+chicago,Chicago,2027-01-01,24,West Town,West Side,Recycling cart,trash,3
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Loose garbage,trash,15
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Bagged or boxed garbage,trash,8
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Illegal parking,parking,7
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Excessive noise,noise,3
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Blocked driveway (tow requested),parking,3
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Transit shelter platform hazardous,streets,3
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Double parking,parking,3
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Furniture,trash,3
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,Loose garbage,trash,16
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,Bagged or boxed garbage,trash,5
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,Overflowing city trash can,trash,5
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,Abandoned car,parking,5
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,Furniture,trash,3
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,Blocked driveway,parking,3
+sf,San Francisco,2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Furniture,trash,9
+sf,San Francisco,2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Loose garbage,trash,8
+sf,San Francisco,2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Bagged or boxed garbage,trash,6
+sf,San Francisco,2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Overflowing city trash can,trash,6
+sf,San Francisco,2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Blocked driveway,parking,3
+sf,San Francisco,2027-01-01,chinatown,Chinatown,San Francisco,Excessive noise,noise,4
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,Parking on the sidewalk,parking,11
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,Loose garbage,trash,6
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,Illegal parking,parking,5
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,Blocked driveway (tow requested),parking,5
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,Bagged or boxed garbage,trash,5
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,Double parking,parking,3
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,Oil paint other liquid spill wet,trash,3
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,Furniture,trash,3
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Lime scooter,parking,9
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Loose garbage,trash,8
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Flooding: on street,water,3
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Furniture,trash,3
+sf,San Francisco,2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,Pavement defect,streets,3
+sf,San Francisco,2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,Loose garbage,trash,10
+sf,San Francisco,2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,Bagged or boxed garbage,trash,8
+sf,San Francisco,2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,Furniture,trash,8
+sf,San Francisco,2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,Overflowing city trash can,trash,4
+sf,San Francisco,2027-01-01,hayes-valley,Hayes Valley,San Francisco,Loose garbage,trash,13
+sf,San Francisco,2027-01-01,hayes-valley,Hayes Valley,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2027-01-01,hayes-valley,Hayes Valley,San Francisco,Overflowing city trash can,trash,4
+sf,San Francisco,2027-01-01,hayes-valley,Hayes Valley,San Francisco,Parking on the sidewalk,parking,4
+sf,San Francisco,2027-01-01,inner-richmond,Inner Richmond,San Francisco,Furniture,trash,4
+sf,San Francisco,2027-01-01,inner-richmond,Inner Richmond,San Francisco,Loose garbage,trash,4
+sf,San Francisco,2027-01-01,inner-richmond,Inner Richmond,San Francisco,Overflowing city trash can,trash,4
+sf,San Francisco,2027-01-01,inner-richmond,Inner Richmond,San Francisco,Blocked driveway,parking,3
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,Graffiti on building commercial,trash,6
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,Loose garbage,trash,6
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,Overflowing city trash can,trash,4
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,Blocked driveway,parking,3
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,Graffiti on signal box,trash,3
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,Bagged or boxed garbage,trash,3
+sf,San Francisco,2027-01-01,lakeshore,Lakeshore,San Francisco,Graffiti on pole,trash,6
+sf,San Francisco,2027-01-01,lakeshore,Lakeshore,San Francisco,Illegal parking,parking,3
+sf,San Francisco,2027-01-01,marina,Marina,San Francisco,Overflowing city trash can,trash,7
+sf,San Francisco,2027-01-01,marina,Marina,San Francisco,Loose garbage,trash,4
+sf,San Francisco,2027-01-01,marina,Marina,San Francisco,Scooter with no license plate,parking,3
+sf,San Francisco,2027-01-01,mclaren-park,McLaren Park,San Francisco,Bagged or boxed garbage,trash,3
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Loose garbage,trash,116
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Bagged or boxed garbage,trash,15
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Furniture,trash,15
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Overflowing city trash can,trash,11
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Blocked driveway (tow requested),parking,8
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Illegal parking,parking,7
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Graffiti (public),trash,7
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Blocked driveway,parking,6
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Trash at a transit shelter,trash,5
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Mattress,trash,5
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Amplified sound electronics,noise,4
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Graffiti on pole,trash,4
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Graffiti on building commercial,trash,4
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Pavement defect,streets,3
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Glass,trash,3
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Graffiti on mail box,trash,3
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Shopping cart,trash,3
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,Parking on the sidewalk,parking,3
+sf,San Francisco,2027-01-01,mission-bay,Mission Bay,San Francisco,Loose garbage,trash,7
+sf,San Francisco,2027-01-01,nob-hill,Nob Hill,San Francisco,Loose garbage,trash,16
+sf,San Francisco,2027-01-01,nob-hill,Nob Hill,San Francisco,Bagged or boxed garbage,trash,5
+sf,San Francisco,2027-01-01,nob-hill,Nob Hill,San Francisco,Blocked driveway,parking,4
+sf,San Francisco,2027-01-01,nob-hill,Nob Hill,San Francisco,Overflowing city trash can,trash,4
+sf,San Francisco,2027-01-01,nob-hill,Nob Hill,San Francisco,Illegal parking,parking,3
+sf,San Francisco,2027-01-01,north-beach,North Beach,San Francisco,Loose garbage,trash,5
+sf,San Francisco,2027-01-01,north-beach,North Beach,San Francisco,Illegal parking,parking,3
+sf,San Francisco,2027-01-01,north-beach,North Beach,San Francisco,Blocked driveway (tow requested),parking,3
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Excessive noise,noise,5
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Furniture,trash,4
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Parking on the sidewalk,parking,4
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Loose garbage,trash,3
+sf,San Francisco,2027-01-01,outer-mission,Outer Mission,San Francisco,Illegal parking,parking,10
+sf,San Francisco,2027-01-01,outer-mission,Outer Mission,San Francisco,Parking on the sidewalk,parking,3
+sf,San Francisco,2027-01-01,outer-mission,Outer Mission,San Francisco,Loose garbage,trash,3
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,Loose garbage,trash,8
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,Blocked driveway,parking,7
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,Furniture,trash,7
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,Overflowing city trash can,trash,6
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,Illegal parking,parking,6
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,Parking on the sidewalk,parking,4
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,Graffiti on sidewalk structure,trash,3
+sf,San Francisco,2027-01-01,pacific-heights,Pacific Heights,San Francisco,Furniture,trash,5
+sf,San Francisco,2027-01-01,pacific-heights,Pacific Heights,San Francisco,Loose garbage,trash,4
+sf,San Francisco,2027-01-01,pacific-heights,Pacific Heights,San Francisco,Illegal parking,parking,3
+sf,San Francisco,2027-01-01,pacific-heights,Pacific Heights,San Francisco,Overflowing city trash can,trash,3
+sf,San Francisco,2027-01-01,portola,Portola,San Francisco,Loose garbage,trash,19
+sf,San Francisco,2027-01-01,portola,Portola,San Francisco,Bagged or boxed garbage,trash,7
+sf,San Francisco,2027-01-01,portola,Portola,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2027-01-01,potrero-hill,Potrero Hill,San Francisco,Loose garbage,trash,3
+sf,San Francisco,2027-01-01,presidio-heights,Presidio Heights,San Francisco,Furniture,trash,3
+sf,San Francisco,2027-01-01,russian-hill,Russian Hill,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,Loose garbage,trash,19
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,Bagged or boxed garbage,trash,12
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,Graffiti on building commercial,trash,8
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,Illegal parking,parking,5
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,Excessive noise,noise,5
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,Furniture,trash,4
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Loose garbage,trash,10
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Overflowing city trash can,trash,10
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Parking on the sidewalk,parking,6
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Blocked driveway,parking,4
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Excessive noise,noise,3
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Blocked driveway (tow requested),parking,3
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,Loose garbage,trash,29
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,Bagged or boxed garbage,trash,7
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,Overflowing city trash can,trash,6
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,Furniture,trash,4
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,Illegal parking,parking,4
+sf,San Francisco,2027-01-01,twin-peaks,Twin Peaks,San Francisco,Abandoned car,parking,3
+sf,San Francisco,2027-01-01,twin-peaks,Twin Peaks,San Francisco,Parking on the sidewalk,parking,3
+sf,San Francisco,2027-01-01,visitacion-valley,Visitacion Valley,San Francisco,Loose garbage,trash,5
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Pavement defect,streets,5
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Graffiti on pole,trash,5
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Bagged or boxed garbage,trash,4
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Loose garbage,trash,4
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Abandoned car,parking,3
+sf,San Francisco,2027-01-01,western-addition,Western Addition,San Francisco,Loose garbage,trash,6
+sf,San Francisco,2027-01-01,western-addition,Western Addition,San Francisco,Overflowing city trash can,trash,4
+sf,San Francisco,2027-01-01,western-addition,Western Addition,San Francisco,Glass,trash,4

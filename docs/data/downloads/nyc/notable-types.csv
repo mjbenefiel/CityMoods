@@ -1671,3 +1671,33 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-30,Wednesday,Construction or other noise,noise,251,246,1.02,top
 2026-12-30,Wednesday,Potholes and street damage,streets,232,278,0.83,top
 2026-12-30,Wednesday,Door/Window,other,214,212,1.01,top
+2026-12-31,Thursday,Illegal fireworks,noise,116,2,46.4,spike
+2026-12-31,Thursday,Flying too low,noise,33,11,2.93,spike
+2026-12-31,Thursday,Alarm that won't stop,noise,79,42,1.87,spike
+2026-12-31,Thursday,Helicopters,noise,59,24,2.43,spike
+2026-12-31,Thursday,Loud music/party (next door),noise,580,384,1.51,top
+2026-12-31,Thursday,Entire building: no heat,other,539,571,0.94,top
+2026-12-31,Thursday,Blocked hydrant,parking,528,512,1.03,top
+2026-12-31,Thursday,Banging/pounding (next door),noise,478,462,1.04,top
+2026-12-31,Thursday,Driveway fully blocked,parking,463,378,1.23,top
+2026-12-31,Thursday,Posted parking sign violation,parking,382,487,0.78,top
+2026-12-31,Thursday,Apartment only: no heat,other,312,334,0.93,top
+2026-12-31,Thursday,Blocked sidewalk,parking,294,267,1.1,top
+2026-12-31,Thursday,Entire building: no heat and no hot water,other,271,260,1.04,top
+2026-12-31,Thursday,Loud music/party (on the street),noise,190,138,1.38,top
+2026-12-31,Thursday,Loud music/party (at a business),noise,136,92,1.47,top
+2026-12-31,Thursday,Abandoned car (with plates),parking,136,197,0.69,top
+2026-12-31,Thursday,Driveway partly blocked,parking,120,146,0.82,top
+2026-12-31,Thursday,Double parked blocking traffic,parking,103,96,1.07,top
+2026-12-31,Thursday,Illegal parking,parking,1674,1816,0.92,top
+2026-12-31,Thursday,Heat/Hot Water,other,1370,1423,0.96,top
+2026-12-31,Thursday,Noisy neighbors,noise,1162,950,1.22,top
+2026-12-31,Thursday,Blocked driveway,parking,583,523,1.11,top
+2026-12-31,Thursday,Unsanitary Condition,other,287,459,0.63,top
+2026-12-31,Thursday,Street noise,noise,258,208,1.24,top
+2026-12-31,Thursday,Abandoned car,parking,202,250,0.81,top
+2026-12-31,Thursday,Construction or other noise,noise,189,220,0.86,top
+2026-12-31,Thursday,Paint/Plaster,other,185,315,0.59,top
+2026-12-31,Thursday,Plumbing,housing,174,269,0.65,top
+2026-12-31,Thursday,Noisy business,noise,164,122,1.34,top
+2026-12-31,Thursday,Dirty street or sidewalk,trash,159,146,1.09,top

@@ -1505,3 +1505,56 @@ date,neighborhood_id,neighborhood,area,request_type,mood,requests
 2026-12-30,south-end,South End,Boston,Illegal parking,parking,4
 2026-12-30,south-end,South End,Boston,Trash put out too early,trash,4
 2026-12-30,west-end,West End,Boston,Illegal parking,parking,3
+2026-12-31,allston,Allston,Boston,Illegal parking,parking,3
+2026-12-31,allston,Allston,Boston,Overflowing trash,trash,3
+2026-12-31,back-bay,Back Bay,Boston,Litter and debris,trash,4
+2026-12-31,brighton,Brighton,Boston,Illegal parking,parking,9
+2026-12-31,brighton,Brighton,Boston,Overflowing trash,trash,4
+2026-12-31,brighton,Brighton,Boston,Illegal dumping or disposal,trash,4
+2026-12-31,brighton,Brighton,Boston,Improper trash storage,trash,3
+2026-12-31,brighton,Brighton,Boston,Missed trash pickup,trash,3
+2026-12-31,charlestown,Charlestown,Boston,Dead animal,critters,6
+2026-12-31,dorchester,Dorchester,Boston,Illegal parking,parking,18
+2026-12-31,dorchester,Dorchester,Boston,Litter and debris,trash,15
+2026-12-31,dorchester,Dorchester,Boston,Missed trash pickup,trash,11
+2026-12-31,dorchester,Dorchester,Boston,Illegally blocked sidewalk,streets,9
+2026-12-31,dorchester,Dorchester,Boston,Unsatisfactory living conditions,housing,7
+2026-12-31,dorchester,Dorchester,Boston,Street light outage,streets,6
+2026-12-31,dorchester,Dorchester,Boston,Improper trash storage,trash,4
+2026-12-31,dorchester,Dorchester,Boston,Traffic signal,streets,3
+2026-12-31,dorchester,Dorchester,Boston,Building maintenance violations,housing,3
+2026-12-31,dorchester,Dorchester,Boston,Fallen tree or branches,trees,3
+2026-12-31,dorchester,Dorchester,Boston,Building contractor,housing,3
+2026-12-31,dorchester,Dorchester,Boston,Dead animal,critters,3
+2026-12-31,dorchester,Dorchester,Boston,Missing or knocked-down sign,streets,3
+2026-12-31,dorchester,Dorchester,Boston,Not enough heat,heat,3
+2026-12-31,east-boston,East Boston,Boston,Litter and debris,trash,6
+2026-12-31,east-boston,East Boston,Boston,Illegal parking,parking,6
+2026-12-31,east-boston,East Boston,Boston,Illegal dumping or disposal,trash,3
+2026-12-31,hyde-park,Hyde Park,Boston,Fallen tree or branches,trees,3
+2026-12-31,jamaica-plain,Jamaica Plain,Boston,Illegal parking,parking,16
+2026-12-31,jamaica-plain,Jamaica Plain,Boston,Litter and debris,trash,6
+2026-12-31,jamaica-plain,Jamaica Plain,Boston,Illegal dumping or disposal,trash,3
+2026-12-31,north-end,North End,Boston,Litter and debris,trash,9
+2026-12-31,north-end,North End,Boston,Trash put out too early,trash,6
+2026-12-31,roslindale,Roslindale,Boston,Rats,critters,4
+2026-12-31,roslindale,Roslindale,Boston,Abandoned vehicles,parking,4
+2026-12-31,roslindale,Roslindale,Boston,Missed trash pickup,trash,4
+2026-12-31,roslindale,Roslindale,Boston,Litter and debris,trash,3
+2026-12-31,roxbury,Roxbury,Boston,Illegal parking,parking,4
+2026-12-31,roxbury,Roxbury,Boston,Missed trash pickup,trash,4
+2026-12-31,roxbury,Roxbury,Boston,Traffic signal,streets,3
+2026-12-31,roxbury,Roxbury,Boston,Missing or knocked-down sign,streets,3
+2026-12-31,roxbury,Roxbury,Boston,Litter and debris,trash,3
+2026-12-31,south-boston,South Boston,Boston,Illegal parking,parking,18
+2026-12-31,south-boston,South Boston,Boston,Missed trash pickup,trash,7
+2026-12-31,south-boston,South Boston,Boston,Missing or knocked-down sign,streets,4
+2026-12-31,south-boston,South Boston,Boston,No building permit or violation of permit,housing,4
+2026-12-31,south-boston,South Boston,Boston,Illegal dumping or disposal,trash,3
+2026-12-31,south-boston,South Boston,Boston,Litter and debris,trash,3
+2026-12-31,south-boston-waterfront,South Boston Waterfront,Boston,Illegal parking,parking,3
+2026-12-31,south-end,South End,Boston,Trash put out too early,trash,11
+2026-12-31,south-end,South End,Boston,Litter and debris,trash,5
+2026-12-31,west-end,West End,Boston,Illegal parking,parking,6
+2026-12-31,west-roxbury,West Roxbury,Boston,Missing or knocked-down sign,streets,3
+2026-12-31,west-roxbury,West Roxbury,Boston,Fallen tree or branches,trees,3

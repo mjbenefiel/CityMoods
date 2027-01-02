@@ -1,0 +1,226 @@
+city,city_name,date,neighborhood_id,neighborhood,area,neighborhood_total,mood,requests
+chicago,Chicago,2027-01-01,14,Albany Park,North Side,15,trash,5
+chicago,Chicago,2027-01-01,14,Albany Park,North Side,15,parking,4
+chicago,Chicago,2027-01-01,57,Archer Heights,Southwest Side,7,critters,3
+chicago,Chicago,2027-01-01,70,Ashburn,Southwest Side,12,trash,5
+chicago,Chicago,2027-01-01,25,Austin,West Side,25,parking,8
+chicago,Chicago,2027-01-01,25,Austin,West Side,25,trash,6
+chicago,Chicago,2027-01-01,25,Austin,West Side,25,streets,4
+chicago,Chicago,2027-01-01,25,Austin,West Side,25,critters,3
+chicago,Chicago,2027-01-01,21,Avondale,North Side,15,trash,7
+chicago,Chicago,2027-01-01,21,Avondale,North Side,15,critters,3
+chicago,Chicago,2027-01-01,19,Belmont Cragin,North Side,31,parking,11
+chicago,Chicago,2027-01-01,19,Belmont Cragin,North Side,31,trash,6
+chicago,Chicago,2027-01-01,19,Belmont Cragin,North Side,31,water,4
+chicago,Chicago,2027-01-01,19,Belmont Cragin,North Side,31,streets,4
+chicago,Chicago,2027-01-01,19,Belmont Cragin,North Side,31,housing,3
+chicago,Chicago,2027-01-01,19,Belmont Cragin,North Side,31,critters,3
+chicago,Chicago,2027-01-01,60,Bridgeport,South Side,8,parking,3
+chicago,Chicago,2027-01-01,48,Calumet Heights,South Side,5,critters,3
+chicago,Chicago,2027-01-01,44,Chatham,South Side,18,trash,7
+chicago,Chicago,2027-01-01,44,Chatham,South Side,18,critters,6
+chicago,Chicago,2027-01-01,44,Chatham,South Side,18,streets,4
+chicago,Chicago,2027-01-01,66,Chicago Lawn,Southwest Side,17,parking,6
+chicago,Chicago,2027-01-01,66,Chicago Lawn,Southwest Side,17,critters,4
+chicago,Chicago,2027-01-01,66,Chicago Lawn,Southwest Side,17,trash,3
+chicago,Chicago,2027-01-01,64,Clearing,Southwest Side,8,parking,3
+chicago,Chicago,2027-01-01,64,Clearing,Southwest Side,8,trash,3
+chicago,Chicago,2027-01-01,17,Dunning,North Side,13,trash,6
+chicago,Chicago,2027-01-01,17,Dunning,North Side,13,parking,3
+chicago,Chicago,2027-01-01,52,East Side,South Side,8,trash,5
+chicago,Chicago,2027-01-01,77,Edgewater,North Side,20,trash,13
+chicago,Chicago,2027-01-01,77,Edgewater,North Side,20,critters,3
+chicago,Chicago,2027-01-01,63,Gage Park,Southwest Side,12,streets,6
+chicago,Chicago,2027-01-01,63,Gage Park,Southwest Side,12,trash,3
+chicago,Chicago,2027-01-01,56,Garfield Ridge,Southwest Side,10,parking,3
+chicago,Chicago,2027-01-01,38,Grand Boulevard,South Side,11,trash,6
+chicago,Chicago,2027-01-01,38,Grand Boulevard,South Side,11,critters,3
+chicago,Chicago,2027-01-01,69,Greater Grand Crossing,South Side,10,trash,5
+chicago,Chicago,2027-01-01,69,Greater Grand Crossing,South Side,10,housing,3
+chicago,Chicago,2027-01-01,23,Humboldt Park,West Side,11,trash,5
+chicago,Chicago,2027-01-01,23,Humboldt Park,West Side,11,parking,3
+chicago,Chicago,2027-01-01,41,Hyde Park,South Side,8,streets,3
+chicago,Chicago,2027-01-01,16,Irving Park,North Side,21,trash,14
+chicago,Chicago,2027-01-01,16,Irving Park,North Side,21,parking,5
+chicago,Chicago,2027-01-01,11,Jefferson Park,North Side,7,critters,3
+chicago,Chicago,2027-01-01,6,Lake View,North Side,48,trash,28
+chicago,Chicago,2027-01-01,6,Lake View,North Side,48,critters,6
+chicago,Chicago,2027-01-01,6,Lake View,North Side,48,parking,5
+chicago,Chicago,2027-01-01,6,Lake View,North Side,48,water,4
+chicago,Chicago,2027-01-01,7,Lincoln Park,North Side,42,trash,19
+chicago,Chicago,2027-01-01,7,Lincoln Park,North Side,42,streets,10
+chicago,Chicago,2027-01-01,7,Lincoln Park,North Side,42,parking,8
+chicago,Chicago,2027-01-01,7,Lincoln Park,North Side,42,critters,4
+chicago,Chicago,2027-01-01,4,Lincoln Square,North Side,15,critters,7
+chicago,Chicago,2027-01-01,4,Lincoln Square,North Side,15,trash,3
+chicago,Chicago,2027-01-01,4,Lincoln Square,North Side,15,parking,3
+chicago,Chicago,2027-01-01,22,Logan Square,North Side,26,trash,9
+chicago,Chicago,2027-01-01,22,Logan Square,North Side,26,parking,5
+chicago,Chicago,2027-01-01,22,Logan Square,North Side,26,housing,3
+chicago,Chicago,2027-01-01,22,Logan Square,North Side,26,water,3
+chicago,Chicago,2027-01-01,31,Lower West Side,West Side,104,trees,91
+chicago,Chicago,2027-01-01,31,Lower West Side,West Side,104,trash,5
+chicago,Chicago,2027-01-01,31,Lower West Side,West Side,104,critters,4
+chicago,Chicago,2027-01-01,59,McKinley Park,Southwest Side,5,trash,5
+chicago,Chicago,2027-01-01,8,Near North Side,Downtown,19,streets,6
+chicago,Chicago,2027-01-01,8,Near North Side,Downtown,19,trash,5
+chicago,Chicago,2027-01-01,8,Near North Side,Downtown,19,other,5
+chicago,Chicago,2027-01-01,33,Near South Side,Downtown,4,trash,3
+chicago,Chicago,2027-01-01,28,Near West Side,West Side,14,streets,5
+chicago,Chicago,2027-01-01,28,Near West Side,West Side,14,trash,4
+chicago,Chicago,2027-01-01,28,Near West Side,West Side,14,critters,3
+chicago,Chicago,2027-01-01,61,New City,Southwest Side,10,water,4
+chicago,Chicago,2027-01-01,61,New City,Southwest Side,10,trash,3
+chicago,Chicago,2027-01-01,5,North Center,North Side,15,trash,6
+chicago,Chicago,2027-01-01,5,North Center,North Side,15,critters,3
+chicago,Chicago,2027-01-01,29,North Lawndale,West Side,21,critters,11
+chicago,Chicago,2027-01-01,29,North Lawndale,West Side,21,streets,7
+chicago,Chicago,2027-01-01,29,North Lawndale,West Side,21,trash,3
+chicago,Chicago,2027-01-01,15,Portage Park,North Side,26,parking,8
+chicago,Chicago,2027-01-01,15,Portage Park,North Side,26,trash,6
+chicago,Chicago,2027-01-01,15,Portage Park,North Side,26,streets,4
+chicago,Chicago,2027-01-01,15,Portage Park,North Side,26,water,4
+chicago,Chicago,2027-01-01,50,Pullman,South Side,4,streets,3
+chicago,Chicago,2027-01-01,1,Rogers Park,North Side,12,trash,5
+chicago,Chicago,2027-01-01,49,Roseland,South Side,15,trash,6
+chicago,Chicago,2027-01-01,49,Roseland,South Side,15,critters,5
+chicago,Chicago,2027-01-01,46,South Chicago,South Side,14,trash,5
+chicago,Chicago,2027-01-01,46,South Chicago,South Side,14,parking,3
+chicago,Chicago,2027-01-01,46,South Chicago,South Side,14,critters,3
+chicago,Chicago,2027-01-01,30,South Lawndale,West Side,14,critters,5
+chicago,Chicago,2027-01-01,30,South Lawndale,West Side,14,trash,5
+chicago,Chicago,2027-01-01,43,South Shore,South Side,12,housing,4
+chicago,Chicago,2027-01-01,43,South Shore,South Side,12,trash,3
+chicago,Chicago,2027-01-01,43,South Shore,South Side,12,critters,3
+chicago,Chicago,2027-01-01,32,The Loop,Downtown,8,other,3
+chicago,Chicago,2027-01-01,3,Uptown,North Side,14,trash,7
+chicago,Chicago,2027-01-01,3,Uptown,North Side,14,water,3
+chicago,Chicago,2027-01-01,73,Washington Heights,Southwest Side,8,trash,3
+chicago,Chicago,2027-01-01,73,Washington Heights,Southwest Side,8,parking,3
+chicago,Chicago,2027-01-01,67,West Englewood,Southwest Side,15,critters,8
+chicago,Chicago,2027-01-01,2,West Ridge,North Side,14,critters,4
+chicago,Chicago,2027-01-01,2,West Ridge,North Side,14,other,3
+chicago,Chicago,2027-01-01,2,West Ridge,North Side,14,trash,3
+chicago,Chicago,2027-01-01,2,West Ridge,North Side,14,parking,3
+chicago,Chicago,2027-01-01,24,West Town,West Side,32,trash,14
+chicago,Chicago,2027-01-01,24,West Town,West Side,32,streets,6
+chicago,Chicago,2027-01-01,24,West Town,West Side,32,parking,6
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,trash,31
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,parking,17
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,streets,9
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,other,6
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,water,4
+sf,San Francisco,2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,noise,3
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,64,trash,30
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,64,parking,16
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,64,other,10
+sf,San Francisco,2027-01-01,bernal-heights,Bernal Heights,San Francisco,64,streets,4
+sf,San Francisco,2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,66,trash,39
+sf,San Francisco,2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,66,other,13
+sf,San Francisco,2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,66,parking,8
+sf,San Francisco,2027-01-01,chinatown,Chinatown,San Francisco,10,noise,4
+sf,San Francisco,2027-01-01,chinatown,Chinatown,San Francisco,10,parking,3
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,58,parking,25
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,58,trash,23
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,58,other,5
+sf,San Francisco,2027-01-01,excelsior,Excelsior,San Francisco,58,streets,3
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,trash,15
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,parking,12
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,other,9
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,streets,4
+sf,San Francisco,2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,water,3
+sf,San Francisco,2027-01-01,glen-park,Glen Park,San Francisco,8,trash,4
+sf,San Francisco,2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,22,other,12
+sf,San Francisco,2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,22,streets,4
+sf,San Francisco,2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,22,trash,3
+sf,San Francisco,2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,22,water,3
+sf,San Francisco,2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,51,trash,32
+sf,San Francisco,2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,51,parking,10
+sf,San Francisco,2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,51,other,6
+sf,San Francisco,2027-01-01,hayes-valley,Hayes Valley,San Francisco,61,trash,28
+sf,San Francisco,2027-01-01,hayes-valley,Hayes Valley,San Francisco,61,other,19
+sf,San Francisco,2027-01-01,hayes-valley,Hayes Valley,San Francisco,61,parking,7
+sf,San Francisco,2027-01-01,hayes-valley,Hayes Valley,San Francisco,61,streets,3
+sf,San Francisco,2027-01-01,inner-richmond,Inner Richmond,San Francisco,38,trash,19
+sf,San Francisco,2027-01-01,inner-richmond,Inner Richmond,San Francisco,38,parking,7
+sf,San Francisco,2027-01-01,inner-richmond,Inner Richmond,San Francisco,38,other,7
+sf,San Francisco,2027-01-01,inner-richmond,Inner Richmond,San Francisco,38,streets,3
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,42,trash,31
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,42,parking,4
+sf,San Francisco,2027-01-01,inner-sunset,Inner Sunset,San Francisco,42,other,4
+sf,San Francisco,2027-01-01,lakeshore,Lakeshore,San Francisco,23,trash,14
+sf,San Francisco,2027-01-01,lakeshore,Lakeshore,San Francisco,23,streets,6
+sf,San Francisco,2027-01-01,lakeshore,Lakeshore,San Francisco,23,parking,3
+sf,San Francisco,2027-01-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,21,trash,11
+sf,San Francisco,2027-01-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,21,parking,5
+sf,San Francisco,2027-01-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,21,other,3
+sf,San Francisco,2027-01-01,marina,Marina,San Francisco,37,trash,20
+sf,San Francisco,2027-01-01,marina,Marina,San Francisco,37,parking,8
+sf,San Francisco,2027-01-01,marina,Marina,San Francisco,37,other,6
+sf,San Francisco,2027-01-01,mclaren-park,McLaren Park,San Francisco,5,trash,3
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,319,trash,208
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,319,other,64
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,319,parking,28
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,319,noise,9
+sf,San Francisco,2027-01-01,mission,Mission,San Francisco,319,streets,8
+sf,San Francisco,2027-01-01,mission-bay,Mission Bay,San Francisco,28,trash,13
+sf,San Francisco,2027-01-01,mission-bay,Mission Bay,San Francisco,28,other,10
+sf,San Francisco,2027-01-01,mission-bay,Mission Bay,San Francisco,28,noise,3
+sf,San Francisco,2027-01-01,nob-hill,Nob Hill,San Francisco,66,trash,32
+sf,San Francisco,2027-01-01,nob-hill,Nob Hill,San Francisco,66,other,19
+sf,San Francisco,2027-01-01,nob-hill,Nob Hill,San Francisco,66,parking,14
+sf,San Francisco,2027-01-01,noe-valley,Noe Valley,San Francisco,8,trees,3
+sf,San Francisco,2027-01-01,north-beach,North Beach,San Francisco,21,trash,8
+sf,San Francisco,2027-01-01,north-beach,North Beach,San Francisco,21,parking,7
+sf,San Francisco,2027-01-01,north-beach,North Beach,San Francisco,21,other,3
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,34,parking,13
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,34,trash,13
+sf,San Francisco,2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,34,noise,5
+sf,San Francisco,2027-01-01,outer-mission,Outer Mission,San Francisco,30,parking,15
+sf,San Francisco,2027-01-01,outer-mission,Outer Mission,San Francisco,30,trash,9
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,59,trash,31
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,59,parking,20
+sf,San Francisco,2027-01-01,outer-richmond,Outer Richmond,San Francisco,59,other,3
+sf,San Francisco,2027-01-01,pacific-heights,Pacific Heights,San Francisco,34,trash,14
+sf,San Francisco,2027-01-01,pacific-heights,Pacific Heights,San Francisco,34,parking,10
+sf,San Francisco,2027-01-01,pacific-heights,Pacific Heights,San Francisco,34,other,6
+sf,San Francisco,2027-01-01,pacific-heights,Pacific Heights,San Francisco,34,streets,3
+sf,San Francisco,2027-01-01,portola,Portola,San Francisco,50,trash,32
+sf,San Francisco,2027-01-01,portola,Portola,San Francisco,50,parking,7
+sf,San Francisco,2027-01-01,portola,Portola,San Francisco,50,streets,5
+sf,San Francisco,2027-01-01,portola,Portola,San Francisco,50,water,4
+sf,San Francisco,2027-01-01,potrero-hill,Potrero Hill,San Francisco,18,trash,8
+sf,San Francisco,2027-01-01,potrero-hill,Potrero Hill,San Francisco,18,other,3
+sf,San Francisco,2027-01-01,potrero-hill,Potrero Hill,San Francisco,18,streets,3
+sf,San Francisco,2027-01-01,presidio-heights,Presidio Heights,San Francisco,6,trash,3
+sf,San Francisco,2027-01-01,russian-hill,Russian Hill,San Francisco,24,trash,12
+sf,San Francisco,2027-01-01,russian-hill,Russian Hill,San Francisco,24,parking,5
+sf,San Francisco,2027-01-01,russian-hill,Russian Hill,San Francisco,24,streets,4
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,124,trash,53
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,124,other,47
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,124,parking,10
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,124,noise,7
+sf,San Francisco,2027-01-01,south-of-market,South of Market,San Francisco,124,streets,4
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,trash,33
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,parking,19
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,other,8
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,streets,5
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,trees,5
+sf,San Francisco,2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,noise,3
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,103,trash,55
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,103,other,34
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,103,parking,8
+sf,San Francisco,2027-01-01,tenderloin,Tenderloin,San Francisco,103,streets,3
+sf,San Francisco,2027-01-01,twin-peaks,Twin Peaks,San Francisco,11,parking,6
+sf,San Francisco,2027-01-01,visitacion-valley,Visitacion Valley,San Francisco,17,trash,9
+sf,San Francisco,2027-01-01,visitacion-valley,Visitacion Valley,San Francisco,17,parking,3
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,trash,27
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,streets,10
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,parking,9
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,other,7
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,trees,5
+sf,San Francisco,2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,water,5
+sf,San Francisco,2027-01-01,western-addition,Western Addition,San Francisco,41,trash,19
+sf,San Francisco,2027-01-01,western-addition,Western Addition,San Francisco,41,other,11
+sf,San Francisco,2027-01-01,western-addition,Western Addition,San Francisco,41,parking,5
+sf,San Francisco,2027-01-01,western-addition,Western Addition,San Francisco,41,trees,5

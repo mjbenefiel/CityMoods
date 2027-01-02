@@ -1,0 +1,141 @@
+date,neighborhood_id,neighborhood,area,request_type,mood,requests
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Loose garbage,trash,15
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Bagged or boxed garbage,trash,8
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Illegal parking,parking,7
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Excessive noise,noise,3
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Blocked driveway (tow requested),parking,3
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Transit shelter platform hazardous,streets,3
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Double parking,parking,3
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,Furniture,trash,3
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,Loose garbage,trash,16
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,Bagged or boxed garbage,trash,5
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,Overflowing city trash can,trash,5
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,Abandoned car,parking,5
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,Illegal parking,parking,4
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,Furniture,trash,3
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,Blocked driveway,parking,3
+2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Furniture,trash,9
+2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Loose garbage,trash,8
+2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Bagged or boxed garbage,trash,6
+2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Overflowing city trash can,trash,6
+2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,Blocked driveway,parking,3
+2027-01-01,chinatown,Chinatown,San Francisco,Excessive noise,noise,4
+2027-01-01,excelsior,Excelsior,San Francisco,Parking on the sidewalk,parking,11
+2027-01-01,excelsior,Excelsior,San Francisco,Loose garbage,trash,6
+2027-01-01,excelsior,Excelsior,San Francisco,Illegal parking,parking,5
+2027-01-01,excelsior,Excelsior,San Francisco,Blocked driveway (tow requested),parking,5
+2027-01-01,excelsior,Excelsior,San Francisco,Bagged or boxed garbage,trash,5
+2027-01-01,excelsior,Excelsior,San Francisco,Double parking,parking,3
+2027-01-01,excelsior,Excelsior,San Francisco,Oil paint other liquid spill wet,trash,3
+2027-01-01,excelsior,Excelsior,San Francisco,Furniture,trash,3
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Lime scooter,parking,9
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Loose garbage,trash,8
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Flooding: on street,water,3
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,Furniture,trash,3
+2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,Pavement defect,streets,3
+2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,Loose garbage,trash,10
+2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,Bagged or boxed garbage,trash,8
+2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,Furniture,trash,8
+2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,Overflowing city trash can,trash,4
+2027-01-01,hayes-valley,Hayes Valley,San Francisco,Loose garbage,trash,13
+2027-01-01,hayes-valley,Hayes Valley,San Francisco,Bagged or boxed garbage,trash,4
+2027-01-01,hayes-valley,Hayes Valley,San Francisco,Overflowing city trash can,trash,4
+2027-01-01,hayes-valley,Hayes Valley,San Francisco,Parking on the sidewalk,parking,4
+2027-01-01,inner-richmond,Inner Richmond,San Francisco,Furniture,trash,4
+2027-01-01,inner-richmond,Inner Richmond,San Francisco,Loose garbage,trash,4
+2027-01-01,inner-richmond,Inner Richmond,San Francisco,Overflowing city trash can,trash,4
+2027-01-01,inner-richmond,Inner Richmond,San Francisco,Blocked driveway,parking,3
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,Graffiti on building commercial,trash,6
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,Loose garbage,trash,6
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,Overflowing city trash can,trash,4
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,Blocked driveway,parking,3
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,Graffiti on signal box,trash,3
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,Bagged or boxed garbage,trash,3
+2027-01-01,lakeshore,Lakeshore,San Francisco,Graffiti on pole,trash,6
+2027-01-01,lakeshore,Lakeshore,San Francisco,Illegal parking,parking,3
+2027-01-01,marina,Marina,San Francisco,Overflowing city trash can,trash,7
+2027-01-01,marina,Marina,San Francisco,Loose garbage,trash,4
+2027-01-01,marina,Marina,San Francisco,Scooter with no license plate,parking,3
+2027-01-01,mclaren-park,McLaren Park,San Francisco,Bagged or boxed garbage,trash,3
+2027-01-01,mission,Mission,San Francisco,Loose garbage,trash,116
+2027-01-01,mission,Mission,San Francisco,Bagged or boxed garbage,trash,15
+2027-01-01,mission,Mission,San Francisco,Furniture,trash,15
+2027-01-01,mission,Mission,San Francisco,Overflowing city trash can,trash,11
+2027-01-01,mission,Mission,San Francisco,Blocked driveway (tow requested),parking,8
+2027-01-01,mission,Mission,San Francisco,Illegal parking,parking,7
+2027-01-01,mission,Mission,San Francisco,Graffiti (public),trash,7
+2027-01-01,mission,Mission,San Francisco,Blocked driveway,parking,6
+2027-01-01,mission,Mission,San Francisco,Trash at a transit shelter,trash,5
+2027-01-01,mission,Mission,San Francisco,Mattress,trash,5
+2027-01-01,mission,Mission,San Francisco,Amplified sound electronics,noise,4
+2027-01-01,mission,Mission,San Francisco,Graffiti on pole,trash,4
+2027-01-01,mission,Mission,San Francisco,Graffiti on building commercial,trash,4
+2027-01-01,mission,Mission,San Francisco,Pavement defect,streets,3
+2027-01-01,mission,Mission,San Francisco,Glass,trash,3
+2027-01-01,mission,Mission,San Francisco,Graffiti on mail box,trash,3
+2027-01-01,mission,Mission,San Francisco,Shopping cart,trash,3
+2027-01-01,mission,Mission,San Francisco,Parking on the sidewalk,parking,3
+2027-01-01,mission-bay,Mission Bay,San Francisco,Loose garbage,trash,7
+2027-01-01,nob-hill,Nob Hill,San Francisco,Loose garbage,trash,16
+2027-01-01,nob-hill,Nob Hill,San Francisco,Bagged or boxed garbage,trash,5
+2027-01-01,nob-hill,Nob Hill,San Francisco,Blocked driveway,parking,4
+2027-01-01,nob-hill,Nob Hill,San Francisco,Overflowing city trash can,trash,4
+2027-01-01,nob-hill,Nob Hill,San Francisco,Illegal parking,parking,3
+2027-01-01,north-beach,North Beach,San Francisco,Loose garbage,trash,5
+2027-01-01,north-beach,North Beach,San Francisco,Illegal parking,parking,3
+2027-01-01,north-beach,North Beach,San Francisco,Blocked driveway (tow requested),parking,3
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Excessive noise,noise,5
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Illegal parking,parking,4
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Furniture,trash,4
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Parking on the sidewalk,parking,4
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Bagged or boxed garbage,trash,4
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,Loose garbage,trash,3
+2027-01-01,outer-mission,Outer Mission,San Francisco,Illegal parking,parking,10
+2027-01-01,outer-mission,Outer Mission,San Francisco,Parking on the sidewalk,parking,3
+2027-01-01,outer-mission,Outer Mission,San Francisco,Loose garbage,trash,3
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,Loose garbage,trash,8
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,Blocked driveway,parking,7
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,Furniture,trash,7
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,Overflowing city trash can,trash,6
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,Illegal parking,parking,6
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,Parking on the sidewalk,parking,4
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,Graffiti on sidewalk structure,trash,3
+2027-01-01,pacific-heights,Pacific Heights,San Francisco,Furniture,trash,5
+2027-01-01,pacific-heights,Pacific Heights,San Francisco,Loose garbage,trash,4
+2027-01-01,pacific-heights,Pacific Heights,San Francisco,Illegal parking,parking,3
+2027-01-01,pacific-heights,Pacific Heights,San Francisco,Overflowing city trash can,trash,3
+2027-01-01,portola,Portola,San Francisco,Loose garbage,trash,19
+2027-01-01,portola,Portola,San Francisco,Bagged or boxed garbage,trash,7
+2027-01-01,portola,Portola,San Francisco,Illegal parking,parking,4
+2027-01-01,potrero-hill,Potrero Hill,San Francisco,Loose garbage,trash,3
+2027-01-01,presidio-heights,Presidio Heights,San Francisco,Furniture,trash,3
+2027-01-01,russian-hill,Russian Hill,San Francisco,Bagged or boxed garbage,trash,4
+2027-01-01,south-of-market,South of Market,San Francisco,Loose garbage,trash,19
+2027-01-01,south-of-market,South of Market,San Francisco,Bagged or boxed garbage,trash,12
+2027-01-01,south-of-market,South of Market,San Francisco,Graffiti on building commercial,trash,8
+2027-01-01,south-of-market,South of Market,San Francisco,Illegal parking,parking,5
+2027-01-01,south-of-market,South of Market,San Francisco,Excessive noise,noise,5
+2027-01-01,south-of-market,South of Market,San Francisco,Furniture,trash,4
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Loose garbage,trash,10
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Overflowing city trash can,trash,10
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Parking on the sidewalk,parking,6
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Bagged or boxed garbage,trash,4
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Blocked driveway,parking,4
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Excessive noise,noise,3
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,Blocked driveway (tow requested),parking,3
+2027-01-01,tenderloin,Tenderloin,San Francisco,Loose garbage,trash,29
+2027-01-01,tenderloin,Tenderloin,San Francisco,Bagged or boxed garbage,trash,7
+2027-01-01,tenderloin,Tenderloin,San Francisco,Overflowing city trash can,trash,6
+2027-01-01,tenderloin,Tenderloin,San Francisco,Furniture,trash,4
+2027-01-01,tenderloin,Tenderloin,San Francisco,Illegal parking,parking,4
+2027-01-01,twin-peaks,Twin Peaks,San Francisco,Abandoned car,parking,3
+2027-01-01,twin-peaks,Twin Peaks,San Francisco,Parking on the sidewalk,parking,3
+2027-01-01,visitacion-valley,Visitacion Valley,San Francisco,Loose garbage,trash,5
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Pavement defect,streets,5
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Graffiti on pole,trash,5
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Bagged or boxed garbage,trash,4
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Loose garbage,trash,4
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,Abandoned car,parking,3
+2027-01-01,western-addition,Western Addition,San Francisco,Loose garbage,trash,6
+2027-01-01,western-addition,Western Addition,San Francisco,Overflowing city trash can,trash,4
+2027-01-01,western-addition,Western Addition,San Francisco,Glass,trash,4

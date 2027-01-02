@@ -1,0 +1,120 @@
+date,neighborhood_id,neighborhood,area,neighborhood_total,mood,requests
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,trash,31
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,parking,17
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,streets,9
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,other,6
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,water,4
+2027-01-01,bayview-hunters-point,Bayview Hunters Point,San Francisco,71,noise,3
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,64,trash,30
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,64,parking,16
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,64,other,10
+2027-01-01,bernal-heights,Bernal Heights,San Francisco,64,streets,4
+2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,66,trash,39
+2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,66,other,13
+2027-01-01,castro-upper-market,Castro/Upper Market,San Francisco,66,parking,8
+2027-01-01,chinatown,Chinatown,San Francisco,10,noise,4
+2027-01-01,chinatown,Chinatown,San Francisco,10,parking,3
+2027-01-01,excelsior,Excelsior,San Francisco,58,parking,25
+2027-01-01,excelsior,Excelsior,San Francisco,58,trash,23
+2027-01-01,excelsior,Excelsior,San Francisco,58,other,5
+2027-01-01,excelsior,Excelsior,San Francisco,58,streets,3
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,trash,15
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,parking,12
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,other,9
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,streets,4
+2027-01-01,financial-district-south-beach,Financial District/South Beach,San Francisco,44,water,3
+2027-01-01,glen-park,Glen Park,San Francisco,8,trash,4
+2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,22,other,12
+2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,22,streets,4
+2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,22,trash,3
+2027-01-01,golden-gate-park,Golden Gate Park,San Francisco,22,water,3
+2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,51,trash,32
+2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,51,parking,10
+2027-01-01,haight-ashbury,Haight Ashbury,San Francisco,51,other,6
+2027-01-01,hayes-valley,Hayes Valley,San Francisco,61,trash,28
+2027-01-01,hayes-valley,Hayes Valley,San Francisco,61,other,19
+2027-01-01,hayes-valley,Hayes Valley,San Francisco,61,parking,7
+2027-01-01,hayes-valley,Hayes Valley,San Francisco,61,streets,3
+2027-01-01,inner-richmond,Inner Richmond,San Francisco,38,trash,19
+2027-01-01,inner-richmond,Inner Richmond,San Francisco,38,parking,7
+2027-01-01,inner-richmond,Inner Richmond,San Francisco,38,other,7
+2027-01-01,inner-richmond,Inner Richmond,San Francisco,38,streets,3
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,42,trash,31
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,42,parking,4
+2027-01-01,inner-sunset,Inner Sunset,San Francisco,42,other,4
+2027-01-01,lakeshore,Lakeshore,San Francisco,23,trash,14
+2027-01-01,lakeshore,Lakeshore,San Francisco,23,streets,6
+2027-01-01,lakeshore,Lakeshore,San Francisco,23,parking,3
+2027-01-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,21,trash,11
+2027-01-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,21,parking,5
+2027-01-01,lone-mountain-usf,Lone Mountain/USF,San Francisco,21,other,3
+2027-01-01,marina,Marina,San Francisco,37,trash,20
+2027-01-01,marina,Marina,San Francisco,37,parking,8
+2027-01-01,marina,Marina,San Francisco,37,other,6
+2027-01-01,mclaren-park,McLaren Park,San Francisco,5,trash,3
+2027-01-01,mission,Mission,San Francisco,319,trash,208
+2027-01-01,mission,Mission,San Francisco,319,other,64
+2027-01-01,mission,Mission,San Francisco,319,parking,28
+2027-01-01,mission,Mission,San Francisco,319,noise,9
+2027-01-01,mission,Mission,San Francisco,319,streets,8
+2027-01-01,mission-bay,Mission Bay,San Francisco,28,trash,13
+2027-01-01,mission-bay,Mission Bay,San Francisco,28,other,10
+2027-01-01,mission-bay,Mission Bay,San Francisco,28,noise,3
+2027-01-01,nob-hill,Nob Hill,San Francisco,66,trash,32
+2027-01-01,nob-hill,Nob Hill,San Francisco,66,other,19
+2027-01-01,nob-hill,Nob Hill,San Francisco,66,parking,14
+2027-01-01,noe-valley,Noe Valley,San Francisco,8,trees,3
+2027-01-01,north-beach,North Beach,San Francisco,21,trash,8
+2027-01-01,north-beach,North Beach,San Francisco,21,parking,7
+2027-01-01,north-beach,North Beach,San Francisco,21,other,3
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,34,parking,13
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,34,trash,13
+2027-01-01,oceanview-merced-ingleside,Oceanview/Merced/Ingleside,San Francisco,34,noise,5
+2027-01-01,outer-mission,Outer Mission,San Francisco,30,parking,15
+2027-01-01,outer-mission,Outer Mission,San Francisco,30,trash,9
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,59,trash,31
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,59,parking,20
+2027-01-01,outer-richmond,Outer Richmond,San Francisco,59,other,3
+2027-01-01,pacific-heights,Pacific Heights,San Francisco,34,trash,14
+2027-01-01,pacific-heights,Pacific Heights,San Francisco,34,parking,10
+2027-01-01,pacific-heights,Pacific Heights,San Francisco,34,other,6
+2027-01-01,pacific-heights,Pacific Heights,San Francisco,34,streets,3
+2027-01-01,portola,Portola,San Francisco,50,trash,32
+2027-01-01,portola,Portola,San Francisco,50,parking,7
+2027-01-01,portola,Portola,San Francisco,50,streets,5
+2027-01-01,portola,Portola,San Francisco,50,water,4
+2027-01-01,potrero-hill,Potrero Hill,San Francisco,18,trash,8
+2027-01-01,potrero-hill,Potrero Hill,San Francisco,18,other,3
+2027-01-01,potrero-hill,Potrero Hill,San Francisco,18,streets,3
+2027-01-01,presidio-heights,Presidio Heights,San Francisco,6,trash,3
+2027-01-01,russian-hill,Russian Hill,San Francisco,24,trash,12
+2027-01-01,russian-hill,Russian Hill,San Francisco,24,parking,5
+2027-01-01,russian-hill,Russian Hill,San Francisco,24,streets,4
+2027-01-01,south-of-market,South of Market,San Francisco,124,trash,53
+2027-01-01,south-of-market,South of Market,San Francisco,124,other,47
+2027-01-01,south-of-market,South of Market,San Francisco,124,parking,10
+2027-01-01,south-of-market,South of Market,San Francisco,124,noise,7
+2027-01-01,south-of-market,South of Market,San Francisco,124,streets,4
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,trash,33
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,parking,19
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,other,8
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,streets,5
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,trees,5
+2027-01-01,sunset-parkside,Sunset/Parkside,San Francisco,74,noise,3
+2027-01-01,tenderloin,Tenderloin,San Francisco,103,trash,55
+2027-01-01,tenderloin,Tenderloin,San Francisco,103,other,34
+2027-01-01,tenderloin,Tenderloin,San Francisco,103,parking,8
+2027-01-01,tenderloin,Tenderloin,San Francisco,103,streets,3
+2027-01-01,twin-peaks,Twin Peaks,San Francisco,11,parking,6
+2027-01-01,visitacion-valley,Visitacion Valley,San Francisco,17,trash,9
+2027-01-01,visitacion-valley,Visitacion Valley,San Francisco,17,parking,3
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,trash,27
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,streets,10
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,parking,9
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,other,7
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,trees,5
+2027-01-01,west-of-twin-peaks,West of Twin Peaks,San Francisco,63,water,5
+2027-01-01,western-addition,Western Addition,San Francisco,41,trash,19
+2027-01-01,western-addition,Western Addition,San Francisco,41,other,11
+2027-01-01,western-addition,Western Addition,San Francisco,41,parking,5
+2027-01-01,western-addition,Western Addition,San Francisco,41,trees,5

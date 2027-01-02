@@ -798,3 +798,18 @@ date,weekday,request_type,mood,requests,usual,ratio,kind
 2026-12-31,Thursday,Illegal dumping,trash,36,37,0.97,top
 2026-12-31,Thursday,Building violation,housing,35,55,0.63,top
 2026-12-31,Thursday,Sanitation code violation,trash,35,28,1.26,top
+2027-01-01,Friday,Tree planting,trees,93,18,5.31,spike
+2027-01-01,Friday,Graffiti,trash,101,284,0.36,top
+2027-01-01,Friday,Abandoned car,parking,64,104,0.62,top
+2027-01-01,Friday,Busted garbage cart,trash,59,88,0.67,top
+2027-01-01,Friday,Rats,critters,43,68,0.64,top
+2027-01-01,Friday,Parking enforcement review,parking,38,50,0.77,top
+2027-01-01,Friday,Traffic signal out,streets,31,58,0.53,top
+2027-01-01,Friday,Sanitation code violation,trash,30,22,1.36,top
+2027-01-01,Friday,Dead animal,critters,30,29,1.03,top
+2027-01-01,Friday,Recycling cart,trash,28,49,0.57,top
+2027-01-01,Friday,Illegal dumping,trash,27,28,0.98,top
+2027-01-01,Friday,Stray animal,critters,25,21,1.2,top
+2027-01-01,Friday,Building violation,housing,22,48,0.46,top
+2027-01-01,Friday,Street light out,streets,20,60,0.34,top
+2027-01-01,Friday,Injured animal,critters,17,19,0.91,top
